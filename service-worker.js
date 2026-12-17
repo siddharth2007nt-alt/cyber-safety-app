@@ -1,9 +1,9 @@
 /**
- * Service Worker for Cyber Safety and Digital Fraud Awareness App
+ * Service Worker for CyberSafe – Digital Awareness App
  * Enables offline caching of all essential local assets after the first load.
  */
 
-const CACHE_NAME = "cybersafety-banashankari-v1";
+const CACHE_NAME = "cybersafe-digital-awareness-v2";
 
 const CORE_ASSETS = [
   "./",

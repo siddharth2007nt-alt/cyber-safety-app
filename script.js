@@ -1,7 +1,7 @@
 /**
- * Cyber Safety and Digital Fraud Awareness App
+ * CyberSafe – Digital Awareness App
+ * Stay Alert. Stay Secure. Stay Cyber Smart.
  * Vanilla JavaScript Application Logic + PWA Registration + LocalStorage State
- * Target Community: Banashankari, Bengaluru
  */
 
 (function () {
@@ -563,7 +563,6 @@
     { brand: "paytm", official: ["paytm.com"] },
     { brand: "phonepe", official: ["phonepe.com"] },
     { brand: "npci", official: ["npci.org.in"] },
-    { brand: "bescom", official: ["bescom.karnataka.gov.in", "bescom.co.in"] },
     { brand: "uidai", official: ["uidai.gov.in"] },
     { brand: "aadhaar", official: ["uidai.gov.in"] },
     { brand: "irctc", official: ["irctc.co.in"] },
@@ -1063,7 +1062,7 @@
     renderQuizState();
   }
 
-  /* ==================== MODULE 8: COMMUNITY FEEDBACK ==================== */
+  /* ==================== MODULE 8: USER FEEDBACK ==================== */
   function getSectionOptionLabel(val) {
     const map = {
       home_1930: "fbOptHome",

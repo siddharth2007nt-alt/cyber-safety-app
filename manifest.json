@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Cyber Safety and Digital Fraud Awareness App",
-  "short_name": "CyberSafety",
-  "description": "Community cyber safety, digital fraud awareness, suspicious link checker, safety quiz, and 1930 reporting guide for Banashankari, Bengaluru.",
+  "name": "CyberSafe – Digital Awareness App",
+  "short_name": "CyberSafe",
+  "description": "Stay Alert. Stay Secure. Stay Cyber Smart. A general-purpose cyber safety and digital fraud awareness app featuring scam guides, link inspection, safety quiz, and 1930 reporting help.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

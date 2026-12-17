@@ -1,15 +1,15 @@
 /**
  * Bilingual Educational Content & UI Dictionary (English & Kannada)
- * Cyber Safety and Digital Fraud Awareness App — Banashankari, Bengaluru
+ * CyberSafe – Digital Awareness App
  */
 
 window.CYBER_DATA = {
   UI: {
     en: {
-      pageTitle: "Cyber Safety and Digital Fraud Awareness App | Banashankari",
+      pageTitle: "CyberSafe – Digital Awareness App",
       skipToMain: "Skip to main content",
       utilityBarLabel: "Accessibility and Helpline Controls",
-      communityTag: "Banashankari, Bengaluru · Community Initiative",
+      communityTag: "Stay Alert. Stay Secure. Stay Cyber Smart.",
       statusOnline: "Online · Offline Cache Ready",
       statusOffline: "Offline Mode · Saved Content Active",
       call1930Aria: "Call National Cybercrime Helpline 1930",
@@ -17,9 +17,9 @@ window.CYBER_DATA = {
       textSizeLabel: "Text Size",
       contrastBtn: "High Contrast",
       languageLabel: "Language selection",
-      appShortTitle: "Cyber Safety App",
-      appSubtitle: "Banashankari Digital Awareness",
-      appFullTitle: "Cyber Safety and Digital Fraud Awareness App",
+      appShortTitle: "CyberSafe",
+      appSubtitle: "Digital Awareness App",
+      appFullTitle: "CyberSafe – Digital Awareness App",
       mainNavLabel: "Main navigation",
       mobileNavLabel: "Mobile navigation",
       menuToggleAria: "Open or close navigation menu",
@@ -33,8 +33,8 @@ window.CYBER_DATA = {
       installAppBtn: "Install App",
       installAppGuideBtn: "Install on Android / PWA Guide",
 
-      heroBadge: "Banashankari Community Cyber Initiative · Bengaluru",
-      heroIntro: "Simple, practical cyber safety guidance for students, senior citizens, working professionals, and small shop owners in Banashankari. Learn how online scams happen, inspect suspicious links, practice safe UPI habits, and know what to do in an emergency.",
+      heroBadge: "Stay Alert. Stay Secure. Stay Cyber Smart.",
+      heroIntro: "Practical cyber safety guidance for everyone—students, working professionals, families, senior citizens, and small business owners. Learn how digital scams happen, inspect suspicious links safely, practice safe payment habits, and know how to report fraud in an emergency.",
       heroCtaFrauds: "Explore 10 Fraud Types",
       heroCtaQuiz: "Take Safety Quiz",
       heroCtaChecker: "Check a Link",
@@ -69,19 +69,19 @@ window.CYBER_DATA = {
       modReportDesc: "Urgent steps after fraud, evidence checklist, bank reporting advice, and link to cybercrime.gov.in.",
       modQuizTitle: "Cyber Safety Quiz",
       modQuizDesc: "Test yourself with 16 practical questions, instant explanations, and saved score tracking on your device.",
-      modFeedbackTitle: "Community Feedback",
-      modFeedbackDesc: "Share how clear and useful this portal is. Saved privately on this device without collecting personal info.",
+      modFeedbackTitle: "User Feedback",
+      modFeedbackDesc: "Share how clear and useful this app is. Saved privately on your device without collecting personal info.",
       openModuleBtn: "Open Module →",
 
-      localSpotlightTitle: "Everyday Scenarios in Banashankari, Bengaluru",
-      localSpotlightSubtitle: "Real situations faced by residents, students, seniors, and shopkeepers — click to learn how to stay safe.",
-      spotTag1: "Senior Citizens & Families",
-      spotTitle1: "Fake Electricity (BESCOM) or Bank KYC Disconnection SMS",
+      localSpotlightTitle: "Common Everyday Fraud Scenarios",
+      localSpotlightSubtitle: "Typical situations faced by everyday internet and smartphone users — click any scenario to learn how to stay safe.",
+      spotTag1: "Families & Senior Citizens",
+      spotTitle1: "Fake Electricity Bill or Bank KYC Disconnection SMS",
       spotDesc1: "Scammers send urgent messages threatening power cut or bank account freeze tonight unless you call a mobile number or open a link.",
       spotBtn1: "Read Phishing Guide →",
-      spotTag2: "Kirana Shops & Sellers",
+      spotTag2: "Shops & Online Sellers",
       spotTitle2: "\"Scan this QR code to receive your payment\"",
-      spotDesc2: "Fraudsters posing as online buyers or customers ask shopkeepers to scan a QR code and enter their UPI PIN to receive money.",
+      spotDesc2: "Fraudsters posing as online buyers or customers ask sellers to scan a QR code and enter their UPI PIN to receive money.",
       spotBtn2: "Read QR Code Scam Guide →",
       spotTag3: "Students & Job Seekers",
       spotTitle3: "Part-Time Work-From-Home & Prepaid Task Traps",
@@ -90,7 +90,7 @@ window.CYBER_DATA = {
 
       module2Kicker: "Module 2 · Scam Awareness",
       fraudsPageTitle: "Types of Cyber Fraud",
-      fraudsPageIntro: "Learn how the 10 most common digital frauds work, warning signs to watch for, local examples, and exact prevention steps.",
+      fraudsPageIntro: "Learn how the 10 most common digital frauds work, warning signs to watch for, practical examples, and exact prevention steps.",
       fraudSearchLabel: "Search fraud types",
       fraudSearchPlaceholder: "Search by keyword (e.g., UPI, OTP, QR, job, SIM, phishing)...",
       clearBtn: "Clear",
@@ -107,7 +107,7 @@ window.CYBER_DATA = {
       lblWhatIs: "1. What is this fraud?",
       lblHowHappens: "2. How does it happen?",
       lblWarningSigns: "3. Common Warning Signs",
-      lblExample: "4. Realistic Community Example",
+      lblExample: "4. Realistic Example",
       lblPrevent: "5. How to Prevent It",
       lblWhatToDo: "6. What to Do If Encountered",
       goTo1930Btn: "Open 1930 Reporting Guide →",
@@ -175,7 +175,7 @@ window.CYBER_DATA = {
       step3Title: "File Online Complaint & Save Number",
       step3Desc: "Submit details on https://cybercrime.gov.in/ and save your Acknowledgement Number for tracking and bank follow-up.",
       step4Title: "Visit Nearest Police / Cyber Station",
-      step4Desc: "For Bengaluru residents, visit your nearest police station or Cyber Crime Police Station with printed screenshots, bank statements, and your 1930 reference.",
+      step4Desc: "Visit your nearest police station or Cyber Crime Police Station with printed screenshots, bank statements, and your 1930 reference number.",
       evidenceHeading: "Information & Evidence to Preserve",
       evidenceSub: "Tick each item as you gather it (saved on your device to help you stay organized):",
       neverShareHeading: "Critical Safety Warnings",
@@ -202,15 +202,15 @@ window.CYBER_DATA = {
       quizBadgeMid: "Cyber Aware Citizen",
       quizBadgeLow: "Needs More Practice",
       quizResultHeadHigh: "Excellent Cyber Safety Awareness!",
-      quizResultMsgHigh: "You spotted almost every fraud trap accurately. Share these tips with elders and neighbours in Banashankari!",
+      quizResultMsgHigh: "You spotted almost every fraud trap accurately. Share these tips with friends, family members, and elders!",
       quizResultHeadMid: "Good Awareness — Stay Alert!",
       quizResultMsgMid: "You know many safety basics, and reviewing a few missed questions below will make you even stronger against scammers.",
       quizResultHeadLow: "Keep Learning to Stay Safe",
       quizResultMsgLow: "Digital scammers rely on confusion and urgency. Review the 10 Fraud Guides and Safety Tips, then try the quiz again!",
 
-      module8Kicker: "Module 8 · Community Input",
-      feedbackPageTitle: "Community Feedback",
-      feedbackPageIntro: "Help us improve this awareness portal for residents of Banashankari. Share how easy it was to use and what can be improved.",
+      module8Kicker: "Module 8 · Your Opinion",
+      feedbackPageTitle: "User Feedback",
+      feedbackPageIntro: "Help improve CyberSafe – Digital Awareness App for everyone. Share how easy it was to use and what can be made even clearer.",
       feedbackPrivacyTitle: "Privacy-First & Stored Only on Your Device",
       feedbackPrivacyBody: "In this version, feedback is saved ONLY on your current device using browser LocalStorage. Nothing is sent to an external server. Do NOT enter your name, phone number, email, OTP, password, UPI PIN, or bank details.",
       fbRatingLabel: "1. Overall Satisfaction Rating *",
@@ -251,7 +251,7 @@ window.CYBER_DATA = {
       installModalTitle: "Install App on Android & Desktop",
       closeModalAria: "Close modal",
       nativeInstallReady: "Your browser supports one-tap installation for offline access.",
-      installNowBtn: "Install Cyber Safety App Now",
+      installNowBtn: "Install CyberSafe App Now",
       androidStepsHeading: "How to Install on Android (Chrome / Edge)",
       androidStep1: "Open this app in Google Chrome on your Android phone over HTTPS (or supported local setup).",
       androidStep2: "Tap the 3-dot menu (⋮) in the top-right corner of the browser.",
@@ -259,19 +259,19 @@ window.CYBER_DATA = {
       androidStep4: "The app icon will appear on your home screen and open like a standalone mobile app with offline access.",
       pwaNotApkNote: "Note: This is a Progressive Web App (PWA), not an APK installer file. It runs securely via your browser's PWA engine without Play Store downloads.",
 
-      footerProjectInfo: "College Community / Societal Awareness Project designed for students, senior citizens, working professionals, and small business owners in Banashankari, Bengaluru, Karnataka.",
+      footerProjectInfo: "Stay Alert. Stay Secure. Stay Cyber Smart. A general-purpose digital safety and cyber fraud awareness web application designed for everyday internet and smartphone users.",
       footerDisclaimer: "Educational resource only. No personal data is collected or transmitted to any server.",
       footerQuickLinks: "Quick Navigation",
       footerEmergencyTitle: "Emergency Reporting (India)",
       footerHelplineText: "National Cyber Crime Helpline: 1930 (24×7)",
-      footerCopy: "Banashankari Community Cyber Awareness Initiative · Offline-Ready PWA"
+      footerCopy: "CyberSafe – Digital Awareness App · Stay Alert. Stay Secure. Stay Cyber Smart."
     },
 
     kn: {
-      pageTitle: "ಸೈಬರ್ ಸುರಕ್ಷತೆ ಮತ್ತು ಡಿಜಿಟಲ್ ವಂಚನೆ ಜಾಗೃತಿ ಆ್ಯಪ್ | ಬನಶಂಕರಿ",
+      pageTitle: "ಸೈಬರ್‌ಸೇಫ್ – ಡಿಜಿಟಲ್ ಜಾಗೃತಿ ಆ್ಯಪ್",
       skipToMain: "ಮುಖ್ಯ ವಿಷಯಕ್ಕೆ ತೆರಳಿ",
       utilityBarLabel: "ಪ್ರವೇಶಸಾಧ್ಯತೆ ಮತ್ತು ಸಹಾಯವಾಣಿ ನಿಯಂತ್ರಣಗಳು",
-      communityTag: "ಬನಶಂಕರಿ, ಬೆಂಗಳೂರು · ಸಮುದಾಯ ಜಾಗೃತಿ ಉಪಕ್ರಮ",
+      communityTag: "ಎಚ್ಚರದಿಂದಿರಿ. ಸುರಕ್ಷಿತವಾಗಿರಿ. ಸೈಬರ್ ಜಾಣರಾಗಿರಿ.",
       statusOnline: "ಆನ್‌ಲೈನ್ · ಆಫ್‌ಲೈನ್ ಸೌಲಭ್ಯ ಸಿದ್ಧವಾಗಿದೆ",
       statusOffline: "ಆಫ್‌ಲೈನ್ ಮೋಡ್ · ಉಳಿಸಿದ ಮಾಹಿತಿ ಲಭ್ಯವಿದೆ",
       call1930Aria: "ರಾಷ್ಟ್ರೀಯ ಸೈಬರ್ ಅಪರಾಧ ಸಹಾಯವಾಣಿ 1930 ಗೆ ಕರೆ ಮಾಡಿ",
@@ -279,9 +279,9 @@ window.CYBER_DATA = {
       textSizeLabel: "ಅಕ್ಷರದ ಗಾತ್ರ",
       contrastBtn: "ಹೆಚ್ಚಿನ ಕಾಂಟ್ರಾಸ್ಟ್",
       languageLabel: "ಭಾಷೆಯ ಆಯ್ಕೆ",
-      appShortTitle: "ಸೈಬರ್ ಸುರಕ್ಷಾ ಆ್ಯಪ್",
-      appSubtitle: "ಬನಶಂಕರಿ ಡಿಜಿಟಲ್ ಜಾಗೃತಿ",
-      appFullTitle: "ಸೈಬರ್ ಸುರಕ್ಷತೆ ಮತ್ತು ಡಿಜಿಟಲ್ ವಂಚನೆ ಜಾಗೃತಿ ಆ್ಯಪ್",
+      appShortTitle: "ಸೈಬರ್‌ಸೇಫ್",
+      appSubtitle: "ಡಿಜಿಟಲ್ ಜಾಗೃತಿ ಆ್ಯಪ್",
+      appFullTitle: "ಸೈಬರ್‌ಸೇಫ್ – ಡಿಜಿಟಲ್ ಜಾಗೃತಿ ಆ್ಯಪ್",
       mainNavLabel: "ಮುಖ್ಯ ನ್ಯಾವಿಗೇಷನ್",
       mobileNavLabel: "ಮೊಬೈಲ್ ನ್ಯಾವಿಗೇಷನ್",
       menuToggleAria: "ನ್ಯಾವಿಗೇಷನ್ ಮೆನು ತೆರೆಯಿರಿ ಅಥವಾ ಮುಚ್ಚಿರಿ",
@@ -295,8 +295,8 @@ window.CYBER_DATA = {
       installAppBtn: "ಆ್ಯಪ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ",
       installAppGuideBtn: "Android ನಲ್ಲಿ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡುವ ವಿಧಾನ",
 
-      heroBadge: "ಬನಶಂಕರಿ ಸಮುದಾಯ ಸೈಬರ್ ಜಾಗೃತಿ ಉಪಕ್ರಮ · ಬೆಂಗಳೂರು",
-      heroIntro: "ಬನಶಂಕರಿ ಭಾಗದ ವಿದ್ಯಾರ್ಥಿಗಳು, ಹಿರಿಯ ನಾಗರಿಕರು, ಉದ್ಯೋಗಿಗಳು ಮತ್ತು ಸಣ್ಣ ವ್ಯಾಪಾರಿಗಳಿಗಾಗಿ ಸರಳ ಮತ್ತು ಉಪಯುಕ್ತ ಸೈಬರ್ ಸುರಕ್ಷತಾ ಮಾರ್ಗದರ್ಶಿ. ಆನ್‌ಲೈನ್ ವಂಚನೆಗಳು ಹೇಗೆ ನಡೆಯುತ್ತವೆ, ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್‌ಗಳನ್ನು ಹೇಗೆ ಗುರುತಿಸುವುದು, ಸುರಕ್ಷಿತ UPI ಬಳಕೆ ಹಾಗೂ ತುರ್ತು ಸಂದರ್ಭದಲ್ಲಿ ಏನು ಮಾಡಬೇಕೆಂದು ತಿಳಿಯಿರಿ.",
+      heroBadge: "ಎಚ್ಚರದಿಂದಿರಿ. ಸುರಕ್ಷಿತವಾಗಿರಿ. ಸೈಬರ್ ಜಾಣರಾಗಿರಿ.",
+      heroIntro: "ವಿದ್ಯಾರ್ಥಿಗಳು, ಉದ್ಯೋಗಿಗಳು, ಕುಟುಂಬಗಳು, ಹಿರಿಯ ನಾಗರಿಕರು ಮತ್ತು ಸಣ್ಣ ವ್ಯಾಪಾರಿಗಳು ಸೇರಿದಂತೆ ಪ್ರತಿಯೊಬ್ಬರಿಗಾಗಿ ಸರಳ ಮತ್ತು ಪ್ರಾಯೋಗಿಕ ಸೈಬರ್ ಸುರಕ್ಷತಾ ಮಾರ್ಗದರ್ಶಿ. ಆನ್‌ಲೈನ್ ವಂಚನೆಗಳು ಹೇಗೆ ನಡೆಯುತ್ತವೆ, ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್‌ಗಳನ್ನು ಹೇಗೆ ಪರಿಶೀಲಿಸುವುದು, ಸುರಕ್ಷಿತ ಪಾವತಿ ವಿಧಾನಗಳು ಹಾಗೂ ತುರ್ತು ಸಂದರ್ಭದಲ್ಲಿ ದೂರು ನೀಡುವ ವಿಧಾನವನ್ನು ತಿಳಿಯಿರಿ.",
       heroCtaFrauds: "10 ವಂಚನೆ ವಿಧಗಳನ್ನು ತಿಳಿಯಿರಿ",
       heroCtaQuiz: "ಸುರಕ್ಷತಾ ರಸಪ್ರಶ್ನೆ ಆಡಿ",
       heroCtaChecker: "ಲಿಂಕ್ ಪರಿಶೀಲಿಸಿ",
@@ -331,19 +331,19 @@ window.CYBER_DATA = {
       modReportDesc: "ವಂಚನೆಯಾದ ನಂತರ ತಕ್ಷಣ ಮಾಡಬೇಕಾದ ಕ್ರಮಗಳು, ಸಾಕ್ಷ್ಯಗಳ ಪಟ್ಟಿ, ಬ್ಯಾಂಕ್ ಸಲಹೆ ಮತ್ತು cybercrime.gov.in ಲಿಂಕ್.",
       modQuizTitle: "ಸೈಬರ್ ಸುರಕ್ಷತಾ ರಸಪ್ರಶ್ನೆ",
       modQuizDesc: "16 ಪ್ರಾಯೋಗಿಕ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸಿ, ತಕ್ಷಣದ ವಿವರಣೆ ಪಡೆಯಿರಿ ಮತ್ತು ನಿಮ್ಮ ಅಂಕವನ್ನು ಸಾಧನದಲ್ಲಿ ಉಳಿಸಿ.",
-      modFeedbackTitle: "ಸಮುದಾಯ ಪ್ರತಿಕ್ರಿಯೆ",
-      modFeedbackDesc: "ಈ ಮಾಹಿತಿ ಎಷ್ಟು ಸ್ಪಷ್ಟ ಮತ್ತು ಉಪಯುಕ್ತವಾಗಿದೆ ಎಂಬುದನ್ನು ಹಂಚಿಕೊಳ್ಳಿ. ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಯಿಲ್ಲದೆ ಈ ಸಾಧನದಲ್ಲಿಯೇ ಉಳಿಯುತ್ತದೆ.",
+      modFeedbackTitle: "ಬಳಕೆದಾರರ ಪ್ರತಿಕ್ರಿಯೆ",
+      modFeedbackDesc: "ಈ ಆ್ಯಪ್ ಎಷ್ಟು ಸ್ಪಷ್ಟ ಮತ್ತು ಉಪಯುಕ್ತವಾಗಿದೆ ಎಂಬುದನ್ನು ಹಂಚಿಕೊಳ್ಳಿ. ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಯಿಲ್ಲದೆ ಈ ಸಾಧನದಲ್ಲಿಯೇ ಉಳಿಯುತ್ತದೆ.",
       openModuleBtn: "ವಿಭಾಗ ತೆರೆಯಿರಿ →",
 
-      localSpotlightTitle: "ಬನಶಂಕರಿ, ಬೆಂಗಳೂರಿನಲ್ಲಿ ಕಂಡುಬರುವ ಸಾಮಾನ್ಯ ಸನ್ನಿವೇಶಗಳು",
-      localSpotlightSubtitle: "ನಿವಾಸಿಗಳು, ವಿದ್ಯಾರ್ಥಿಗಳು, ಹಿರಿಯ ನಾಗರಿಕರು ಮತ್ತು ಅಂಗಡಿಯವರು ಎದುರಿಸುವ ನೈಜ ಸನ್ನಿವೇಶಗಳು — ಸುರಕ್ಷಿತವಾಗಿರಲು ಕ್ಲಿಕ್ ಮಾಡಿ.",
-      spotTag1: "ಹಿರಿಯ ನಾಗರಿಕರು ಮತ್ತು ಕುಟುಂಬಗಳು",
-      spotTitle1: "ನಕಲಿ ವಿದ್ಯುತ್ ಬಿಲ್ (BESCOM) ಅಥವಾ ಬ್ಯಾಂಕ್ KYC ಸ್ಥಗಿತ SMS",
+      localSpotlightTitle: "ದೈನಂದಿನ ಜೀವನದಲ್ಲಿ ಕಂಡುಬರುವ ಸಾಮಾನ್ಯ ವಂಚನೆ ಸನ್ನಿವೇಶಗಳು",
+      localSpotlightSubtitle: "ಇಂಟರ್ನೆಟ್ ಮತ್ತು ಸ್ಮಾರ್ಟ್‌ಫೋನ್ ಬಳಕೆದಾರರು ಎದುರಿಸುವ ಸಾಮಾನ್ಯ ಪರಿಸ್ಥಿತಿಗಳು — ಸುರಕ್ಷಿತವಾಗಿರಲು ಯಾವುದೇ ಸನ್ನಿವೇಶವನ್ನು ಕ್ಲಿಕ್ ಮಾಡಿ.",
+      spotTag1: "ಕುಟುಂಬಗಳು ಮತ್ತು ಹಿರಿಯ ನಾಗರಿಕರು",
+      spotTitle1: "ನಕಲಿ ವಿದ್ಯುತ್ ಬಿಲ್ ಅಥವಾ ಬ್ಯಾಂಕ್ KYC ಸ್ಥಗಿತ SMS",
       spotDesc1: "ನೀವು ನೀಡಿದ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಗೆ ಕರೆ ಮಾಡದಿದ್ದರೆ ಅಥವಾ ಲಿಂಕ್ ತೆರೆಯದಿದ್ದರೆ ಇಂದೇ ರಾತ್ರಿ ವಿದ್ಯುತ್ ಅಥವಾ ಬ್ಯಾಂಕ್ ಖಾತೆ ಬಂದ್ ಆಗುತ್ತದೆ ಎಂದು ಹೆದರಿಸುವ ಸಂದೇಶಗಳು.",
       spotBtn1: "ಫಿಶಿಂಗ್ ಮಾರ್ಗದರ್ಶಿ ಓದಿ →",
-      spotTag2: "ಕಿರಾಣಿ ಅಂಗಡಿಗಳು ಮತ್ತು ಮಾರಾಟಗಾರರು",
+      spotTag2: "ಅಂಗಡಿಗಳು ಮತ್ತು ಆನ್‌ಲೈನ್ ಮಾರಾಟಗಾರರು",
       spotTitle2: "\"ಹಣ ಪಡೆಯಲು ಈ QR ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ\"",
-      spotDesc2: "ಆನ್‌ಲೈನ್ ಖರೀದಿದಾರರಂತೆ ನಟಿಸುವ ವಂಚಕರು ಹಣ ಕಳುಹಿಸುವುದಾಗಿ ಹೇಳಿ ಅಂಗಡಿಯವರಿಗೆ QR ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ UPI PIN ಹಾಕಲು ಹೇಳುತ್ತಾರೆ.",
+      spotDesc2: "ಆನ್‌ಲೈನ್ ಖರೀದಿದಾರರಂತೆ ನಟಿಸುವ ವಂಚಕರು ಹಣ ಕಳುಹಿಸುವುದಾಗಿ ಹೇಳಿ ಮಾರಾಟಗಾರರಿಗೆ QR ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ UPI PIN ಹಾಕಲು ಹೇಳುತ್ತಾರೆ.",
       spotBtn2: "QR ಕೋಡ್ ವಂಚನೆ ಮಾರ್ಗದರ್ಶಿ ಓದಿ →",
       spotTag3: "ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಉದ್ಯೋಗಾಕಾಂಕ್ಷಿಗಳು",
       spotTitle3: "ಮನೆಯಿಂದಲೇ ಪಾರ್ಟ್-ಟೈಮ್ ಕೆಲಸ ಮತ್ತು ಮುಂಗಡ ಹಣದ ಬಲೆ",
@@ -352,7 +352,7 @@ window.CYBER_DATA = {
 
       module2Kicker: "ವಿಭಾಗ 2 · ವಂಚನೆ ಜಾಗೃತಿ",
       fraudsPageTitle: "ಸೈಬರ್ ವಂಚನೆಯ ವಿಧಗಳು",
-      fraudsPageIntro: "ಪ್ರಮುಖ 10 ಡಿಜಿಟಲ್ ವಂಚನೆಗಳು ಹೇಗೆ ನಡೆಯುತ್ತವೆ, ಎಚ್ಚರಿಕೆಯ ಚಿಹ್ನೆಗಳು, ಸ್ಥಳೀಯ ಉದಾಹರಣೆಗಳು ಮತ್ತು ತಡೆಗಟ್ಟುವ ಕ್ರಮಗಳನ್ನು ತಿಳಿಯಿರಿ.",
+      fraudsPageIntro: "ಪ್ರಮುಖ 10 ಡಿಜಿಟಲ್ ವಂಚನೆಗಳು ಹೇಗೆ ನಡೆಯುತ್ತವೆ, ಎಚ್ಚರಿಕೆಯ ಚಿಹ್ನೆಗಳು, ಪ್ರಾಯೋಗಿಕ ಉದಾಹರಣೆಗಳು ಮತ್ತು ತಡೆಗಟ್ಟುವ ಕ್ರಮಗಳನ್ನು ತಿಳಿಯಿರಿ.",
       fraudSearchLabel: "ವಂಚನೆಯ ವಿಧಗಳನ್ನು ಹುಡುಕಿ",
       fraudSearchPlaceholder: "ಪದದಿಂದ ಹುಡುಕಿ (ಉದಾ: UPI, OTP, QR, ಉದ್ಯೋಗ, SIM, ಫಿಶಿಂಗ್)...",
       clearBtn: "ಅಳಿಸಿ",
@@ -369,7 +369,7 @@ window.CYBER_DATA = {
       lblWhatIs: "1. ಈ ವಂಚನೆ ಎಂದರೇನು?",
       lblHowHappens: "2. ಇದು ಹೇಗೆ ನಡೆಯುತ್ತದೆ?",
       lblWarningSigns: "3. ಸಾಮಾನ್ಯ ಎಚ್ಚರಿಕೆಯ ಚಿಹ್ನೆಗಳು",
-      lblExample: "4. ನೈಜ ಸಮುದಾಯ ಉದಾಹರಣೆ",
+      lblExample: "4. ನೈಜ ಉದಾಹರಣೆ",
       lblPrevent: "5. ಇದನ್ನು ತಡೆಯುವುದು ಹೇಗೆ?",
       lblWhatToDo: "6. ವಂಚನೆ ಎದುರಾದರೆ ಏನು ಮಾಡಬೇಕು?",
       goTo1930Btn: "1930 ದೂರು ಮಾರ್ಗದರ್ಶಿ ತೆರೆಯಿರಿ →",
@@ -437,7 +437,7 @@ window.CYBER_DATA = {
       step3Title: "ಆನ್‌ಲೈನ್ ದೂರು ದಾಖಲಿಸಿ ಮತ್ತು ಸಂಖ್ಯೆ ಉಳಿಸಿ",
       step3Desc: "https://cybercrime.gov.in/ ನಲ್ಲಿ ವಿವರಗಳನ್ನು ಸಲ್ಲಿಸಿ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪರಿಶೀಲನೆಗಾಗಿ ಸಿಗುವ Acknowledgement Number ಅನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ಇಟ್ಟುಕೊಳ್ಳಿ.",
       step4Title: "ಹತ್ತಿರದ ಪೊಲೀಸ್ / ಸೈಬರ್ ಠಾಣೆಗೆ ಭೇಟಿ ನೀಡಿ",
-      step4Desc: "ಬೆಂಗಳೂರು ನಿವಾಸಿಗಳು ಮುದ್ರಿತ ಸ್ಕ್ರೀನ್‌ಶಾಟ್‌ಗಳು, ಬ್ಯಾಂಕ್ ಸ್ಟೇಟ್‌ಮೆಂಟ್ ಮತ್ತು 1930 ದೂರು ಸಂಖ್ಯೆಯೊಂದಿಗೆ ಹತ್ತಿರದ ಪೊಲೀಸ್ ಅಥವಾ ಸೈಬರ್ ಕ್ರೈಮ್ ಠಾಣೆಗೆ ಭೇಟಿ ನೀಡಿ.",
+      step4Desc: "ಮುದ್ರಿತ ಸ್ಕ್ರೀನ್‌ಶಾಟ್‌ಗಳು, ಬ್ಯಾಂಕ್ ಸ್ಟೇಟ್‌ಮೆಂಟ್ ಮತ್ತು 1930 ದೂರು ಸಂಖ್ಯೆಯೊಂದಿಗೆ ಹತ್ತಿರದ ಪೊಲೀಸ್ ಅಥವಾ ಸೈಬರ್ ಕ್ರೈಮ್ ಠಾಣೆಗೆ ಭೇಟಿ ನೀಡಿ.",
       evidenceHeading: "ಕಾಪಾಡಿಕೊಳ್ಳಬೇಕಾದ ಮಾಹಿತಿ ಮತ್ತು ಸಾಕ್ಷ್ಯಗಳು",
       evidenceSub: "ನೀವು ಸಂಗ್ರಹಿಸಿದ ಪ್ರತಿಯೊಂದು ಅಂಶವನ್ನು ಗುರುತಿಸಿ (ನಿಮ್ಮ ಸಾಧನದಲ್ಲಿಯೇ ಉಳಿಯುತ್ತದೆ):",
       neverShareHeading: "ಪ್ರಮುಖ ಸುರಕ್ಷತಾ ಎಚ್ಚರಿಕೆಗಳು",
@@ -464,15 +464,15 @@ window.CYBER_DATA = {
       quizBadgeMid: "ಜಾಗೃತ ನಾಗರಿಕ",
       quizBadgeLow: "ಹೆಚ್ಚಿನ ಅಭ್ಯಾಸ ಅಗತ್ಯವಿದೆ",
       quizResultHeadHigh: "ಅತ್ಯುತ್ತಮ ಸೈಬರ್ ಸುರಕ್ಷತಾ ಜಾಗೃತಿ!",
-      quizResultMsgHigh: "ನೀವು ಬಹುತೇಕ ಎಲ್ಲಾ ವಂಚನೆಯ ಬಲೆಗಳನ್ನು ಸರಿಯಾಗಿ ಗುರುತಿಸಿದ್ದೀರಿ. ಬನಶಂಕರಿಯ ಹಿರಿಯರು ಮತ್ತು ನೆರೆಹೊರೆಯವರೊಂದಿಗೆ ಈ ಸಲಹೆಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳಿ!",
+      quizResultMsgHigh: "ನೀವು ಬಹುತೇಕ ಎಲ್ಲಾ ವಂಚನೆಯ ಬಲೆಗಳನ್ನು ಸರಿಯಾಗಿ ಗುರುತಿಸಿದ್ದೀರಿ. ಸ್ನೇಹಿತರು, ಕುಟುಂಬದವರು ಮತ್ತು ಹಿರಿಯರೊಂದಿಗೆ ಈ ಸಲಹೆಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳಿ!",
       quizResultHeadMid: "ಉತ್ತಮ ಜಾಗೃತಿ — ಸದಾ ಎಚ್ಚರವಾಗಿರಿ!",
       quizResultMsgMid: "ನಿಮಗೆ ಹಲವು ಮೂಲಭೂತ ನಿಯಮಗಳು ತಿಳಿದಿವೆ. ಕೆಳಗಿನ ತಪ್ಪಾದ ಪ್ರಶ್ನೆಗಳನ್ನು ಒಮ್ಮೆ ನೋಡಿದರೆ ಇನ್ನಷ್ಟು ಸುರಕ್ಷಿತರಾಗಬಹುದು.",
       quizResultHeadLow: "ಸುರಕ್ಷಿತವಾಗಿರಲು ಇನ್ನಷ್ಟು ಕಲಿಯಿರಿ",
       quizResultMsgLow: "ವಂಚಕರು ಆತುರ ಮತ್ತು ಗೊಂದಲವನ್ನು ಬಳಸಿಕೊಳ್ಳುತ್ತಾರೆ. ದಯವಿಟ್ಟು 10 ವಂಚನೆ ಮಾರ್ಗದರ್ಶಿಗಳು ಮತ್ತು ಸುರಕ್ಷತಾ ಸಲಹೆಗಳನ್ನು ಓದಿ ಮತ್ತೆ ರಸಪ್ರಶ್ನೆ ಆಡಿ!",
 
-      module8Kicker: "ವಿಭಾಗ 8 · ಸಮುದಾಯ ಅಭಿಪ್ರಾಯ",
-      feedbackPageTitle: "ಸಮುದಾಯ ಪ್ರತಿಕ್ರಿಯೆ",
-      feedbackPageIntro: "ಬನಶಂಕರಿ ನಿವಾಸಿಗಳಿಗಾಗಿ ಈ ಜಾಗೃತಿ ಪೋರ್ಟಲ್ ಅನ್ನು ಇನ್ನಷ್ಟು ಉತ್ತಮಗೊಳಿಸಲು ಸಹಾಯ ಮಾಡಿ. ಮಾಹಿತಿ ಎಷ್ಟು ಸುಲಭವಾಗಿತ್ತು ಎಂಬುದನ್ನು ತಿಳಿಸಿ.",
+      module8Kicker: "ವಿಭಾಗ 8 · ನಿಮ್ಮ ಅಭಿಪ್ರಾಯ",
+      feedbackPageTitle: "ಬಳಕೆದಾರರ ಪ್ರತಿಕ್ರಿಯೆ",
+      feedbackPageIntro: "ಎಲ್ಲರಿಗೂ ಸೈಬರ್‌ಸೇಫ್ – ಡಿಜಿಟಲ್ ಜಾಗೃತಿ ಆ್ಯಪ್ ಅನ್ನು ಇನ್ನಷ್ಟು ಉತ್ತಮಗೊಳಿಸಲು ಸಹಾಯ ಮಾಡಿ. ಮಾಹಿತಿ ಎಷ್ಟು ಸುಲಭವಾಗಿತ್ತು ಎಂಬುದನ್ನು ತಿಳಿಸಿ.",
       feedbackPrivacyTitle: "ಗೌಪ್ಯತೆಗೆ ಆದ್ಯತೆ · ನಿಮ್ಮ ಸಾಧನದಲ್ಲಿ ಮಾತ್ರ ಉಳಿಯುತ್ತದೆ",
       feedbackPrivacyBody: "ಈ ಆವೃತ್ತಿಯಲ್ಲಿ, ಪ್ರತಿಕ್ರಿಯೆಯು ಬ್ರೌಸರ್ LocalStorage ಬಳಸಿ ನಿಮ್ಮ ಪ್ರಸ್ತುತ ಸಾಧನದಲ್ಲಿ ಮಾತ್ರ ಉಳಿಯುತ್ತದೆ. ಯಾವುದೇ ಬಾಹ್ಯ ಸರ್ವರ್‌ಗೆ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ. ದಯವಿಟ್ಟು ನಿಮ್ಮ ಹೆಸರು, ಫೋನ್ ಸಂಖ್ಯೆ, ಇಮೇಲ್, OTP, ಪಾಸ್‌ವರ್ಡ್, UPI PIN ಅಥವಾ ಬ್ಯಾಂಕ್ ವಿವರಗಳನ್ನು ನಮೂದಿಸಬೇಡಿ.",
       fbRatingLabel: "1. ಒಟ್ಟಾರೆ ತೃಪ್ತಿ ರೇಟಿಂಗ್ *",
@@ -513,7 +513,7 @@ window.CYBER_DATA = {
       installModalTitle: "Android ಮತ್ತು ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಆ್ಯಪ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ",
       closeModalAria: "ಪಾಪ್-ಅಪ್ ಮುಚ್ಚಿ",
       nativeInstallReady: "ಆಫ್‌ಲೈನ್ ಬಳಕೆಗಾಗಿ ಒಂದು ಕ್ಲಿಕ್‌ನಲ್ಲಿ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಲು ನಿಮ್ಮ ಬ್ರೌಸರ್ ಬೆಂಬಲಿಸುತ್ತದೆ.",
-      installNowBtn: "ಈಗಲೇ ಸೈಬರ್ ಸುರಕ್ಷಾ ಆ್ಯಪ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ",
+      installNowBtn: "ಈಗಲೇ ಸೈಬರ್‌ಸೇಫ್ ಆ್ಯಪ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ",
       androidStepsHeading: "Android ಫೋನ್‌ನಲ್ಲಿ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡುವ ವಿಧಾನ (Chrome / Edge)",
       androidStep1: "ನಿಮ್ಮ Android ಫೋನ್‌ನ Google Chrome ನಲ್ಲಿ HTTPS (ಅಥವಾ ಬೆಂಬಲಿತ ಸ್ಥಳೀಯ ಲಿಂಕ್) ಮೂಲಕ ಈ ಆ್ಯಪ್ ತೆರೆಯಿರಿ.",
       androidStep2: "ಬ್ರೌಸರ್‌ನ ಮೇಲಿನ ಬಲ ಮೂಲೆಯಲ್ಲಿರುವ 3-ಚುಕ್ಕೆಗಳ ಮೆನು (⋮) ಟ್ಯಾಪ್ ಮಾಡಿ.",
@@ -521,12 +521,12 @@ window.CYBER_DATA = {
       androidStep4: "ಆ್ಯಪ್ ಐಕಾನ್ ನಿಮ್ಮ ಹೋಮ್ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ಕಾಣಿಸುತ್ತದೆ ಮತ್ತು ಆಫ್‌ಲೈನ್ ಸೌಲಭ್ಯದೊಂದಿಗೆ ಮೊಬೈಲ್ ಆ್ಯಪ್‌ನಂತೆ ತೆರೆಯುತ್ತದೆ.",
       pwaNotApkNote: "ಸೂಚನೆ: ಇದು Progressive Web App (PWA) ಆಗಿದೆ, APK ಇನ್‌ಸ್ಟಾಲರ್ ಫೈಲ್ ಅಲ್ಲ. Play Store ಡೌನ್‌ಲೋಡ್ ಇಲ್ಲದೆಯೇ ಬ್ರೌಸರ್ ಮೂಲಕ ಸುರಕ್ಷಿತವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ.",
 
-      footerProjectInfo: "ಬೆಂಗಳೂರಿನ ಬನಶಂಕರಿ ಭಾಗದ ವಿದ್ಯಾರ್ಥಿಗಳು, ಹಿರಿಯ ನಾಗರಿಕರು, ಉದ್ಯೋಗಿಗಳು ಮತ್ತು ಸಣ್ಣ ವ್ಯಾಪಾರಿಗಳಿಗಾಗಿ ರೂಪಿಸಲಾದ ಕಾಲೇಜು ಸಮುದಾಯ / ಸಾಮಾಜಿಕ ಜಾಗೃತಿ ಯೋಜನೆ.",
+      footerProjectInfo: "ಎಚ್ಚರದಿಂದಿರಿ. ಸುರಕ್ಷಿತವಾಗಿರಿ. ಸೈಬರ್ ಜಾಣರಾಗಿರಿ. ಪ್ರತಿಯೊಬ್ಬ ಇಂಟರ್ನೆಟ್ ಮತ್ತು ಸ್ಮಾರ್ಟ್‌ಫೋನ್ ಬಳಕೆದಾರರಿಗಾಗಿ ರೂಪಿಸಲಾದ ಸಾರ್ವಜನಿಕ ಸೈಬರ್ ಸುರಕ್ಷತೆ ಮತ್ತು ಡಿಜಿಟಲ್ ವಂಚನೆ ಜಾಗೃತಿ ವೆಬ್ ಅಪ್ಲಿಕೇಶನ್.",
       footerDisclaimer: "ಶೈಕ್ಷಣಿಕ ಉದ್ದೇಶಕ್ಕಾಗಿ ಮಾತ್ರ. ಯಾವುದೇ ವೈಯಕ್ತಿಕ ಡೇಟಾವನ್ನು ಸಂಗ್ರಹಿಸಲಾಗುವುದಿಲ್ಲ ಅಥವಾ ಸರ್ವರ್‌ಗೆ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ.",
       footerQuickLinks: "ತ್ವರಿತ ನ್ಯಾವಿಗೇಷನ್",
       footerEmergencyTitle: "ತುರ್ತು ದೂರು (ಭಾರತ)",
       footerHelplineText: "ರಾಷ್ಟ್ರೀಯ ಸೈಬರ್ ಅಪರಾಧ ಸಹಾಯವಾಣಿ: 1930 (24×7)",
-      footerCopy: "ಬನಶಂಕರಿ ಸಮುದಾಯ ಸೈಬರ್ ಜಾಗೃತಿ ಉಪಕ್ರಮ · ಆಫ್‌ಲೈನ್-ಸಿದ್ಧ PWA"
+      footerCopy: "ಸೈಬರ್‌ಸೇಫ್ – ಡಿಜಿಟಲ್ ಜಾಗೃತಿ ಆ್ಯಪ್ · ಎಚ್ಚರದಿಂದಿರಿ. ಸುರಕ್ಷಿತವಾಗಿರಿ. ಸೈಬರ್ ಜಾಣರಾಗಿರಿ."
     }
   },
 
@@ -583,7 +583,7 @@ window.CYBER_DATA = {
           "Urgency or pressure while staying on a voice call so you do not read the screen carefully.",
           "Unfamiliar UPI IDs like 'refund.support@...' asking you to accept a request."
         ],
-        example: "A Banashankari resident lists an old study table online for Rs. 3,000. A buyer calls, says they transferred Rs. 3,000, and sends a Rs. 3,000 collect request claiming 'Just enter your UPI PIN to accept the payment.' Entering the PIN deducts Rs. 3,000 from the seller's account instead.",
+        example: "An online seller lists an old study table for Rs. 3,000. A buyer calls, says they transferred Rs. 3,000, and sends a Rs. 3,000 collect request claiming 'Just enter your UPI PIN to accept the payment.' Entering the PIN deducts Rs. 3,000 from the seller's account instead.",
         prevent: [
           "Remember the golden rule: You NEVER need a UPI PIN to receive money.",
           "Read every UPI screen carefully—check whether it says 'Sending to' or 'Paying'.",
@@ -609,7 +609,7 @@ window.CYBER_DATA = {
           "ನೀವು ಸ್ಕ್ರೀನ್ ಸರಿಯಾಗಿ ಓದದಂತೆ ತಡೆಯಲು ಫೋನ್ ಕರೆಯಲ್ಲಿ ಆತುರ ಪಡಿಸುವುದು.",
           "'refund.support' ನಂತಹ ಅಪರಿಚಿತ UPI ID ಗಳಿಂದ ವಿನಂತಿ ಬರುವುದು."
         ],
-        example: "ಬನಶಂಕರಿಯ ನಿವಾಸಿಯೊಬ್ಬರು ಹಳೆಯ ಸ್ಟಡಿ ಟೇಬಲ್ ಅನ್ನು 3,000 ರೂ.ಗೆ ಮಾರಾಟಕ್ಕೆ ಹಾಕುತ್ತಾರೆ. ಒಬ್ಬ ಖರೀದಿದಾರ ಕರೆ ಮಾಡಿ 3,000 ರೂ. ಕಳುಹಿಸಿದ್ದೇನೆ, 'ಹಣ ಸ್ವೀಕರಿಸಲು ನಿಮ್ಮ UPI PIN ಹಾಕಿ' ಎಂದು ಕಲೆಕ್ಟ್ ವಿನಂತಿ ಕಳುಹಿಸುತ್ತಾನೆ. PIN ಹಾಕಿದ ತಕ್ಷಣ ಮಾರಾಟಗಾರರ ಖಾತೆಯಿಂದಲೇ ಹಣ ಕಡಿತವಾಗುತ್ತದೆ.",
+        example: "ಆನ್‌ಲೈನ್ ಮಾರಾಟಗಾರರೊಬ್ಬರು ಹಳೆಯ ಸ್ಟಡಿ ಟೇಬಲ್ ಅನ್ನು 3,000 ರೂ.ಗೆ ಮಾರಾಟಕ್ಕೆ ಹಾಕುತ್ತಾರೆ. ಒಬ್ಬ ಖರೀದಿದಾರ ಕರೆ ಮಾಡಿ 3,000 ರೂ. ಕಳುಹಿಸಿದ್ದೇನೆ, 'ಹಣ ಸ್ವೀಕರಿಸಲು ನಿಮ್ಮ UPI PIN ಹಾಕಿ' ಎಂದು ಕಲೆಕ್ಟ್ ವಿನಂತಿ ಕಳುಹಿಸುತ್ತಾನೆ. PIN ಹಾಕಿದ ತಕ್ಷಣ ಮಾರಾಟಗಾರರ ಖಾತೆಯಿಂದಲೇ ಹಣ ಕಡಿತವಾಗುತ್ತದೆ.",
         prevent: [
           "ಮುಖ್ಯ ನಿಯಮ ನೆನಪಿಡಿ: ಹಣ ಪಡೆಯಲು ಎಂದಿಗೂ UPI PIN ಅಗತ್ಯವಿಲ್ಲ.",
           "ಪ್ರತಿ UPI ಸ್ಕ್ರೀನ್ ಅನ್ನು ಗಮನವಿಟ್ಟು ಓದಿ — 'Paying' ಎಂದು ಇದೆಯೇ ಪರಿಶೀಲಿಸಿ.",
@@ -641,7 +641,7 @@ window.CYBER_DATA = {
           "Asking you to download AnyDesk, TeamViewer, or APK apps to 'verify KYC'.",
           "Calling from a normal 10-digit mobile number claiming to be a bank manager."
         ],
-        example: "A senior citizen in Banashankari Stage II receives a call saying their pension KYC is incomplete and their account will freeze tonight. The caller asks for the SMS OTP 'just to confirm identity,' then uses it to authorize a net-banking transfer.",
+        example: "A senior citizen receives a call saying their pension KYC is incomplete and their account will freeze tonight. The caller asks for the SMS OTP 'just to confirm identity,' then uses it to authorize a net-banking transfer.",
         prevent: [
           "Never share an OTP with anyone—not even someone claiming to be bank staff or police.",
           "Read the SMS carefully: it clearly mentions the amount and purpose of the OTP.",
@@ -667,7 +667,7 @@ window.CYBER_DATA = {
           "KYC ಅಪ್‌ಡೇಟ್ ಹೆಸರಿನಲ್ಲಿ AnyDesk, TeamViewer ಅಥವಾ .apk ಆ್ಯಪ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಲು ಹೇಳುವುದು.",
           "ಸಾಮಾನ್ಯ 10 ಅಂಕಿಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯಿಂದ ಬ್ಯಾಂಕ್ ಮ್ಯಾನೇಜರ್ ಎಂದು ಕರೆ ಮಾಡುವುದು."
         ],
-        example: "ಬನಶಂಕರಿ 2ನೇ ಹಂತದ ಹಿರಿಯ ನಾಗರಿಕರೊಬ್ಬರಿಗೆ ಪಿಂಚಣಿ KYC ಬಾಕಿ ಇದೆ, ಇಂದೇ ಖಾತೆ ಬಂದ್ ಆಗುತ್ತದೆ ಎಂದು ಕರೆ ಬರುತ್ತದೆ. 'ಗುರುತು ದೃಢೀಕರಿಸಲು' SMS OTP ಕೇಳಿ, ಅದರ ಮೂಲಕ ನೆಟ್ ಬ್ಯಾಂಕಿಂಗ್ ಹಣ ವರ್ಗಾವಣೆ ಮಾಡಲಾಗುತ್ತದೆ.",
+        example: "ಹಿರಿಯ ನಾಗರಿಕರೊಬ್ಬರಿಗೆ ಪಿಂಚಣಿ KYC ಬಾಕಿ ಇದೆ, ಇಂದೇ ಖಾತೆ ಬಂದ್ ಆಗುತ್ತದೆ ಎಂದು ಕರೆ ಬರುತ್ತದೆ. 'ಗುರುತು ದೃಢೀಕರಿಸಲು' SMS OTP ಕೇಳಿ, ಅದರ ಮೂಲಕ ನೆಟ್ ಬ್ಯಾಂಕಿಂಗ್ ಹಣ ವರ್ಗಾವಣೆ ಮಾಡಲಾಗುತ್ತದೆ.",
         prevent: [
           "ಬ್ಯಾಂಕ್ ಸಿಬ್ಬಂದಿ ಅಥವಾ ಪೊಲೀಸ್ ಎಂದು ಹೇಳುವವರಿಗೂ ಎಂದಿಗೂ OTP ಹಂಚಿಕೊಳ್ಳಬೇಡಿ.",
           "SMS ಸಂದೇಶವನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಓದಿ — ಅದರಲ್ಲಿ ಹಣದ ಮೊತ್ತ ಮತ್ತು ಉದ್ದೇಶ ಬರೆದಿರುತ್ತದೆ.",
@@ -685,24 +685,24 @@ window.CYBER_DATA = {
     {
       id: "phishing",
       category: "web",
-      keywords: "phishing sms email bescom electricity bill pan kyc link tax refund",
+      keywords: "phishing sms email electricity utility bill pan kyc link tax refund",
       icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>',
       en: {
         title: "3. Phishing Attacks",
         categoryLabel: "Web & Social",
         summary: "Fake SMS, WhatsApp messages, or emails disguised as trusted organizations containing dangerous links.",
-        whatIs: "Phishing is a technique where attackers send fake messages pretending to be your bank, electricity board (like BESCOM), Income Tax department, or courier company to steal login details or money.",
+        whatIs: "Phishing is a technique where attackers send fake messages pretending to be your bank, electricity provider, tax department, or courier company to steal login details or money.",
         howItHappens: "You receive an urgent message with a shortened or strange link—for example, claiming your electricity will be disconnected tonight or an income tax refund is waiting. Clicking the link opens a fake form asking for card details or net-banking passwords.",
         warningSigns: [
           "Message creates panic ('Urgent: Disconnection at 9:30 PM tonight').",
           "Sent from a personal mobile number instead of an official sender ID.",
-          "Suspicious or misspelled links like bit.ly/... or bescom-pay.xyz.",
+          "Suspicious or misspelled links like bit.ly/... or bill-update-pay.xyz.",
           "Spelling mistakes and requests for PIN, CVV, or net-banking password."
         ],
-        example: "Many Bengaluru households receive an SMS saying: 'Dear consumer, your BESCOM electricity power will be disconnected tonight because your previous month bill was not updated. Call 98XXXX or click bit.ly/bescom-pay.' Calling or clicking leads straight to scammers.",
+        example: "Many households receive an SMS saying: 'Dear consumer, your electricity connection will be disconnected tonight because your previous month bill was not updated. Call 98XXXX or click bit.ly/bill-pay-now.' Calling or clicking leads straight to scammers.",
         prevent: [
           "Do not click links inside unexpected SMS, WhatsApp forwards, or emails.",
-          "Check utility bills only through official apps (like BESCOM Mithra) or trusted UPI billers.",
+          "Check utility bills only through official utility provider apps or verified UPI billers.",
           "Use our Suspicious Link Awareness Checker to inspect unfamiliar URLs before trusting them.",
           "Verify sender phone numbers and domain names independently."
         ],
@@ -717,18 +717,18 @@ window.CYBER_DATA = {
         title: "3. ಫಿಶಿಂಗ್ ದಾಳಿಗಳು (Phishing)",
         categoryLabel: "ವೆಬ್ ಮತ್ತು ಸಾಮಾಜಿಕ ಜಾಲತಾಣ",
         summary: "ನಂಬಿಕಸ್ತ ಸಂಸ್ಥೆಗಳ ಹೆಸರಿನಲ್ಲಿ ಅಪಾಯಕಾರಿ ಲಿಂಕ್‌ಗಳನ್ನು ಹೊಂದಿರುವ ನಕಲಿ SMS, WhatsApp ಅಥವಾ ಇಮೇಲ್ ಕಳುಹಿಸುವುದು.",
-        whatIs: "ಫಿಶಿಂಗ್ ಎಂದರೆ ಬ್ಯಾಂಕ್, ವಿದ್ಯುತ್ ಮಂಡಳಿ (BESCOM), ಆದಾಯ ತೆರಿಗೆ ಇಲಾಖೆ ಅಥವಾ ಕೊರಿಯರ್ ಸಂಸ್ಥೆಯ ಹೆಸರಿನಲ್ಲಿ ನಕಲಿ ಸಂದೇಶ ಕಳುಹಿಸಿ ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ವಿವರಗಳು ಮತ್ತು ಹಣ ಕದಿಯುವ ತಂತ್ರವಾಗಿದೆ.",
+        whatIs: "ಫಿಶಿಂಗ್ ಎಂದರೆ ಬ್ಯಾಂಕ್, ವಿದ್ಯುತ್ ಮಂಡಳಿ, ಆದಾಯ ತೆರಿಗೆ ಇಲಾಖೆ ಅಥವಾ ಕೊರಿಯರ್ ಸಂಸ್ಥೆಯ ಹೆಸರಿನಲ್ಲಿ ನಕಲಿ ಸಂದೇಶ ಕಳುಹಿಸಿ ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ವಿವರಗಳು ಮತ್ತು ಹಣ ಕದಿಯುವ ತಂತ್ರವಾಗಿದೆ.",
         howItHappens: "ಇಂದೇ ರಾತ್ರಿ ವಿದ್ಯುತ್ ಕಡಿತವಾಗುತ್ತದೆ ಅಥವಾ ತೆರಿಗೆ ರೀಫಂಡ್ ಬಂದಿದೆ ಎಂಬ ಆತುರದ ಸಂದೇಶದೊಂದಿಗೆ ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್ ಕಳುಹಿಸಲಾಗುತ್ತದೆ. ಆ ಲಿಂಕ್ ಒತ್ತಿದಾಗ ಕಾರ್ಡ್ ಅಥವಾ ನೆಟ್ ಬ್ಯಾಂಕಿಂಗ್ ವಿವರ ಕೇಳುವ ನಕಲಿ ಪುಟ ತೆರೆಯುತ್ತದೆ.",
         warningSigns: [
           "ಭಯ ಹುಟ್ಟಿಸುವ ಸಂದೇಶಗಳು ('ತುರ್ತು: ಇಂದು ರಾತ್ರಿ 9:30 ಕ್ಕೆ ಸಂಪರ್ಕ ಕಡಿತ').",
           "ಅಧಿಕೃತ ಐಡಿ ಬದಲು ಸಾಮಾನ್ಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯಿಂದ ಸಂದೇಶ ಬರುವುದು.",
-          "bit.ly/... ಅಥವಾ bescom-pay.xyz ನಂತಹ ತಪ್ಪು ಅಥವಾ ವಿಚಿತ್ರ ಲಿಂಕ್‌ಗಳು.",
+          "bit.ly/... ಅಥವಾ bill-update-pay.xyz ನಂತಹ ತಪ್ಪು ಅಥವಾ ವಿಚಿತ್ರ ಲಿಂಕ್‌ಗಳು.",
           "ಕಾಗುಣಿತ ದೋಷಗಳು ಹಾಗೂ PIN, CVV ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್ ಕೇಳುವುದು."
         ],
-        example: "ಬೆಂಗಳೂರಿನ ಹಲವು ಮನೆಗಳಿಗೆ 'ನಿಮ್ಮ ಹಿಂದಿನ ತಿಂಗಳ BESCOM ಬಿಲ್ ಅಪ್‌ಡೇಟ್ ಆಗದ ಕಾರಣ ಇಂದು ರಾತ್ರಿ ವಿದ್ಯುತ್ ಕಡಿತಗೊಳ್ಳಲಿದೆ, ತಕ್ಷಣ ಈ ಸಂಖ್ಯೆಗೆ ಕರೆ ಮಾಡಿ ಅಥವಾ ಲಿಂಕ್ ಕ್ಲಿಕ್ ಮಾಡಿ' ಎಂಬ SMS ಬರುತ್ತದೆ. ಇದು ಸಂಪೂರ್ಣ ನಕಲಿ ಜಾಲವಾಗಿದೆ.",
+        example: "ಹಲವು ಗ್ರಾಹಕರಿಗೆ 'ನಿಮ್ಮ ಹಿಂದಿನ ತಿಂಗಳ ವಿದ್ಯುತ್ ಬಿಲ್ ಅಪ್‌ಡೇಟ್ ಆಗದ ಕಾರಣ ಇಂದು ರಾತ್ರಿ ವಿದ್ಯುತ್ ಕಡಿತಗೊಳ್ಳಲಿದೆ, ತಕ್ಷಣ ಈ ಸಂಖ್ಯೆಗೆ ಕರೆ ಮಾಡಿ ಅಥವಾ ಲಿಂಕ್ ಕ್ಲಿಕ್ ಮಾಡಿ' ಎಂಬ SMS ಬರುತ್ತದೆ. ಇದು ಸಂಪೂರ್ಣ ನಕಲಿ ಜಾಲವಾಗಿದೆ.",
         prevent: [
           "ಅನಿರೀಕ್ಷಿತ SMS, WhatsApp ಅಥವಾ ಇಮೇಲ್‌ನಲ್ಲಿರುವ ಲಿಂಕ್‌ಗಳನ್ನು ಕ್ಲಿಕ್ ಮಾಡಬೇಡಿ.",
-          "ವಿದ್ಯುತ್ ಬಿಲ್ ಅನ್ನು ಅಧಿಕೃತ ಆ್ಯಪ್ (BESCOM Mithra) ಅಥವಾ ವಿಶ್ವಾಸಾರ್ಹ UPI ಆ್ಯಪ್ ಮೂಲಕವೇ ನೋಡಿ.",
+          "ವಿದ್ಯುತ್ ಬಿಲ್ ಅನ್ನು ಅಧಿಕೃತ ಪೂರೈಕೆದಾರರ ಆ್ಯಪ್ ಅಥವಾ ವಿಶ್ವಾಸಾರ್ಹ UPI ಆ್ಯಪ್ ಮೂಲಕವೇ ನೋಡಿ.",
           "ಅಪರಿಚಿತ ಲಿಂಕ್‌ಗಳನ್ನು ನಂಬುವ ಮೊದಲು ನಮ್ಮ 'ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್ ಪರಿಶೀಲಕ' ಬಳಸಿ ಪರೀಕ್ಷಿಸಿ.",
           "ಸಂದೇಶ ಕಳುಹಿಸಿದ ಸಂಖ್ಯೆ ಮತ್ತು ವೆಬ್‌ಸೈಟ್ ಹೆಸರನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ದೃಢೀಕರಿಸಿ."
         ],
@@ -757,7 +757,7 @@ window.CYBER_DATA = {
           "The website listing looks rushed or lacks an official company domain.",
           "They demand your UPI PIN or ATM card CVV to process a refund."
         ],
-        example: "A working professional in Banashankari notices a failed metro/bus recharge and searches Google for 'UPI customer care number.' They call the top ad result; the fake agent makes them install a remote support app and steals Rs. 18,000 from their account.",
+        example: "A working professional notices a failed travel pass recharge and searches Google for 'UPI customer care number.' They call the top ad result; the fake agent makes them install a remote support app and steals Rs. 18,000 from their account.",
         prevent: [
           "NEVER pick customer care numbers from random search engine results or Google Maps comments.",
           "Get support numbers only from the official mobile app's Help section, official website, or the back of your bank card.",
@@ -783,7 +783,7 @@ window.CYBER_DATA = {
           "ವೆಬ್‌ಸೈಟ್ ವಿಳಾಸ ಅಧಿಕೃತ ಕಂಪನಿಯದ್ದಲ್ಲದಿರುವುದು.",
           "ರೀಫಂಡ್ ಪ್ರಕ್ರಿಯೆಗೆ ನಿಮ್ಮ UPI PIN ಅಥವಾ ATM CVV ಕೇಳುವುದು."
         ],
-        example: "ಬನಶಂಕರಿಯ ಉದ್ಯೋಗಿಯೊಬ್ಬರು ರೀಚಾರ್ಜ್ ವಿಫಲವಾದಾಗ ಗೂಗಲ್‌ನಲ್ಲಿ 'UPI customer care number' ಎಂದು ಹುಡುಕಿ ಮೇಲಿದ್ದ ಸಂಖ್ಯೆಗೆ ಕರೆ ಮಾಡುತ್ತಾರೆ. ನಕಲಿ ಪ್ರತಿನಿಧಿ ರಿಮೋಟ್ ಆ್ಯಪ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿಸಿ ಖಾತೆಯಿಂದ 18,000 ರೂ. ಕದಿಯುತ್ತಾನೆ.",
+        example: "ಒಬ್ಬ ಉದ್ಯೋಗಿಗೆ ಆನ್‌ಲೈನ್ ಪಾವತಿ ಅಥವಾ ಟಿಕೆಟ್ ರೀಚಾರ್ಜ್ ವಿಫಲವಾದಾಗ ಗೂಗಲ್‌ನಲ್ಲಿ 'UPI customer care number' ಎಂದು ಹುಡುಕಿ ಮೇಲಿದ್ದ ಸಂಖ್ಯೆಗೆ ಕರೆ ಮಾಡುತ್ತಾರೆ. ನಕಲಿ ಪ್ರತಿನಿಧಿ ರಿಮೋಟ್ ಆ್ಯಪ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿಸಿ ಖಾತೆಯಿಂದ 18,000 ರೂ. ಕದಿಯುತ್ತಾನೆ.",
         prevent: [
           "ಗೂಗಲ್ ಹುಡುಕಾಟ ಅಥವಾ ಮ್ಯಾಪ್ ಕಾಮೆಂಟ್‌ಗಳಿಂದ ಕಸ್ಟಮರ್ ಕೇರ್ ಸಂಖ್ಯೆ ತೆಗೆದುಕೊಳ್ಳಬೇಡಿ.",
           "ಸಹಾಯವಾಣಿ ಸಂಖ್ಯೆಯನ್ನು ಅಧಿಕೃತ ಆ್ಯಪ್‌ನ Help ವಿಭಾಗ, ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್ ಅಥವಾ ಬ್ಯಾಂಕ್ ಕಾರ್ಡ್ ಹಿಂಭಾಗದಿಂದ ಮಾತ್ರ ಪಡೆಯಿರಿ.",
@@ -808,14 +808,14 @@ window.CYBER_DATA = {
         categoryLabel: "Payments & Banking",
         summary: "Tricking sellers or shopkeepers into scanning a QR code under the false claim that scanning receives money.",
         whatIs: "QR codes in UPI apps are designed ONLY for making payments—never for receiving money. Scammers send a QR image on WhatsApp and tell victims to scan it to collect payment.",
-        howItHappens: "Whether buying furniture online or ordering items from a local shop, a scammer sends a QR code image and claims 'Scan this QR code and enter your PIN so the amount enters your account.' Once scanned and authorized, money leaves the victim's account.",
+        howItHappens: "Whether buying furniture online or ordering items from a shop, a scammer sends a QR code image and claims 'Scan this QR code and enter your PIN so the amount enters your account.' Once scanned and authorized, money leaves the victim's account.",
         warningSigns: [
           "A buyer or stranger sends you a QR code on WhatsApp to 'receive' money.",
           "The UPI screen after scanning shows 'Paying to...' with an amount already filled in.",
           "Being asked to enter your UPI PIN after scanning a stranger's code.",
           "Fake QR stickers pasted over real shopkeeper QR standees."
         ],
-        example: "A small kirana shop owner near Banashankari bus stand receives a WhatsApp order worth Rs. 2,500. The caller sends a QR code saying 'I have a business account, scan this to receive Rs. 2,500.' Scanning it and entering the PIN deducts Rs. 2,500 from the shopkeeper.",
+        example: "A small grocery shop owner receives a WhatsApp order worth Rs. 2,500. The caller sends a QR code saying 'I have a business account, scan this to receive Rs. 2,500.' Scanning it and entering the PIN deducts Rs. 2,500 from the shopkeeper.",
         prevent: [
           "Remember: Scanning a QR code ALWAYS pays money out—it NEVER puts money in.",
           "Shopkeepers should regularly verify that their physical QR standee has not been covered by a tampered sticker.",
@@ -834,14 +834,14 @@ window.CYBER_DATA = {
         categoryLabel: "ಪಾವತಿ ಮತ್ತು ಬ್ಯಾಂಕಿಂಗ್",
         summary: "ಹಣ ಪಡೆಯಲು QR ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ ಎಂದು ಅಂಗಡಿಯವರು ಅಥವಾ ಮಾರಾಟಗಾರರನ್ನು ಮೋಸಗೊಳಿಸುವುದು.",
         whatIs: "UPI ನಲ್ಲಿ QR ಕೋಡ್ ಕೇವಲ ಹಣ ಕಳುಹಿಸಲು ಮಾತ್ರ ಬಳಸಲಾಗುತ್ತದೆ—ಹಣ ಪಡೆಯಲು ಅಲ್ಲ. ವಂಚಕರು WhatsApp ನಲ್ಲಿ QR ಚಿತ್ರ ಕಳುಹಿಸಿ ಹಣ ಪಡೆಯಲು ಅದನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡುವಂತೆ ನಂಬಿಸುತ್ತಾರೆ.",
-        howItHappens: "ಆನ್‌ಲೈನ್ ವಸ್ತು ಖರೀದಿ ಅಥವಾ ಸ್ಥಳೀಯ ಅಂಗಡಿಗೆ ಆರ್ಡರ್ ನೀಡುವ ನೆಪದಲ್ಲಿ ವಂಚಕರು QR ಕೋಡ್ ಕಳುಹಿಸಿ 'ಇದನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ PIN ಹಾಕಿದರೆ ನಿಮ್ಮ ಖಾತೆಗೆ ಹಣ ಬರುತ್ತದೆ' ಎನ್ನುತ್ತಾರೆ. PIN ಹಾಕಿದ ತಕ್ಷಣ ನಿಮ್ಮ ಖಾತೆಯಿಂದ ಹಣ ಕಡಿತವಾಗುತ್ತದೆ.",
+        howItHappens: "ಆನ್‌ಲೈನ್ ವಸ್ತು ಖರೀದಿ ಅಥವಾ ಚಿಲ್ಲರೆ ಅಂಗಡಿಗೆ ಆರ್ಡರ್ ನೀಡುವ ನೆಪದಲ್ಲಿ ವಂಚಕರು QR ಕೋಡ್ ಕಳುಹಿಸಿ 'ಇದನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ PIN ಹಾಕಿದರೆ ನಿಮ್ಮ ಖಾತೆಗೆ ಹಣ ಬರುತ್ತದೆ' ಎನ್ನುತ್ತಾರೆ. PIN ಹಾಕಿದ ತಕ್ಷಣ ನಿಮ್ಮ ಖಾತೆಯಿಂದ ಹಣ ಕಡಿತವಾಗುತ್ತದೆ.",
         warningSigns: [
           "ಹಣ 'ಪಡೆಯಲು' ಅಪರಿಚಿತರು WhatsApp ನಲ್ಲಿ QR ಕೋಡ್ ಕಳುಹಿಸುವುದು.",
           "ಸ್ಕ್ಯಾನ್ ಮಾಡಿದ ನಂತರ 'Paying to...' ಎಂದು ಮೊತ್ತ ತೋರಿಸುವುದು.",
           "ಬೇರೆಯವರ QR ಸ್ಕ್ಯಾನ್ ಮಾಡಿ ನಿಮ್ಮ UPI PIN ಹಾಕಲು ಹೇಳುವುದು.",
           "ಅಂಗಡಿಯ ನಿಜವಾದ QR ಸ್ಟ್ಯಾಂಡ್ ಮೇಲೆ ನಕಲಿ QR ಸ್ಟಿಕ್ಕರ್ ಅಂಟಿಸಿರುವುದು."
         ],
-        example: "ಬನಶಂಕರಿ ಬಸ್ ನಿಲ್ದಾಣದ ಬಳಿಯ ಕಿರಾಣಿ ಅಂಗಡಿ ಮಾಲೀಕರಿಗೆ WhatsApp ಮೂಲಕ 2,500 ರೂ. ಆರ್ಡರ್ ಬರುತ್ತದೆ. ಕರೆ ಮಾಡಿದ ವ್ಯಕ್ತಿ 'ನನ್ನದು ಬ್ಯುಸಿನೆಸ್ ಖಾತೆ, 2,500 ರೂ. ಪಡೆಯಲು ಈ QR ಸ್ಕ್ಯಾನ್ ಮಾಡಿ' ಎನ್ನುತ್ತಾನೆ. ಸ್ಕ್ಯಾನ್ ಮಾಡಿ PIN ಹಾಕಿದಾಗ ಅಂಗಡಿಯವರ ಹಣವೇ ಕಡಿತವಾಗುತ್ತದೆ.",
+        example: "ಸಣ್ಣ ದಿನಸಿ ಅಂಗಡಿ ಮಾಲೀಕರಿಗೆ WhatsApp ಮೂಲಕ 2,500 ರೂ. ಆರ್ಡರ್ ಬರುತ್ತದೆ. ಕರೆ ಮಾಡಿದ ವ್ಯಕ್ತಿ 'ನನ್ನದು ಬ್ಯುಸಿನೆಸ್ ಖಾತೆ, 2,500 ರೂ. ಪಡೆಯಲು ಈ QR ಸ್ಕ್ಯಾನ್ ಮಾಡಿ' ಎನ್ನುತ್ತಾನೆ. ಸ್ಕ್ಯಾನ್ ಮಾಡಿ PIN ಹಾಕಿದಾಗ ಅಂಗಡಿಯವರ ಹಣವೇ ಕಡಿತವಾಗುತ್ತದೆ.",
         prevent: [
           "ನೆನಪಿಡಿ: QR ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡುವುದು ಯಾವಾಗಲೂ ಹಣ ಪಾವತಿಸಲು ಮಾತ್ರ, ಹಣ ಪಡೆಯಲು ಅಲ್ಲ.",
           "ಅಂಗಡಿಯವರು ತಮ್ಮ ಕೌಂಟರ್‌ನಲ್ಲಿರುವ QR ಬೋರ್ಡ್ ಮೇಲೆ ಬೇರೆಯವರು ಸ್ಟಿಕ್ಕರ್ ಅಂಟಿಸಿಲ್ಲವೇ ಎಂದು ಪ್ರತಿದಿನ ಪರಿಶೀಲಿಸಿ.",
@@ -873,7 +873,7 @@ window.CYBER_DATA = {
           "Job communication only via Telegram or personal Gmail/WhatsApp instead of company domains.",
           "Claims of guaranteed job placement without a real interview."
         ],
-        example: "A college student in Banashankari gets a WhatsApp message offering Rs. 50 per Google Maps review. After receiving Rs. 200 on day one, they are added to a Telegram group and told to invest Rs. 5,000 to unlock a Rs. 7,000 payout—and the group locks their money.",
+        example: "A job seeker gets a WhatsApp message offering Rs. 50 per online review. After receiving Rs. 200 on day one, they are added to a Telegram group and told to invest Rs. 5,000 to unlock a Rs. 7,000 payout—and the group locks their money.",
         prevent: [
           "Never pay any fee, deposit, or prepaid task amount to get a job or salary.",
           "Be skeptical of unsolicited WhatsApp/Telegram messages offering easy daily income.",
@@ -899,7 +899,7 @@ window.CYBER_DATA = {
           "ಕಂಪನಿಯ ಅಧಿಕೃತ ಇಮೇಲ್ ಬದಲು ಕೇವಲ Telegram ಅಥವಾ ವೈಯಕ್ತಿಕ WhatsApp ನಲ್ಲಿ ಸಂವಹನ.",
           "ಯಾವುದೇ ಸಂದರ್ಶನವಿಲ್ಲದೆ ನೇರವಾಗಿ ನೇಮಕಾತಿ ಪತ್ರ ಕಳುಹಿಸುವುದು."
         ],
-        example: "ಬನಶಂಕರಿಯ ಕಾಲೇಜು ವಿದ್ಯಾರ್ಥಿಯೊಬ್ಬರಿಗೆ ಪ್ರತಿ ರಿವ್ಯೂಗೆ 50 ರೂ. ನೀಡುವುದಾಗಿ WhatsApp ಸಂದೇಶ ಬರುತ್ತದೆ. ಮೊದಲ ದಿನ 200 ರೂ. ಬಂದ ನಂತರ, Telegram ಗುಂಪಿನಲ್ಲಿ 5,000 ರೂ. ಹೂಡಿಕೆ ಮಾಡಿದರೆ 7,000 ರೂ. ಸಿಗುತ್ತದೆ ಎಂದು ನಂಬಿಸಿ ಹಣ ಕಸಿದುಕೊಳ್ಳಲಾಗುತ್ತದೆ.",
+        example: "ಉದ್ಯೋಗಾಕಾಂಕ್ಷಿಯೊಬ್ಬರಿಗೆ ಪ್ರತಿ ಆನ್‌ಲೈನ್ ರಿವ್ಯೂಗೆ 50 ರೂ. ನೀಡುವುದಾಗಿ WhatsApp ಸಂದೇಶ ಬರುತ್ತದೆ. ಮೊದಲ ದಿನ 200 ರೂ. ಬಂದ ನಂತರ, Telegram ಗುಂಪಿನಲ್ಲಿ 5,000 ರೂ. ಹೂಡಿಕೆ ಮಾಡಿದರೆ 7,000 ರೂ. ಸಿಗುತ್ತದೆ ಎಂದು ನಂಬಿಸಿ ಹಣ ಕಸಿದುಕೊಳ್ಳಲಾಗುತ್ತದೆ.",
         prevent: [
           "ಕೆಲಸ ಪಡೆಯಲು ಅಥವಾ ಸಂಬಳ ಬಿಡುಗಡೆ ಮಾಡಲು ಎಂದಿಗೂ ಶುಲ್ಕ ಅಥವಾ ಠೇವಣಿ ಕಟ್ಟಬೇಡಿ.",
           "WhatsApp/Telegram ನಲ್ಲಿ ಬರುವ ಸುಲಭ ಹಣ ಗಳಿಕೆಯ ಸಂದೇಶಗಳನ್ನು ನಂಬಬೇಡಿ.",
@@ -931,9 +931,9 @@ window.CYBER_DATA = {
           "Only prepaid UPI payment accepted (no Cash on Delivery) or fake 'customs/delivery fee' SMS.",
           "Comments disabled on social media product ads."
         ],
-        example: "A resident sees an Instagram ad selling branded festive sarees at 85% off and pays Rs. 1,800 via UPI. The website disappears two days later, and the customer support WhatsApp number blocks them.",
+        example: "A shopper sees an Instagram ad selling branded festive sarees at 85% off and pays Rs. 1,800 via UPI. The website disappears two days later, and the customer support WhatsApp number blocks them.",
         prevent: [
-          "Buy from well-known, established platforms or verified local stores.",
+          "Buy from well-known, established platforms or verified official sellers.",
           "If an offer looks too cheap to be real, it is almost certainly a scam.",
           "Prefer Cash on Delivery (open-box verification where offered) for unfamiliar sellers.",
           "Never click 'reschedule delivery by paying Rs. 10' links via SMS."
@@ -957,9 +957,9 @@ window.CYBER_DATA = {
           "ಕೇವಲ ಮುಂಗಡ UPI ಪಾವತಿ ಮಾತ್ರ (Cash on Delivery ಇಲ್ಲ) ಅಥವಾ ನಕಲಿ ಡೆಲಿವರಿ ಶುಲ್ಕ SMS.",
           "ಸಾಮಾಜಿಕ ಜಾಲತಾಣದ ಜಾಹೀರಾತಿನಲ್ಲಿ ಕಾಮೆಂಟ್‌ಗಳನ್ನು ಆಫ್ ಮಾಡಿರುವುದು."
         ],
-        example: "ಒಬ್ಬ ನಿವಾಸಿ Instagram ನಲ್ಲಿ 85% ರಿಯಾಯಿತಿಯ ಸೀರೆ ಜಾಹೀರಾತು ನೋಡಿ 1,800 ರೂ. UPI ಮೂಲಕ ಪಾವತಿಸುತ್ತಾರೆ. ಎರಡು ದಿನಗಳ ನಂತರ ಆ ವೆಬ್‌ಸೈಟ್ ಮಾಯವಾಗುತ್ತದೆ ಮತ್ತು WhatsApp ನಲ್ಲಿ ಅವರನ್ನು ಬ್ಲಾಕ್ ಮಾಡಲಾಗುತ್ತದೆ.",
+        example: "ಒಬ್ಬ ಗ್ರಾಹಕರು Instagram ನಲ್ಲಿ 85% ರಿಯಾಯಿತಿಯ ಸೀರೆ ಜಾಹೀರಾತು ನೋಡಿ 1,800 ರೂ. UPI ಮೂಲಕ ಪಾವತಿಸುತ್ತಾರೆ. ಎರಡು ದಿನಗಳ ನಂತರ ಆ ವೆಬ್‌ಸೈಟ್ ಮಾಯವಾಗುತ್ತದೆ ಮತ್ತು WhatsApp ನಲ್ಲಿ ಅವರನ್ನು ಬ್ಲಾಕ್ ಮಾಡಲಾಗುತ್ತದೆ.",
         prevent: [
-          "ವಿಶ್ವಾಸಾರ್ಹ ಮತ್ತು ಪರಿಚಿತ ವೆಬ್‌ಸೈಟ್‌ಗಳಿಂದ ಅಥವಾ ಸ್ಥಳೀಯ ಅಂಗಡಿಗಳಿಂದ ಮಾತ್ರ ಖರೀದಿಸಿ.",
+          "ವಿಶ್ವಾಸಾರ್ಹ ಮತ್ತು ಪರಿಚಿತ ವೆಬ್‌ಸೈಟ್‌ಗಳಿಂದ ಅಥವಾ ಅಧಿಕೃತ ಮಾರಾಟಗಾರರಿಂದ ಮಾತ್ರ ಖರೀದಿಸಿ.",
           "ಯಾವುದೇ ಆಫರ್ ನಂಬಲಾಗದಷ್ಟು ಅಗ್ಗವಾಗಿದ್ದರೆ ಅದು ವಂಚನೆಯಾಗಿರುವ ಸಾಧ್ಯತೆ ಹೆಚ್ಚು.",
           "ಅಪರಿಚಿತ ಮಾರಾಟಗಾರರಿಂದ ಖರೀದಿಸುವಾಗ Cash on Delivery ಆಯ್ಕೆಯನ್ನು ಆದ್ಯತೆಯಾಗಿ ಬಳಸಿ.",
           "ಡೆಲಿವರಿಗಾಗಿ 10 ರೂ. ಕಟ್ಟಿ ಎಂಬ SMS ಲಿಂಕ್‌ಗಳನ್ನು ಎಂದಿಗೂ ಕ್ಲಿಕ್ ಮಾಡಬೇಡಿ."
@@ -989,7 +989,7 @@ window.CYBER_DATA = {
           "Friend's profile suddenly promotes unrealistic 'double your money' investment schemes.",
           "Unknown video calls from strangers or suspicious giveaway links."
         ],
-        example: "A Banashankari college student receives an Instagram DM from a classmate's account asking for Rs. 5,000 urgently for a bike repair. Before paying, the student calls the classmate directly and learns the Instagram account had been hacked.",
+        example: "A user receives an Instagram DM from a friend's account asking for Rs. 5,000 urgently for a vehicle repair. Before paying, the user calls the friend directly and learns the Instagram account had been hacked.",
         prevent: [
           "ALWAYS verify by calling your friend's real phone number before sending money.",
           "Turn on Two-Step Verification on WhatsApp (PIN) and 2FA on Instagram/Facebook.",
@@ -1015,7 +1015,7 @@ window.CYBER_DATA = {
           "ಸ್ನೇಹಿತರ ಖಾತೆಯಿಂದ ದಿಢೀರನೆ ಹೂಡಿಕೆ ಅಥವಾ ಕ್ರಿಪ್ಟೋ ಲಾಭದ ಪೋಸ್ಟ್‌ಗಳು ಬರುವುದು.",
           "ಅಪರಿಚಿತರಿಂದ ವಿಡಿಯೋ ಕರೆಗಳು ಅಥವಾ ಬಹುಮಾನದ ಲಿಂಕ್‌ಗಳು ಬರುವುದು."
         ],
-        example: "ಬನಶಂಕರಿಯ ವಿದ್ಯಾರ್ಥಿಯೊಬ್ಬರಿಗೆ ಸಹಪಾಠಿಯ Instagram ಖಾತೆಯಿಂದ ಬೈಕ್ ರಿಪೇರಿಗೆ ತುರ್ತಾಗಿ 5,000 ರೂ. ಬೇಕೆಂದು ಮೆಸೇಜ್ ಬರುತ್ತದೆ. ಹಣ ಕಳುಹಿಸುವ ಮೊದಲು ಆ ವಿದ್ಯಾರ್ಥಿ ನೇರವಾಗಿ ಫೋನ್ ಕರೆ ಮಾಡಿದಾಗ, ಸ್ನೇಹಿತನ ಖಾತೆ ಹ್ಯಾಕ್ ಆಗಿರುವುದು ಗೊತ್ತಾಗುತ್ತದೆ.",
+        example: "ಬಳಕೆದಾರರೊಬ್ಬರಿಗೆ ಸ್ನೇಹಿತನ Instagram ಖಾತೆಯಿಂದ ವಾಹನ ರಿಪೇರಿಗೆ ತುರ್ತಾಗಿ 5,000 ರೂ. ಬೇಕೆಂದು ಮೆಸೇಜ್ ಬರುತ್ತದೆ. ಹಣ ಕಳುಹಿಸುವ ಮೊದಲು ನೇರವಾಗಿ ಫೋನ್ ಕರೆ ಮಾಡಿದಾಗ, ಸ್ನೇಹಿತನ ಖಾತೆ ಹ್ಯಾಕ್ ಆಗಿರುವುದು ಗೊತ್ತಾಗುತ್ತದೆ.",
         prevent: [
           "ಯಾರಿಗಾದರೂ ಹಣ ಕಳುಹಿಸುವ ಮೊದಲು ಅವರ ನೈಜ ಫೋನ್ ಸಂಖ್ಯೆಗೆ ಕರೆ ಮಾಡಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
           "WhatsApp ನಲ್ಲಿ Two-Step Verification (PIN) ಮತ್ತು Instagram/Facebook ನಲ್ಲಿ 2FA ಆನ್ ಮಾಡಿ.",
@@ -1158,7 +1158,7 @@ window.CYBER_DATA = {
           "Never use your name, mobile number, birth date, or '123456' as a password.",
           "Keep separate passwords for banking, email, and social media accounts."
         ],
-        example: "Instead of 'Ramesh@1965', use a memorable passphrase like 'Bsk2Stage!Coffee#42'."
+        example: "Instead of 'Ramesh@1965', use a memorable passphrase like 'SafeWeb!Coffee#42'."
       },
       kn: {
         title: "1. ಬಲವಾದ ಮತ್ತು ಪ್ರತ್ಯೇಕ ಪಾಸ್‌ವರ್ಡ್‌ಗಳು",
@@ -1167,7 +1167,7 @@ window.CYBER_DATA = {
           "ನಿಮ್ಮ ಹೆಸರು, ಮೊಬೈಲ್ ಸಂಖ್ಯೆ, ಹುಟ್ಟಿದ ದಿನಾಂಕ ಅಥವಾ '123456' ಅನ್ನು ಪಾಸ್‌ವರ್ಡ್ ಆಗಿ ಇಡಬೇಡಿ.",
           "ಬ್ಯಾಂಕಿಂಗ್, ಇಮೇಲ್ ಮತ್ತು ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳಿಗೆ ಬೇರೆ ಬೇರೆ ಪಾಸ್‌ವರ್ಡ್ ಬಳಸಿ."
         ],
-        example: "'Ramesh@1965' ಬದಲು ನೆನಪಿಡಲು ಸುಲಭವಾದ 'Bsk2Stage!Coffee#42' ನಂತಹ ವಾಕ್ಯ ಬಳಸಿ."
+        example: "'Ramesh@1965' ಬದಲು ನೆನಪಿಡಲು ಸುಲಭವಾದ 'SafeWeb!Coffee#42' ನಂತಹ ವಾಕ್ಯ ಬಳಸಿ."
       }
     },
     {
@@ -1221,7 +1221,7 @@ window.CYBER_DATA = {
           "Set a daily UPI transaction limit matching your routine needs inside your bank/UPI app.",
           "Decline and block unknown 'Collect / Request Money' popups."
         ],
-        example: "When paying a Banashankari medical shop, check that the shop's name matches on your UPI screen before entering your PIN."
+        example: "When paying at a pharmacy or retail store, check that the shop's registered name matches on your UPI screen before entering your PIN."
       },
       kn: {
         title: "4. ಸುರಕ್ಷಿತ UPI ವಹಿವಾಟುಗಳು",
@@ -1230,7 +1230,7 @@ window.CYBER_DATA = {
           "ನಿಮ್ಮ ಬ್ಯಾಂಕ್/UPI ಆ್ಯಪ್‌ನಲ್ಲಿ ದೈನಂದಿನ ಖರ್ಚಿಗೆ ತಕ್ಕಂತೆ UPI ಮಿತಿ (Limit) ನಿಗದಿಪಡಿಸಿ.",
           "ಅಪರಿಚಿತರಿಂದ ಬರುವ 'Collect / Request Money' ವಿನಂತಿಗಳನ್ನು ತಕ್ಷಣ Decline ಮಾಡಿ."
         ],
-        example: "ಬನಶಂಕರಿಯ ಮೆಡಿಕಲ್ ಶಾಪ್‌ನಲ್ಲಿ ಹಣ ಪಾವತಿಸುವಾಗ ಅಂಗಡಿಯ ಹೆಸರು ಸರಿಯಾಗಿ ಕಾಣಿಸುತ್ತಿದೆಯೇ ಎಂದು ನೋಡಿ ನಂತರವೇ PIN ಹಾಕಿ."
+        example: "ಮೆಡಿಕಲ್ ಶಾಪ್ ಅಥವಾ ಅಂಗಡಿಯಲ್ಲಿ ಹಣ ಪಾವತಿಸುವಾಗ ಅಂಗಡಿಯ ನೋಂದಾಯಿತ ಹೆಸರು ಸರಿಯಾಗಿ ಕಾಣಿಸುತ್ತಿದೆಯೇ ಎಂದು ನೋಡಿ ನಂತರವೇ PIN ಹಾಕಿ."
       }
     },
     {
@@ -1305,7 +1305,7 @@ window.CYBER_DATA = {
           "Turn off 'Auto-connect to open Wi-Fi' in phone settings.",
           "Switch to your mobile cellular data (4G/5G) whenever making financial payments."
         ],
-        example: "At a public bus stand or cafe, switch off Wi-Fi and use your own mobile data before opening your banking or UPI app."
+        example: "At a public railway station, airport, or cafe, switch off Wi-Fi and use your own mobile data before opening your banking or UPI app."
       },
       kn: {
         title: "8. ಸಾರ್ವಜನಿಕ Wi-Fi ಎಚ್ಚರಿಕೆಗಳು",
@@ -1314,7 +1314,7 @@ window.CYBER_DATA = {
           "ಫೋನ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ 'Auto-connect to open Wi-Fi' ಆಯ್ಕೆಯನ್ನು ಆಫ್ ಮಾಡಿ.",
           "ಹಣಕಾಸಿನ ಪಾವತಿ ಮಾಡುವಾಗ ಯಾವಾಗಲೂ ನಿಮ್ಮ ಮೊಬೈಲ್ ಡೇಟಾ (4G/5G) ಬಳಸಿ."
         ],
-        example: "ಬಸ್ ನಿಲ್ದಾಣ ಅಥವಾ ಕೆಫೆಯಲ್ಲಿರುವಾಗ ಬ್ಯಾಂಕಿಂಗ್ ಅಥವಾ UPI ಆ್ಯಪ್ ತೆರೆಯುವ ಮೊದಲು Wi-Fi ಆಫ್ ಮಾಡಿ ನಿಮ್ಮ ಮೊಬೈಲ್ ಡೇಟಾ ಬಳಸಿ."
+        example: "ರೈಲ್ವೆ ನಿಲ್ದಾಣ, ವಿಮಾನ ನಿಲ್ದಾಣ ಅಥವಾ ಕೆಫೆಯಲ್ಲಿರುವಾಗ ಬ್ಯಾಂಕಿಂಗ್ ಅಥವಾ UPI ಆ್ಯಪ್ ತೆರೆಯುವ ಮೊದಲು Wi-Fi ಆಫ್ ಮಾಡಿ ನಿಮ್ಮ ಮೊಬೈಲ್ ಡೇಟಾ ಬಳಸಿ."
       }
     },
     {
@@ -1548,23 +1548,23 @@ window.CYBER_DATA = {
       id: 6,
       en: {
         topic: "Phishing SMS",
-        question: "You receive an SMS from a personal mobile number warning that your BESCOM electricity connection will be cut tonight unless you click a bit.ly link. What should you do?",
+        question: "You receive an SMS from a personal mobile number warning that your electricity connection will be cut tonight unless you click a bit.ly link. What should you do?",
         options: [
           "Click the link and pay Rs. 10 immediately",
-          "Ignore/delete the message and check your bill status only on the official BESCOM app or trusted UPI biller",
+          "Ignore/delete the message and check your bill status only on the official utility provider app or trusted UPI biller",
           "Call the personal mobile number and share your meter and card number",
-          "Forward the link to neighbours"
+          "Forward the link to friends"
         ],
         explanation: "Utility disconnection threats from personal mobile numbers with shortened links are classic phishing scams."
       },
       kn: {
         topic: "ಫಿಶಿಂಗ್ SMS",
-        question: "ಒಂದು ವೈಯಕ್ತಿಕ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯಿಂದ ಇಂದೇ ರಾತ್ರಿ BESCOM ವಿದ್ಯುತ್ ಕಡಿತವಾಗುತ್ತದೆ ಎಂದು bit.ly ಲಿಂಕ್ ಇರುವ SMS ಬಂದರೆ ಏನು ಮಾಡಬೇಕು?",
+        question: "ಒಂದು ವೈಯಕ್ತಿಕ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯಿಂದ ಇಂದೇ ರಾತ್ರಿ ವಿದ್ಯುತ್ ಕಡಿತವಾಗುತ್ತದೆ ಎಂದು bit.ly ಲಿಂಕ್ ಇರುವ SMS ಬಂದರೆ ಏನು ಮಾಡಬೇಕು?",
         options: [
           "ತಕ್ಷಣ ಲಿಂಕ್ ಕ್ಲಿಕ್ ಮಾಡಿ 10 ರೂ. ಪಾವತಿಸಬೇಕು",
-          "ಆ ಸಂದೇಶವನ್ನು ನಿರ್ಲಕ್ಷಿಸಿ/ಅಳಿಸಿ, ಅಧಿಕೃತ BESCOM ಆ್ಯಪ್ ಅಥವಾ ವಿಶ್ವಾಸಾರ್ಹ UPI ಆ್ಯಪ್‌ನಲ್ಲಿ ಬಿಲ್ ಪರಿಶೀಲಿಸಬೇಕು",
+          "ಆ ಸಂದೇಶವನ್ನು ನಿರ್ಲಕ್ಷಿಸಿ/ಅಳಿಸಿ, ಅಧಿಕೃತ ವಿದ್ಯುತ್ ಪೂರೈಕೆದಾರರ ಆ್ಯಪ್ ಅಥವಾ ವಿಶ್ವಾಸಾರ್ಹ UPI ಆ್ಯಪ್‌ನಲ್ಲಿ ಬಿಲ್ ಪರಿಶೀಲಿಸಬೇಕು",
           "ಆ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಗೆ ಕರೆ ಮಾಡಿ ಮೀಟರ್ ಮತ್ತು ಕಾರ್ಡ್ ಸಂಖ್ಯೆ ನೀಡಬೇಕು",
-          "ನೆರೆಹೊರೆಯವರಿಗೆ ಆ ಲಿಂಕ್ ಫಾರ್ವರ್ಡ್ ಮಾಡಬೇಕು"
+          "ಸ್ನೇಹಿತರಿಗೆ ಆ ಲಿಂಕ್ ಫಾರ್ವರ್ಡ್ ಮಾಡಬೇಕು"
         ],
         explanation: "ವೈಯಕ್ತಿಕ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯಿಂದ ಬರುವ ವಿದ್ಯುತ್ ಕಡಿತದ ಬೆದರಿಕೆ ಮತ್ತು ಶಾರ್ಟ್ ಲಿಂಕ್‌ಗಳು ಸಾಮಾನ್ಯ ಫಿಶಿಂಗ್ ವಂಚನೆಗಳಾಗಿವೆ."
       },
@@ -1730,7 +1730,7 @@ window.CYBER_DATA = {
       id: 13,
       en: {
         topic: "Social Media Scams",
-        question: "Your college friend messages on Instagram at 10 PM saying they urgently need Rs. 8,000 sent to an unfamiliar UPI ID. What should you do first?",
+        question: "Your close friend messages on Instagram at 10 PM saying they urgently need Rs. 8,000 sent to an unfamiliar UPI ID. What should you do first?",
         options: [
           "Send Rs. 8,000 quickly without checking",
           "Call your friend's verified phone number directly to confirm if it is really them",
@@ -1741,7 +1741,7 @@ window.CYBER_DATA = {
       },
       kn: {
         topic: "ಸಾಮಾಜಿಕ ಜಾಲತಾಣ ವಂಚನೆ",
-        question: "ರಾತ್ರಿ 10 ಗಂಟೆಗೆ ನಿಮ್ಮ ಕಾಲೇಜು ಸ್ನೇಹಿತನ Instagram ನಿಂದ ಅಪರಿಚಿತ UPI ID ಗೆ ತುರ್ತಾಗಿ 8,000 ರೂ. ಕಳುಹಿಸಲು ಮೆಸೇಜ್ ಬಂದರೆ ಮೊದಲು ಏನು ಮಾಡಬೇಕು?",
+        question: "ರಾತ್ರಿ 10 ಗಂಟೆಗೆ ನಿಮ್ಮ ಆಪ್ತ ಸ್ನೇಹಿತನ Instagram ನಿಂದ ಅಪರಿಚಿತ UPI ID ಗೆ ತುರ್ತಾಗಿ 8,000 ರೂ. ಕಳುಹಿಸಲು ಮೆಸೇಜ್ ಬಂದರೆ ಮೊದಲು ಏನು ಮಾಡಬೇಕು?",
         options: [
           "ಪರಿಶೀಲಿಸದೆ ತಕ್ಷಣ 8,000 ರೂ. ಕಳುಹಿಸಬೇಕು",
           "ನಿಜವಾಗಿಯೂ ಅವರೇ ಕೇಳಿದ್ದಾರೆಯೇ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಲು ಅವರ ನೈಜ ಫೋನ್ ಸಂಖ್ಯೆಗೆ ಕರೆ ಮಾಡಬೇಕು",
