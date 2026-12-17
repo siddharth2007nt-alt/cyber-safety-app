@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0F2744">
+  <meta name="description" content="Cyber Safety and Digital Fraud Awareness App for Banashankari, Bengaluru. Learn about digital scams, safety practices, check suspicious links, take the quiz, and report cybercrime via 1930.">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Cyber Safety and Digital Fraud Awareness App | Banashankari</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="images/icon-192.png">
+  <link rel="apple-touch-icon" href="images/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="text-size-normal">
+  <a class="skip-link" href="#main-content" data-i18n="skipToMain">Skip to main content</a>
+
+  <!-- Top Utility & Accessibility Bar -->
+  <div class="utility-bar" role="region" aria-label="Accessibility and Helpline Controls" data-i18n-aria="utilityBarLabel">
+    <div class="container utility-inner">
+      <div class="utility-left">
+        <span class="community-badge">
+          <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span data-i18n="communityTag">Banashankari, Bengaluru · Community Initiative</span>
+        </span>
+        <span id="network-status-pill" class="status-pill status-online" role="status" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="network-status-text" data-i18n="statusOnline">Online · Offline Cache Ready</span>
+        </span>
+      </div>
+
+      <div class="utility-controls">
+        <a href="tel:1930" class="helpline-pill" aria-label="Call Cybercrime Helpline 1930" data-i18n-aria="call1930Aria">
+          <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          <span data-i18n="helplineShort">1930 Helpline</span>
+        </a>
+
+        <!-- Text Size Controls -->
+        <div class="control-group" role="group" aria-label="Text size" data-i18n-aria="textSizeLabel">
+          <span class="control-label sr-only" data-i18n="textSizeLabel">Text Size</span>
+          <button type="button" class="util-btn text-size-btn active" data-size="normal" aria-pressed="true" title="Standard text size">A</button>
+          <button type="button" class="util-btn text-size-btn" data-size="large" aria-pressed="false" title="Large text size">A+</button>
+          <button type="button" class="util-btn text-size-btn" data-size="xlarge" aria-pressed="false" title="Extra large text size">A++</button>
+        </div>
+
+        <!-- High Contrast Toggle -->
+        <button type="button" id="contrast-toggle-btn" class="util-btn" aria-pressed="false" data-i18n="contrastBtn">High Contrast</button>
+
+        <!-- Language Switcher -->
+        <div class="control-group lang-group" role="group" aria-label="Language selection" data-i18n-aria="languageLabel">
+          <button type="button" class="util-btn lang-btn active" data-lang="en" aria-pressed="true">English</button>
+          <button type="button" class="util-btn lang-btn" data-lang="kn" aria-pressed="false">ಕನ್ನಡ</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" data-nav="home">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="42" height="42">
+            <defs>
+              <linearGradient id="navShieldBg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#0A192F" />
+                <stop offset="100%" stop-color="#1D4ED8" />
+              </linearGradient>
+            </defs>
+            <rect width="64" height="64" rx="14" fill="url(#navShieldBg)" />
+            <path d="M32 10 L50 17.5 V31 C50 42.8 41.8 50.6 32 54.5 C22.2 50.6 14 42.8 14 31 V17.5 Z" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.5" />
+            <path d="M24 32.5 L29.5 38 L40.5 26" fill="none" stroke="#1D4ED8" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong class="brand-title" data-i18n="appShortTitle">Cyber Safety App</strong>
+          <span class="brand-subtitle" data-i18n="appSubtitle">Banashankari Digital Awareness</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation" data-i18n-aria="mainNavLabel">
+        <button type="button" class="nav-link active" data-nav="home" aria-current="page" data-i18n="navHome">Home</button>
+        <button type="button" class="nav-link" data-nav="frauds" data-i18n="navFrauds">Fraud Types</button>
+        <button type="button" class="nav-link" data-nav="guidelines" data-i18n="navGuidelines">Safety Tips</button>
+        <button type="button" class="nav-link" data-nav="checker" data-i18n="navChecker">Link Checker</button>
+        <button type="button" class="nav-link nav-link-urgent" data-nav="report" data-i18n="navReport">Report (1930)</button>
+        <button type="button" class="nav-link" data-nav="quiz" data-i18n="navQuiz">Quiz</button>
+        <button type="button" class="nav-link" data-nav="feedback" data-i18n="navFeedback">Feedback</button>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="install-app-btn" class="btn btn-outline-primary btn-sm install-btn">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span data-i18n="installAppBtn">Install App</span>
+        </button>
+
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Open navigation menu" data-i18n-aria="menuToggleAria">
+          <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav id="mobile-nav-drawer" class="mobile-nav-drawer" aria-label="Mobile navigation" data-i18n-aria="mobileNavLabel" hidden>
+      <div class="container mobile-nav-list">
+        <button type="button" class="mobile-nav-link active" data-nav="home" data-i18n="navHome">Home</button>
+        <button type="button" class="mobile-nav-link" data-nav="frauds" data-i18n="navFrauds">Fraud Types</button>
+        <button type="button" class="mobile-nav-link" data-nav="guidelines" data-i18n="navGuidelines">Safety Tips</button>
+        <button type="button" class="mobile-nav-link" data-nav="checker" data-i18n="navChecker">Link Checker</button>
+        <button type="button" class="mobile-nav-link nav-link-urgent" data-nav="report" data-i18n="navReport">Report (1930)</button>
+        <button type="button" class="mobile-nav-link" data-nav="quiz" data-i18n="navQuiz">Quiz</button>
+        <button type="button" class="mobile-nav-link" data-nav="feedback" data-i18n="navFeedback">Feedback</button>
+        <button type="button" id="mobile-install-btn" class="mobile-nav-link mobile-install-link" data-i18n="installAppGuideBtn">Install on Android / PWA Guide</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content" class="main-content" tabindex="-1">
+
+    <!-- ==================== MODULE 1: HOME DASHBOARD ==================== -->
+    <section id="section-home" class="app-section active" aria-labelledby="home-hero-title">
+      <div class="hero-band">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="hero-pill" data-i18n="heroBadge">Banashankari Community Cyber Initiative · Bengaluru</span>
+            <h1 id="home-hero-title" data-i18n="appFullTitle">Cyber Safety and Digital Fraud Awareness App</h1>
+            <p class="hero-lead" data-i18n="heroIntro">
+              Simple, practical cyber safety guidance for students, senior citizens, working professionals, and small shop owners in Banashankari. Learn how online scams happen, verify suspicious links, practice safe UPI habits, and know what to do in an emergency.
+            </p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-primary btn-lg" data-nav="frauds" data-i18n="heroCtaFrauds">Explore 10 Fraud Types</button>
+              <button type="button" class="btn btn-hero-secondary btn-lg" data-nav="quiz" data-i18n="heroCtaQuiz">Take Safety Quiz</button>
+              <button type="button" class="btn btn-hero-outline btn-lg" data-nav="checker" data-i18n="heroCtaChecker">Check a Link</button>
+            </div>
+          </div>
+
+          <!-- Quick Helpline Card in Hero -->
+          <aside class="hero-emergency-card" aria-labelledby="hero-1930-heading">
+            <div class="emergency-badge" data-i18n="emergencyBadge">24×7 National Cyber Helpline</div>
+            <h2 id="hero-1930-heading" class="emergency-number">1930</h2>
+            <p class="emergency-desc" data-i18n="hero1930Desc">
+              Lost money to UPI, OTP, or online fraud? Call 1930 immediately within the first 1–2 hours (Golden Hour) to help freeze fraudulent transfers.
+            </p>
+            <div class="emergency-actions">
+              <a href="tel:1930" class="btn btn-danger btn-block" data-i18n="call1930Btn">Call 1930 Now</a>
+              <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-light-outline btn-block" data-i18n="visitPortalBtn">
+                Visit cybercrime.gov.in ↗
+              </a>
+              <button type="button" class="btn btn-text-light btn-sm" data-nav="report" data-i18n="viewReportStepsBtn">View Step-by-Step Reporting Guide →</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <!-- Fact Strip (Non-fabricated factual capabilities) -->
+      <div class="container metrics-strip" aria-label="App Highlights" data-i18n-aria="appHighlightsLabel">
+        <div class="metric-card">
+          <span class="metric-value">10</span>
+          <span class="metric-label" data-i18n="metricFrauds">Common Fraud Guides</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-value">10</span>
+          <span class="metric-label" data-i18n="metricGuidelines">Safety Guidelines</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-value">16</span>
+          <span class="metric-label" data-i18n="metricQuiz">Quiz Questions</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-value" data-i18n="metricLangValue">EN / ಕ</span>
+          <span class="metric-label" data-i18n="metricLangLabel">Bilingual &amp; Offline Ready</span>
+        </div>
+      </div>
+
+      <div class="container section-stack">
+        <!-- Quick Cyber Safety Tip Widget -->
+        <section class="tip-banner" aria-labelledby="quick-tip-heading">
+          <div class="tip-header">
+            <div class="tip-title-wrap">
+              <span class="tip-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M9 18h6"></path>
+                  <path d="M10 22h4"></path>
+                  <path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"></path>
+                </svg>
+              </span>
+              <h2 id="quick-tip-heading" data-i18n="quickTipTitle">Quick Cyber Safety Tip</h2>
+            </div>
+            <div class="tip-controls">
+              <span id="quick-tip-counter" class="tip-counter">1 / 8</span>
+              <button type="button" id="prev-tip-btn" class="btn btn-outline-primary btn-xs" aria-label="Previous safety tip" data-i18n="prevBtn">Prev</button>
+              <button type="button" id="next-tip-btn" class="btn btn-primary btn-xs" aria-label="Next safety tip" data-i18n="nextBtn">Next Tip</button>
+            </div>
+          </div>
+          <p id="quick-tip-text" class="tip-text" aria-live="polite"></p>
+        </section>
+
+        <!-- Saved Quiz Score Banner (shown if quiz taken previously) -->
+        <div id="home-saved-score-banner" class="saved-score-banner" hidden>
+          <div class="saved-score-info">
+            <strong data-i18n="latestScoreLabel">Your Latest Quiz Score:</strong>
+            <span id="home-saved-score-text"></span>
+          </div>
+          <button type="button" class="btn btn-outline-primary btn-sm" data-nav="quiz" data-i18n="retakeQuizBtn">Retake Quiz</button>
+        </div>
+
+        <!-- Module Navigation Cards -->
+        <section aria-labelledby="modules-grid-heading">
+          <div class="section-head">
+            <h2 id="modules-grid-heading" data-i18n="homeModulesTitle">Explore Awareness Modules</h2>
+            <p data-i18n="homeModulesSubtitle">Choose a section below to learn, verify links, or test your digital safety readiness.</p>
+          </div>
+
+          <div class="module-grid">
+            <article class="module-card">
+              <div class="module-icon icon-blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                  <line x1="12" y1="9" x2="12" y2="13"></line>
+                  <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+              </div>
+              <h3 data-i18n="modFraudsTitle">Types of Cyber Fraud</h3>
+              <p data-i18n="modFraudsDesc">Understand 10 common frauds including UPI, OTP, QR code, phishing, fake customer care, and SIM swap scams.</p>
+              <button type="button" class="btn btn-outline-primary module-btn" data-nav="frauds" data-i18n="openModuleBtn">Open Module →</button>
+            </article>
+
+            <article class="module-card">
+              <div class="module-icon icon-emerald" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <polyline points="9 12 11 14 15 10"></polyline>
+                </svg>
+              </div>
+              <h3 data-i18n="modGuidelinesTitle">Cyber Safety Guidelines</h3>
+              <p data-i18n="modGuidelinesDesc">10 practical rules for strong passwords, 2FA, safe UPI payments, public Wi-Fi, and phone security.</p>
+              <button type="button" class="btn btn-outline-primary module-btn" data-nav="guidelines" data-i18n="openModuleBtn">Open Module →</button>
+            </article>
+
+            <article class="module-card">
+              <div class="module-icon icon-indigo" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                  <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+                </svg>
+              </div>
+              <h3 data-i18n="modCheckerTitle">Suspicious Link Checker</h3>
+              <p data-i18n="modCheckerDesc">Paste any web link offline to inspect visible warning signs like fake domains, HTTP, or misleading subdomains.</p>
+              <button type="button" class="btn btn-outline-primary module-btn" data-nav="checker" data-i18n="openModuleBtn">Open Module →</button>
+            </article>
+
+            <article class="module-card module-card-urgent">
+              <div class="module-icon icon-red" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <h3 data-i18n="modReportTitle">Report Cyber Fraud (1930)</h3>
+              <p data-i18n="modReportDesc">Urgent steps after fraud, evidence checklist, bank reporting advice, and link to cybercrime.gov.in.</p>
+              <button type="button" class="btn btn-danger module-btn" data-nav="report" data-i18n="openModuleBtn">Open Module →</button>
+            </article>
+
+            <article class="module-card">
+              <div class="module-icon icon-amber" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                  <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+              </div>
+              <h3 data-i18n="modQuizTitle">Cyber Safety Quiz</h3>
+              <p data-i18n="modQuizDesc">Test yourself with 16 practical questions, instant explanations, and saved score tracking on your device.</p>
+              <button type="button" class="btn btn-outline-primary module-btn" data-nav="quiz" data-i18n="openModuleBtn">Open Module →</button>
+            </article>
+
+            <article class="module-card">
+              <div class="module-icon icon-navy" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                </svg>
+              </div>
+              <h3 data-i18n="modFeedbackTitle">Community Feedback</h3>
+              <p data-i18n="modFeedbackDesc">Share how clear and useful this portal is. Saved privately on this device without collecting personal info.</p>
+              <button type="button" class="btn btn-outline-primary module-btn" data-nav="feedback" data-i18n="openModuleBtn">Open Module →</button>
+            </article>
+          </div>
+        </section>
+
+        <!-- Local Banashankari Community Focus -->
+        <section class="community-spotlight" aria-labelledby="community-spotlight-heading">
+          <div class="section-head">
+            <h2 id="community-spotlight-heading" data-i18n="localSpotlightTitle">Everyday Scenarios in Banashankari, Bengaluru</h2>
+            <p data-i18n="localSpotlightSubtitle">Real situations faced by residents, students, seniors, and shopkeepers — click to learn how to stay safe.</p>
+          </div>
+          <div class="spotlight-grid">
+            <article class="spotlight-card">
+              <span class="spotlight-tag" data-i18n="spotTag1">Senior Citizens &amp; Families</span>
+              <h3 data-i18n="spotTitle1">Fake Electricity (BESCOM) or Bank KYC Disconnection SMS</h3>
+              <p data-i18n="spotDesc1">Scammers send urgent messages threatening power cut or bank account freeze tonight unless you call a mobile number or open a link.</p>
+              <button type="button" class="link-btn" data-fraud-jump="phishing" data-i18n="spotBtn1">Read Phishing Guide →</button>
+            </article>
+
+            <article class="spotlight-card">
+              <span class="spotlight-tag" data-i18n="spotTag2">Kirana Shops &amp; Sellers</span>
+              <h3 data-i18n="spotTitle2">"Scan this QR code to receive your payment"</h3>
+              <p data-i18n="spotDesc2">Fraudsters posing as online buyers or customers ask shopkeepers to scan a QR code and enter their UPI PIN to receive money.</p>
+              <button type="button" class="link-btn" data-fraud-jump="qr" data-i18n="spotBtn2">Read QR Code Scam Guide →</button>
+            </article>
+
+            <article class="spotlight-card">
+              <span class="spotlight-tag" data-i18n="spotTag3">Students &amp; Job Seekers</span>
+              <h3 data-i18n="spotTitle3">Part-Time Work-From-Home &amp; Prepaid Task Traps</h3>
+              <p data-i18n="spotDesc3">Messages offering easy daily income for rating videos or reviews, then asking for security deposits to unlock higher earnings.</p>
+              <button type="button" class="link-btn" data-fraud-jump="job" data-i18n="spotBtn3">Read Fake Job Scam Guide →</button>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ==================== MODULE 2: TYPES OF CYBER FRAUD ==================== -->
+    <section id="section-frauds" class="app-section" aria-labelledby="frauds-page-title" hidden>
+      <div class="container section-stack">
+        <div class="page-header">
+          <span class="page-kicker" data-i18n="module2Kicker">Module 2 · Scam Awareness</span>
+          <h1 id="frauds-page-title" data-i18n="fraudsPageTitle">Types of Cyber Fraud</h1>
+          <p class="page-intro" data-i18n="fraudsPageIntro">Learn how the 10 most common digital frauds work, warning signs to watch for, local examples, and exact prevention steps.</p>
+        </div>
+
+        <!-- Search & Filter Bar -->
+        <div id="fraud-toolbar" class="toolbar-card">
+          <div class="search-box">
+            <label for="fraud-search-input" class="sr-only" data-i18n="fraudSearchLabel">Search fraud types</label>
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="search" id="fraud-search-input" class="search-input" placeholder="Search by keyword (e.g., UPI, OTP, QR, job, SIM, phishing)..." autocomplete="off">
+            <button type="button" id="fraud-search-clear" class="search-clear-btn" hidden data-i18n="clearBtn">Clear</button>
+          </div>
+
+          <div class="filter-chips" role="group" aria-label="Filter fraud categories" data-i18n-aria="filterFraudAria">
+            <button type="button" class="chip-btn active" data-fraud-filter="all" data-i18n="filterAll">All (10)</button>
+            <button type="button" class="chip-btn" data-fraud-filter="payments" data-i18n="filterPayments">Payments &amp; Banking</button>
+            <button type="button" class="chip-btn" data-fraud-filter="calls" data-i18n="filterCalls">Calls &amp; Messages</button>
+            <button type="button" class="chip-btn" data-fraud-filter="web" data-i18n="filterWeb">Web &amp; Social</button>
+          </div>
+          <p id="fraud-result-count" class="result-count" aria-live="polite"></p>
+        </div>
+
+        <!-- Fraud Cards Grid -->
+        <div id="fraud-grid" class="fraud-grid"></div>
+
+        <!-- Empty Search State -->
+        <div id="fraud-empty-state" class="empty-state" hidden>
+          <p data-i18n="fraudNoMatch">No fraud guides match your search term. Try another word like UPI, OTP, QR, bank, or reset filters.</p>
+          <button type="button" id="fraud-reset-btn" class="btn btn-primary" data-i18n="resetSearchBtn">Show All 10 Fraud Types</button>
+        </div>
+
+        <!-- Fraud Detail Reader View -->
+        <article id="fraud-detail-view" class="fraud-detail-view" hidden aria-live="polite">
+          <div class="detail-top-bar">
+            <button type="button" id="fraud-back-btn" class="btn btn-outline-primary btn-sm" data-i18n="backToFraudsBtn">← All 10 Fraud Types</button>
+            <span id="detail-category-badge" class="category-badge"></span>
+          </div>
+
+          <div class="detail-header">
+            <div id="detail-icon-wrap" class="detail-icon-wrap" aria-hidden="true"></div>
+            <div>
+              <h2 id="detail-title"></h2>
+              <p id="detail-summary" class="detail-summary"></p>
+            </div>
+          </div>
+
+          <div class="detail-sections-grid">
+            <section class="detail-block">
+              <h3 data-i18n="lblWhatIs">1. What is this fraud?</h3>
+              <p id="detail-what"></p>
+            </section>
+
+            <section class="detail-block">
+              <h3 data-i18n="lblHowHappens">2. How does it happen?</h3>
+              <p id="detail-how"></p>
+            </section>
+
+            <section class="detail-block detail-block-warning">
+              <h3 data-i18n="lblWarningSigns">3. Common Warning Signs</h3>
+              <ul id="detail-signs" class="styled-list"></ul>
+            </section>
+
+            <section class="detail-block detail-block-example">
+              <h3 data-i18n="lblExample">4. Realistic Community Example</h3>
+              <p id="detail-example"></p>
+            </section>
+
+            <section class="detail-block detail-block-safe">
+              <h3 data-i18n="lblPrevent">5. How to Prevent It</h3>
+              <ul id="detail-prevent" class="styled-list"></ul>
+            </section>
+
+            <section class="detail-block detail-block-action">
+              <h3 data-i18n="lblWhatToDo">6. What to Do If Encountered</h3>
+              <ul id="detail-action" class="styled-list"></ul>
+              <div class="detail-emergency-inline">
+                <button type="button" class="btn btn-danger btn-sm" data-nav="report" data-i18n="goTo1930Btn">Open 1930 Reporting Guide →</button>
+              </div>
+            </section>
+          </div>
+
+          <div class="detail-pager">
+            <button type="button" id="fraud-prev-btn" class="btn btn-outline-primary" data-i18n="prevFraudBtn">← Previous Fraud</button>
+            <button type="button" id="fraud-next-btn" class="btn btn-primary" data-i18n="nextFraudBtn">Next Fraud →</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== MODULE 3: CYBER SAFETY GUIDELINES ==================== -->
+    <section id="section-guidelines" class="app-section" aria-labelledby="guidelines-page-title" hidden>
+      <div class="container section-stack">
+        <div class="page-header">
+          <span class="page-kicker" data-i18n="module3Kicker">Module 3 · Prevention Habits</span>
+          <h1 id="guidelines-page-title" data-i18n="guidelinesPageTitle">Cyber Safety Guidelines</h1>
+          <p class="page-intro" data-i18n="guidelinesPageIntro">Ten essential daily habits to protect your bank account, mobile phone, social media, and family members.</p>
+        </div>
+
+        <div class="progress-summary-card">
+          <div class="progress-info">
+            <strong data-i18n="guidelinesProgressTitle">Your Safety Learning Progress</strong>
+            <span id="guidelines-progress-text" class="progress-count-text">0 / 10</span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" id="guidelines-progressbar">
+            <div class="progress-fill" id="guidelines-progress-fill"></div>
+          </div>
+        </div>
+
+        <div id="guidelines-grid" class="guidelines-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== MODULE 4: SUSPICIOUS LINK AWARENESS CHECKER ==================== -->
+    <section id="section-checker" class="app-section" aria-labelledby="checker-page-title" hidden>
+      <div class="container section-stack">
+        <div class="page-header">
+          <span class="page-kicker" data-i18n="module4Kicker">Module 4 · Educational URL Tool</span>
+          <h1 id="checker-page-title" data-i18n="checkerPageTitle">Suspicious Link Awareness Checker</h1>
+          <p class="page-intro" data-i18n="checkerPageIntro">Inspect a web link safely on your own device to spot common warning signs before deciding whether to trust it.</p>
+        </div>
+
+        <!-- Mandatory Educational Disclaimer -->
+        <div class="alert-box alert-info" role="note">
+          <svg class="alert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="16" x2="12" y2="12"></line>
+            <line x1="12" y1="8" x2="12.01" y2="8"></line>
+          </svg>
+          <div>
+            <strong data-i18n="checkerDisclaimerTitle">Important Educational Notice</strong>
+            <p data-i18n="checkerDisclaimerBody">
+              This is an educational link awareness checker, NOT a professional antivirus or threat-intelligence scanner. Entered links stay completely offline inside your browser—they are never opened automatically and never sent to any external server. Even if a link shows "HTTPS" or no obvious warning signs, it is NEVER guaranteed 100% safe.
+            </p>
+          </div>
+        </div>
+
+        <div class="checker-card">
+          <form id="url-checker-form" novalidate>
+            <label for="url-input" class="form-label" data-i18n="urlInputLabel">Paste or type a website URL to inspect:</label>
+            <div class="url-input-row">
+              <input
+                type="text"
+                id="url-input"
+                class="form-input mono-input"
+                inputmode="url"
+                autocomplete="off"
+                spellcheck="false"
+                placeholder="https://example.com"
+                aria-describedby="url-input-help"
+              >
+              <button type="submit" class="btn btn-primary btn-lg" data-i18n="checkUrlBtn">Analyze Link</button>
+            </div>
+            <p id="url-input-help" class="form-help" data-i18n="urlInputHelp">Example: https://sbi-kyc-verify.xyz/login or https://cybercrime.gov.in/</p>
+          </form>
+
+          <div class="sample-urls-wrap">
+            <span class="sample-label" data-i18n="sampleUrlsLabel">Try educational examples (safe to test):</span>
+            <div class="sample-btns">
+              <button type="button" class="chip-btn sample-url-btn" data-sample="http://sbi-kyc-update.verify-login.xyz/otp" data-i18n="samplePhish">Fake Bank KYC Link</button>
+              <button type="button" class="chip-btn sample-url-btn" data-sample="https://bit.ly/bescom-bill-refund" data-i18n="sampleShort">Shortened URL</button>
+              <button type="button" class="chip-btn sample-url-btn" data-sample="https://192.168.45.10/netbanking@secure.top" data-i18n="sampleIp">IP &amp; @ Trick</button>
+              <button type="button" class="chip-btn sample-url-btn" data-sample="https://cybercrime.gov.in/" data-i18n="sampleOfficial">Official Govt Portal</button>
+              <button type="button" id="clear-url-btn" class="chip-btn" data-i18n="clearBtn">Clear</button>
+            </div>
+          </div>
+
+          <!-- URL Analysis Result -->
+          <div id="url-result-panel" class="url-result-panel" hidden aria-live="polite">
+            <div id="url-verdict-banner" class="url-verdict-banner">
+              <div id="url-verdict-icon" class="verdict-icon" aria-hidden="true"></div>
+              <div>
+                <h2 id="url-verdict-title"></h2>
+                <p id="url-verdict-subtitle"></p>
+              </div>
+            </div>
+
+            <div id="url-breakdown" class="url-breakdown" hidden>
+              <h3 data-i18n="urlBreakdownTitle">URL Anatomy Breakdown</h3>
+              <dl class="breakdown-grid">
+                <div>
+                  <dt data-i18n="urlProtoLbl">Connection Protocol</dt>
+                  <dd id="bd-protocol" class="mono-text"></dd>
+                </div>
+                <div>
+                  <dt data-i18n="urlDomainLbl">Website Domain (Host)</dt>
+                  <dd id="bd-host" class="mono-text"></dd>
+                </div>
+                <div>
+                  <dt data-i18n="urlPathLbl">Page Path &amp; Query</dt>
+                  <dd id="bd-path" class="mono-text"></dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="findings-wrap">
+              <h3 id="findings-heading" data-i18n="urlFindingsTitle">What We Observed</h3>
+              <ul id="url-findings-list" class="findings-list"></ul>
+            </div>
+
+            <div class="alert-box alert-warning" role="note">
+              <svg class="alert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                <line x1="12" y1="9" x2="12" y2="13"></line>
+                <line x1="12" y1="17" x2="12.01" y2="17"></line>
+              </svg>
+              <div>
+                <strong data-i18n="httpsRuleTitle">Remember: HTTPS Does Not Mean Safe</strong>
+                <p data-i18n="httpsRuleBody">
+                  A padlock icon or "https://" only means data between your phone and the website is encrypted—even scammers can get an HTTPS certificate. Always verify the exact official domain name before entering personal or banking details.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- How to Spot Fake Links Reference -->
+        <section class="card-grid-2" aria-labelledby="spot-link-tips-heading">
+          <h2 id="spot-link-tips-heading" class="sr-only" data-i18n="spotLinkTipsHeading">Link Inspection Tips</h2>
+          <article class="info-card">
+            <h3 data-i18n="linkTip1Title">Look Before the First Single Slash (/)</h3>
+            <p data-i18n="linkTip1Body">In <code>https://sbi.secure-update.xyz/login</code>, the real owner is <strong>secure-update.xyz</strong>, NOT SBI. The words before the last two domain parts are just subdomains scammers add to trick users.</p>
+          </article>
+          <article class="info-card">
+            <h3 data-i18n="linkTip2Title">Be Careful With Shortened &amp; APK Links</h3>
+            <p data-i18n="linkTip2Body">Links using <code>bit.ly</code> or ending in <code>.apk</code> on WhatsApp/SMS hide where they lead or try to install harmful apps. Never install apps sent by strangers for KYC or wedding invitations.</p>
+          </article>
+        </section>
+      </div>
+    </section>
+
+    <!-- ==================== MODULE 5: REPORT CYBER FRAUD ==================== -->
+    <section id="section-report" class="app-section" aria-labelledby="report-page-title" hidden>
+      <div class="container section-stack">
+        <div class="page-header">
+          <span class="page-kicker page-kicker-red" data-i18n="module5Kicker">Module 5 · Emergency Action</span>
+          <h1 id="report-page-title" data-i18n="reportPageTitle">Report Cyber Fraud in India</h1>
+          <p class="page-intro" data-i18n="reportPageIntro">Quick action during the "Golden Hour" (first 1–2 hours after financial fraud) gives authorities the best chance to block stolen funds.</p>
+        </div>
+
+        <!-- Official Helpline & Portal Banner -->
+        <div class="report-hero-grid">
+          <div class="report-channel-card report-channel-phone">
+            <span class="channel-badge" data-i18n="tollFreeBadge">24×7 Toll-Free Helpline</span>
+            <h2>1930</h2>
+            <p data-i18n="helpline1930FullDesc">Call 1930 immediately if money was deducted from your bank account, UPI, or card without permission, or if you accidentally shared OTP/PIN.</p>
+            <a href="tel:1930" class="btn btn-danger btn-lg" data-i18n="call1930Btn">Call 1930 Now</a>
+          </div>
+
+          <div class="report-channel-card report-channel-portal">
+            <span class="channel-badge channel-badge-blue" data-i18n="officialPortalBadge">Ministry of Home Affairs Portal</span>
+            <h2 class="portal-url-heading">cybercrime.gov.in</h2>
+            <p data-i18n="portalFullDesc">File an online cybercrime complaint for financial fraud, fake social media profiles, harassment, or phishing websites. Opens only when you click below.</p>
+            <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg" data-i18n="openOfficialPortalBtn">
+              Open Official Portal (cybercrime.gov.in) ↗
+            </a>
+          </div>
+        </div>
+
+        <!-- Step-by-step Action Plan -->
+        <section aria-labelledby="steps-heading">
+          <h2 id="steps-heading" class="sub-heading" data-i18n="reportStepsHeading">Immediate Steps After Suspected Financial Fraud</h2>
+          <div class="steps-grid">
+            <article class="step-card">
+              <span class="step-num">1</span>
+              <h3 data-i18n="step1Title">Call 1930 Immediately</h3>
+              <p data-i18n="step1Desc">Do not wait until the next morning. Keep your transaction details ready and report the unauthorized transfer on 1930 right away.</p>
+            </article>
+            <article class="step-card">
+              <span class="step-num">2</span>
+              <h3 data-i18n="step2Title">Alert Your Bank or UPI App</h3>
+              <p data-i18n="step2Desc">Call your bank's official customer care (from the back of your ATM card or official app) to block your debit/credit card, freeze net banking, and raise a dispute.</p>
+            </article>
+            <article class="step-card">
+              <span class="step-num">3</span>
+              <h3 data-i18n="step3Title">File Online Complaint &amp; Save Number</h3>
+              <p data-i18n="step3Desc">Submit details on https://cybercrime.gov.in/ and save your Acknowledgement Number for tracking and bank follow-up.</p>
+            </article>
+            <article class="step-card">
+              <span class="step-num">4</span>
+              <h3 data-i18n="step4Title">Visit Nearest Police / Cyber Station</h3>
+              <p data-i18n="step4Desc">For Bengaluru residents, visit your nearest police station or Cyber Crime Police Station with printed screenshots, bank statements, and your 1930 reference.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Interactive Evidence Checklist & Critical Warnings -->
+        <div class="two-col-layout">
+          <section class="panel-card" aria-labelledby="evidence-heading">
+            <h2 id="evidence-heading" data-i18n="evidenceHeading">Information &amp; Evidence to Preserve</h2>
+            <p class="panel-sub" data-i18n="evidenceSub">Tick each item as you gather it (saved on your device to help you stay organized):</p>
+            <ul id="evidence-checklist" class="checklist"></ul>
+          </section>
+
+          <aside class="panel-card panel-danger-border" aria-labelledby="never-share-heading">
+            <h2 id="never-share-heading" data-i18n="neverShareHeading">Critical Safety Warnings</h2>
+            <ul id="never-share-list" class="styled-list danger-list"></ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MODULE 6: CYBER SAFETY QUIZ ==================== -->
+    <section id="section-quiz" class="app-section" aria-labelledby="quiz-page-title" hidden>
+      <div class="container section-stack">
+        <div class="page-header">
+          <span class="page-kicker" data-i18n="module6Kicker">Module 6 · Knowledge Check</span>
+          <h1 id="quiz-page-title" data-i18n="quizPageTitle">Cyber Safety Quiz</h1>
+          <p class="page-intro" data-i18n="quizPageIntro">Answer 16 real-life questions on UPI, OTP, passwords, phishing links, fake calls, and fraud reporting. Get instant explanations for every answer.</p>
+        </div>
+
+        <!-- Quiz Status & Saved Score Strip -->
+        <div class="quiz-meta-bar">
+          <div class="quiz-meta-pill">
+            <span data-i18n="quizProgressLbl">Progress:</span>
+            <strong id="quiz-progress-text">1 / 16</strong>
+          </div>
+          <div class="quiz-meta-pill">
+            <span data-i18n="quizCurrentScoreLbl">Current Score:</span>
+            <strong id="quiz-live-score">0</strong>
+          </div>
+          <div class="quiz-meta-pill quiz-meta-saved">
+            <span data-i18n="quizLatestSavedLbl">Latest Saved Score:</span>
+            <strong id="quiz-saved-score-badge" data-i18n="quizNoSavedYet">Not attempted yet</strong>
+          </div>
+        </div>
+
+        <!-- Active Question Card -->
+        <div id="quiz-active-card" class="quiz-card">
+          <div class="progress-track quiz-track" role="progressbar" aria-valuemin="0" aria-valuemax="16" aria-valuenow="1" id="quiz-progressbar">
+            <div class="progress-fill" id="quiz-progress-fill"></div>
+          </div>
+
+          <div class="quiz-q-header">
+            <span id="quiz-topic-badge" class="category-badge"></span>
+            <span id="quiz-q-number" class="quiz-q-num"></span>
+          </div>
+
+          <h2 id="quiz-question-text" class="quiz-question-text"></h2>
+
+          <div id="quiz-options-list" class="quiz-options-list" role="group" aria-labelledby="quiz-question-text"></div>
+
+          <!-- Instant Feedback Panel -->
+          <div id="quiz-feedback-box" class="quiz-feedback-box" hidden aria-live="polite">
+            <div class="quiz-feedback-head">
+              <strong id="quiz-feedback-status"></strong>
+            </div>
+            <p id="quiz-feedback-explanation"></p>
+          </div>
+
+          <div class="quiz-footer-actions">
+            <button type="button" id="quiz-restart-inline-btn" class="btn btn-outline-primary btn-sm" data-i18n="restartQuizBtn">Restart Quiz</button>
+            <button type="button" id="quiz-next-btn" class="btn btn-primary btn-lg" disabled data-i18n="nextQuestionBtn">Next Question →</button>
+          </div>
+        </div>
+
+        <!-- Final Results Card -->
+        <div id="quiz-results-card" class="quiz-results-card" hidden aria-live="polite">
+          <div class="result-score-circle">
+            <span id="final-score-fraction" class="score-fraction">0 / 16</span>
+            <span id="final-score-percent" class="score-percent">0%</span>
+          </div>
+          <span id="final-badge-label" class="result-level-badge"></span>
+          <h2 id="final-result-heading"></h2>
+          <p id="final-result-message" class="result-message"></p>
+          <p class="local-save-note" data-i18n="quizSavedNotice">Your latest score has been saved locally on this device.</p>
+
+          <div class="result-actions">
+            <button type="button" id="quiz-restart-btn" class="btn btn-primary btn-lg" data-i18n="restartQuizBtn">Restart Quiz</button>
+            <button type="button" class="btn btn-outline-primary btn-lg" data-nav="guidelines" data-i18n="reviewGuidelinesBtn">Review Safety Guidelines</button>
+          </div>
+
+          <div id="quiz-review-wrap" class="quiz-review-wrap" hidden>
+            <h3 data-i18n="quizReviewHeading">Questions to Review</h3>
+            <div id="quiz-review-list" class="quiz-review-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MODULE 8: COMMUNITY FEEDBACK ==================== -->
+    <section id="section-feedback" class="app-section" aria-labelledby="feedback-page-title" hidden>
+      <div class="container section-stack">
+        <div class="page-header">
+          <span class="page-kicker" data-i18n="module8Kicker">Module 8 · Community Input</span>
+          <h1 id="feedback-page-title" data-i18n="feedbackPageTitle">Community Feedback</h1>
+          <p class="page-intro" data-i18n="feedbackPageIntro">Help us improve this awareness portal for residents of Banashankari. Share how easy it was to use and what can be improved.</p>
+        </div>
+
+        <!-- Privacy & LocalStorage Notice -->
+        <div class="alert-box alert-info" role="note">
+          <svg class="alert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+          <div>
+            <strong data-i18n="feedbackPrivacyTitle">Privacy-First &amp; Stored Only on Your Device</strong>
+            <p data-i18n="feedbackPrivacyBody">
+              In this version, feedback is saved ONLY on your current device using browser LocalStorage. Nothing is sent to an external server. Do NOT enter your name, phone number, email, OTP, password, UPI PIN, or bank details.
+            </p>
+          </div>
+        </div>
+
+        <div class="two-col-layout feedback-layout">
+          <form id="feedback-form" class="panel-card feedback-form" novalidate>
+            <div class="form-field">
+              <fieldset class="fieldset-reset">
+                <legend class="form-label" data-i18n="fbRatingLabel">1. Overall Satisfaction Rating <span aria-hidden="true">*</span></legend>
+                <div class="rating-group" id="fb-rating-group">
+                  <label class="rating-option">
+                    <input type="radio" name="fbRating" value="1">
+                    <span data-i18n="rate1">1 · Poor</span>
+                  </label>
+                  <label class="rating-option">
+                    <input type="radio" name="fbRating" value="2">
+                    <span data-i18n="rate2">2 · Fair</span>
+                  </label>
+                  <label class="rating-option">
+                    <input type="radio" name="fbRating" value="3">
+                    <span data-i18n="rate3">3 · Good</span>
+                  </label>
+                  <label class="rating-option">
+                    <input type="radio" name="fbRating" value="4">
+                    <span data-i18n="rate4">4 · Very Good</span>
+                  </label>
+                  <label class="rating-option">
+                    <input type="radio" name="fbRating" value="5">
+                    <span data-i18n="rate5">5 · Excellent</span>
+                  </label>
+                </div>
+              </fieldset>
+              <p id="err-rating" class="field-error" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <fieldset class="fieldset-reset">
+                <legend class="form-label" data-i18n="fbEasyLabel">2. Was the information easy to understand? <span aria-hidden="true">*</span></legend>
+                <div class="radio-stack">
+                  <label class="radio-card">
+                    <input type="radio" name="fbClarity" value="very_clear">
+                    <span data-i18n="clarityYes">Yes, very clear and simple</span>
+                  </label>
+                  <label class="radio-card">
+                    <input type="radio" name="fbClarity" value="somewhat_clear">
+                    <span data-i18n="claritySomewhat">Somewhat clear, needs more examples</span>
+                  </label>
+                  <label class="radio-card">
+                    <input type="radio" name="fbClarity" value="needs_simpler">
+                    <span data-i18n="clarityHard">Needs simpler explanation</span>
+                  </label>
+                </div>
+              </fieldset>
+              <p id="err-clarity" class="field-error" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label for="fb-section" class="form-label" data-i18n="fbSectionLabel">3. Which section was most useful? <span aria-hidden="true">*</span></label>
+              <select id="fb-section" class="form-select">
+                <option value="" data-i18n="fbSelectPlaceholder">-- Choose a section --</option>
+                <option value="home_1930" data-i18n="fbOptHome">Home &amp; 1930 Emergency Helpline</option>
+                <option value="fraud_types" data-i18n="fbOptFrauds">Types of Cyber Fraud (10 Scams)</option>
+                <option value="guidelines" data-i18n="fbOptGuidelines">Cyber Safety Guidelines</option>
+                <option value="link_checker" data-i18n="fbOptChecker">Suspicious Link Awareness Checker</option>
+                <option value="report_fraud" data-i18n="fbOptReport">Report Cyber Fraud Guide</option>
+                <option value="quiz" data-i18n="fbOptQuiz">Cyber Safety Quiz</option>
+                <option value="language_access" data-i18n="fbOptAccess">Kannada &amp; Accessibility Options</option>
+              </select>
+              <p id="err-section" class="field-error" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label for="fb-suggestions" class="form-label" data-i18n="fbSuggestLabel">4. Suggestions for improvement (Optional)</label>
+              <textarea id="fb-suggestions" class="form-textarea" rows="4" maxlength="400" placeholder="Share suggestions without including any phone numbers, names, OTPs, or financial info..."></textarea>
+              <div class="textarea-meta">
+                <span class="form-help" data-i18n="fbNoPersonalHint">Do not type personal or banking info.</span>
+                <span id="fb-char-count" class="char-count">0 / 400</span>
+              </div>
+              <p id="err-suggestions" class="field-error" hidden></p>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-block" data-i18n="submitFeedbackBtn">Save Feedback on This Device</button>
+
+            <div id="fb-success-banner" class="alert-box alert-success" hidden role="status" aria-live="polite">
+              <strong data-i18n="fbSuccessTitle">Feedback saved locally!</strong>
+              <span data-i18n="fbSuccessBody">Your feedback has been stored in this browser's LocalStorage on your current device (not sent to any server).</span>
+            </div>
+          </form>
+
+          <!-- Local Saved Feedback List -->
+          <aside class="panel-card" aria-labelledby="saved-feedback-heading">
+            <div class="saved-fb-header">
+              <h2 id="saved-feedback-heading" data-i18n="savedFeedbackHeading">Saved on This Device</h2>
+              <button type="button" id="clear-feedback-btn" class="btn btn-outline-primary btn-xs" hidden data-i18n="clearSavedFbBtn">Clear All</button>
+            </div>
+            <p class="panel-sub" data-i18n="savedFeedbackSub">Entries listed below exist only in your current browser's LocalStorage.</p>
+            <div id="feedback-history-list" class="feedback-history-list"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- PWA Installation & Android Guide Modal -->
+  <div id="install-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="install-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="install-modal-title" data-i18n="installModalTitle">Install App on Android &amp; Desktop</h2>
+        <button type="button" id="close-install-modal-btn" class="modal-close-btn" aria-label="Close modal" data-i18n-aria="closeModalAria">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div id="native-install-cta-box" class="native-install-box" hidden>
+          <p data-i18n="nativeInstallReady">Your browser supports one-tap installation for offline access.</p>
+          <button type="button" id="trigger-native-install-btn" class="btn btn-primary btn-block" data-i18n="installNowBtn">Install Cyber Safety App Now</button>
+        </div>
+
+        <h3 data-i18n="androidStepsHeading">How to Install on Android (Chrome / Edge)</h3>
+        <ol class="styled-list ordered-list">
+          <li data-i18n="androidStep1">Open this app in Google Chrome on your Android phone over HTTPS (or supported local setup).</li>
+          <li data-i18n="androidStep2">Tap the 3-dot menu (⋮) in the top-right corner of the browser.</li>
+          <li data-i18n="androidStep3">Tap "Install app" or "Add to Home screen" and confirm.</li>
+          <li data-i18n="androidStep4">The app icon will appear on your home screen and open like a standalone mobile app with offline access.</li>
+        </ol>
+
+        <div class="alert-box alert-info modal-note" role="note">
+          <p data-i18n="pwaNotApkNote">
+            <strong>Note:</strong> This is a Progressive Web App (PWA), not an APK installer file. It runs securely via your browser's PWA engine without Play Store downloads.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <strong data-i18n="appFullTitle">Cyber Safety and Digital Fraud Awareness App</strong>
+        <p data-i18n="footerProjectInfo">
+          College Community / Societal Awareness Project designed for students, senior citizens, working professionals, and small business owners in Banashankari, Bengaluru, Karnataka.
+        </p>
+        <p class="footer-disclaimer" data-i18n="footerDisclaimer">
+          Educational resource only. No personal data is collected or transmitted to any server.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h3 data-i18n="footerQuickLinks">Quick Navigation</h3>
+        <ul>
+          <li><button type="button" class="footer-link-btn" data-nav="home" data-i18n="navHome">Home</button></li>
+          <li><button type="button" class="footer-link-btn" data-nav="frauds" data-i18n="navFrauds">Fraud Types</button></li>
+          <li><button type="button" class="footer-link-btn" data-nav="guidelines" data-i18n="navGuidelines">Safety Tips</button></li>
+          <li><button type="button" class="footer-link-btn" data-nav="checker" data-i18n="navChecker">Link Checker</button></li>
+          <li><button type="button" class="footer-link-btn" data-nav="quiz" data-i18n="navQuiz">Quiz</button></li>
+          <li><button type="button" class="footer-link-btn" data-nav="feedback" data-i18n="navFeedback">Feedback</button></li>
+        </ul>
+      </div>
+
+      <div class="footer-emergency">
+        <h3 data-i18n="footerEmergencyTitle">Emergency Reporting (India)</h3>
+        <p data-i18n="footerHelplineText">National Cyber Crime Helpline: <strong>1930</strong> (24×7)</p>
+        <p>
+          <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" class="footer-external-link">https://cybercrime.gov.in/ ↗</a>
+        </p>
+        <button type="button" id="footer-install-guide-btn" class="btn btn-light-outline btn-sm" data-i18n="installAppGuideBtn">Install on Android / PWA Guide</button>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span data-i18n="footerCopy">Banashankari Community Cyber Awareness Initiative · Offline-Ready PWA</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
