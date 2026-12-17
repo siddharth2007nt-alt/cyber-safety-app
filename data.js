@@ -1832,3 +1832,1582 @@ window.CYBER_DATA = {
     }
   ]
 };
+QUIZ_QUESTIONS: [
+  // --- 1. UPI & Payment Fraud (1-7) ---
+  {
+    id: 1,
+    en: {
+      topic: "UPI & Payment Fraud",
+      question: "A buyer wants to pay you Rs. 2,000 for an old chair and says you must enter your UPI PIN to receive the money. What should you do?",
+      options: [
+        "Enter the UPI PIN so the Rs. 2,000 enters your bank account",
+        "Refuse immediately — you never need a UPI PIN to receive money",
+        "Enter a wrong PIN first to test it",
+        "Share your bank password instead"
+      ],
+      explanation: "You NEVER need to enter your UPI PIN to receive money. Entering a UPI PIN only approves sending money out of your account."
+    },
+    kn: {
+      topic: "UPI ಮತ್ತು ಪಾವತಿ ವಂಚನೆ",
+      question: "ಹಳೆಯ ಕುರ್ಚಿ ಖರೀದಿಸಲು ಒಬ್ಬರು 2,000 ರೂ. ಕಳುಹಿಸುತ್ತೇನೆ, ಹಣ ಪಡೆಯಲು ನಿಮ್ಮ UPI PIN ಹಾಕಿ ಎನ್ನುತ್ತಾರೆ. ನೀವು ಏನು ಮಾಡಬೇಕು?",
+      options: [
+        "ಖಾತೆಗೆ 2,000 ರೂ. ಬರಲು UPI PIN ನಮೂದಿಸಬೇಕು",
+        "ತಕ್ಷಣ ನಿರಾಕರಿಸಿ — ಹಣ ಪಡೆಯಲು ಎಂದಿಗೂ UPI PIN ಅಗತ್ಯವಿಲ್ಲ",
+        "ಪರೀಕ್ಷಿಸಲು ಮೊದಲು ತಪ್ಪು PIN ಹಾಕಬೇಕು",
+        "ಬದಲಾಗಿ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ವರ್ಡ್ ನೀಡಬೇಕು"
+      ],
+      explanation: "ಹಣ ಪಡೆಯಲು ಎಂದಿಗೂ UPI PIN ನಮೂದಿಸಬೇಕಾಗಿಲ್ಲ. UPI PIN ಹಾಕಿದರೆ ನಿಮ್ಮ ಖಾತೆಯಿಂದ ಹಣ ಹೊರಗೆ ಹೋಗುತ್ತದೆ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 2,
+    en: {
+      topic: "UPI & Payment Fraud",
+      question: "A customer sends a QR code image on WhatsApp and asks a shopkeeper to scan it to collect Rs. 1,500. What happens if the shopkeeper scans it and enters their PIN?",
+      options: [
+        "Rs. 1,500 is deposited into the shopkeeper's account",
+        "Rs. 1,500 is deducted from the shopkeeper's account",
+        "The WhatsApp chat is verified",
+        "Nothing happens to the bank balance"
+      ],
+      explanation: "Scanning a QR code and entering a UPI PIN is always a payment OUT of your bank account, never a receipt of money."
+    },
+    kn: {
+      topic: "UPI ಮತ್ತು ಪಾವತಿ ವಂಚನೆ",
+      question: "ಗ್ರಾಹಕರೊಬ್ಬರು WhatsApp ನಲ್ಲಿ QR ಕೋಡ್ ಕಳುಹಿಸಿ 1,500 ರೂ. ಪಡೆಯಲು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ ಎನ್ನುತ್ತಾರೆ. ಅಂಗಡಿಯವರು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ PIN ಹಾಕಿದರೆ ಏನಾಗುತ್ತದೆ?",
+      options: [
+        "ಅಂಗಡಿಯವರ ಖಾತೆಗೆ 1,500 ರೂ. ಜಮೆಯಾಗುತ್ತದೆ",
+        "ಅಂಗಡಿಯವರ ಖಾತೆಯಿಂದಲೇ 1,500 ರೂ. ಕಡಿತವಾಗುತ್ತದೆ",
+        "WhatsApp ಚಾಟ್ ದೃಢೀಕರಣವಾಗುತ್ತದೆ",
+        "ಬ್ಯಾಂಕ್ ಬ್ಯಾಲೆನ್ಸ್‌ಗೆ ಏನೂ ಆಗುವುದಿಲ್ಲ"
+      ],
+      explanation: "QR ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ UPI PIN ಹಾಕುವುದು ಯಾವಾಗಲೂ ನಿಮ್ಮ ಖಾತೆಯಿಂದ ಹಣ ಪಾವತಿಸಲು ಮಾತ್ರ ಬಳಕೆಯಾಗುತ್ತದೆ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 3,
+    en: {
+      topic: "UPI & Payment Fraud",
+      question: "You receive an unexpected UPI 'Collect Request' on your phone claiming you won Rs. 5,000 cashback. What should you do?",
+      options: [
+        "Approve it quickly before the cashback expires",
+        "Decline and block the sender immediately",
+        "Forward the request to your family",
+        "Enter your UPI PIN to check if it is real"
+      ],
+      explanation: "Cashback never arrives as a collect request asking you to pay. Declining and blocking stops the scam."
+    },
+    kn: {
+      topic: "UPI ಮತ್ತು ಪಾವತಿ ವಂಚನೆ",
+      question: "ನಿಮಗೆ 5,000 ರೂ. ಕ್ಯಾಶ್‌ಬ್ಯಾಕ್ ಸಿಕ್ಕಿದೆ ಎಂದು ಅನಿರೀಕ್ಷಿತ UPI 'Collect Request' ಬಂದರೆ ಏನು ಮಾಡಬೇಕು?",
+      options: [
+        "ಆಫರ್ ಮುಗಿಯುವ ಮೊದಲು ತಕ್ಷಣ ಒಪ್ಪಿಕೊಳ್ಳಬೇಕು",
+        "ತಕ್ಷಣ Decline ಮಾಡಿ ಮತ್ತು ಕಳುಹಿಸಿದವರನ್ನು ಬ್ಲಾಕ್ ಮಾಡಬೇಕು",
+        "ಕುಟುಂಬದವರಿಗೆ ಫಾರ್ವರ್ಡ್ ಮಾಡಬೇಕು",
+        "ನಿಜವೋ ಎಂದು ನೋಡಲು UPI PIN ಹಾಕಬೇಕು"
+      ],
+      explanation: "ಕ್ಯಾಶ್‌ಬ್ಯಾಕ್ ಎಂದಿಗೂ ಹಣ ಪಾವತಿಸುವ ವಿನಂತಿಯಾಗಿ ಬರುವುದಿಲ್ಲ. ಅದನ್ನು ತಕ್ಷಣ Decline ಮಾಡಬೇಕು."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 4,
+    en: {
+      topic: "UPI & Payment Fraud",
+      question: "Before tapping 'Pay' at a shop using UPI, what is the most important detail to verify on your screen?",
+      options: [
+        "The shop's Wi-Fi speed",
+        "The receiver's registered banking name and the exact amount",
+        "The color of the QR standee",
+        "Your phone's wallpaper"
+      ],
+      explanation: "Always confirm the registered name and amount on screen before entering your UPI PIN to avoid tampered QR stickers or wrong payments."
+    },
+    kn: {
+      topic: "UPI ಮತ್ತು ಪಾವತಿ ವಂಚನೆ",
+      question: "ಅಂಗಡಿಯಲ್ಲಿ UPI ಮೂಲಕ 'Pay' ಒತ್ತುವ ಮೊದಲು ಸ್ಕ್ರೀನ್ ಮೇಲೆ ಪರಿಶೀಲಿಸಬೇಕಾದ ಅತ್ಯಂತ ಪ್ರಮುಖ ವಿವರ ಯಾವುದು?",
+      options: [
+        "ಅಂಗಡಿಯ Wi-Fi ವೇಗ",
+        "ಸ್ವೀಕರಿಸುವವರ ಬ್ಯಾಂಕ್ ಹೆಸರು ಮತ್ತು ನಿಖರವಾದ ಮೊತ್ತ",
+        "QR ಸ್ಟ್ಯಾಂಡ್ ಬಣ್ಣ",
+        "ಫೋನ್ ವಾಲ್‌ಪೇಪರ್"
+      ],
+      explanation: "ನಕಲಿ QR ಸ್ಟಿಕ್ಕರ್‌ಗಳಿಂದ ಮೋಸಹೋಗದಿರಲು ಹಣ ಕಳುಹಿಸುವ ಮೊದಲು ಹೆಸರು ಮತ್ತು ಮೊತ್ತವನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 5,
+    en: {
+      topic: "UPI & Payment Fraud",
+      question: "A stranger calls claiming they accidentally sent Rs. 10,000 to your UPI and asks you to send it back to a different number immediately. What should you do first?",
+      options: [
+        "Transfer the money back right away",
+        "Check your actual bank app statement first — scammers often send fake SMS alerts",
+        "Share your UPI PIN so they can take it back",
+        "Uninstall your UPI app"
+      ],
+      explanation: "Fraudsters often send fake credit SMS messages. Always verify the actual transaction in your bank app before returning any money."
+    },
+    kn: {
+      topic: "UPI ಮತ್ತು ಪಾವತಿ ವಂಚನೆ",
+      question: "ಅಪರಿಚಿತರು ತಪ್ಪಿ ನಿಮ್ಮ UPI ಗೆ 10,000 ರೂ. ಕಳುಹಿಸಿದ್ದೇನೆ, ಬೇರೊಂದು ನಂಬರ್‌ಗೆ ವಾಪಸ್ ಕಳುಹಿಸಿ ಎಂದರೆ ಮೊದಲು ಏನು ಮಾಡಬೇಕು?",
+      options: [
+        "ತಕ್ಷಣ ಹಣ ವಾಪಸ್ ಕಳುಹಿಸಬೇಕು",
+        "ಮೊದಲು ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಆ್ಯಪ್‌ನಲ್ಲಿ ನಿಜವಾಗಿಯೂ ಹಣ ಬಂದಿದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಬೇಕು — ವಂಚಕರು ನಕಲಿ SMS ಕಳುಹಿಸಬಹುದು",
+        "ಅವರೇ ತೆಗೆದುಕೊಳ್ಳಲು UPI PIN ನೀಡಬೇಕು",
+        "UPI ಆ್ಯಪ್ ಅಳಿಸಬೇಕು"
+      ],
+      explanation: "ವಂಚಕರು ನಕಲಿ ಹಣ ಜಮೆಯಾದ SMS ಕಳುಹಿಸುತ್ತಾರೆ. ಆದ್ದರಿಂದ ಬ್ಯಾಂಕ್ ಆ್ಯಪ್‌ನಲ್ಲಿ ನಿಜವಾದ ಬ್ಯಾಲೆನ್ಸ್ ಪರಿಶೀಲಿಸಬೇಕು."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 6,
+    en: {
+      topic: "UPI & Payment Fraud",
+      question: "Why is it good practice to set a lower daily UPI transaction limit inside your bank or UPI app?",
+      options: [
+        "It makes your phone charge faster",
+        "It limits the maximum financial loss if your account or phone is ever compromised",
+        "It gives free mobile data",
+        "It removes the need for a UPI PIN"
+      ],
+      explanation: "A daily transaction limit matching your routine spending caps potential loss during an unauthorized transfer."
+    },
+    kn: {
+      topic: "UPI ಮತ್ತು ಪಾವತಿ ವಂಚನೆ",
+      question: "ಬ್ಯಾಂಕ್ ಅಥವಾ UPI ಆ್ಯಪ್‌ನಲ್ಲಿ ಕಡಿಮೆ ದೈನಂದಿನ UPI ಮಿತಿ (Limit) ಇಡುವುದು ಏಕೆ ಒಳ್ಳೆಯದು?",
+      options: [
+        "ಇದು ಫೋನ್ ಬೇಗ ಚಾರ್ಜ್ ಆಗುವಂತೆ ಮಾಡುತ್ತದೆ",
+        "ಖಾತೆ ಅಥವಾ ಫೋನ್ ಹ್ಯಾಕ್ ಆದರೂ ಆಗುವ ಗರಿಷ್ಠ ಹಣಕಾಸಿನ ನಷ್ಟವನ್ನು ತಡೆಯುತ್ತದೆ",
+        "ಉಚಿತ ಮೊಬೈಲ್ ಡೇಟಾ ನೀಡುತ್ತದೆ",
+        "UPI PIN ಅಗತ್ಯವನ್ನು ತೆಗೆದುಹಾಕುತ್ತದೆ"
+      ],
+      explanation: "ದೈನಂದಿನ ಮಿತಿ ಇಡುವುದರಿಂದ ಅನಧಿಕೃತ ವಹಿವಾಟು ನಡೆದರೆ ದೊಡ್ಡ ಮಟ್ಟದ ಹಣ ನಷ್ಟವಾಗುವುದನ್ನು ತಡೆಯಬಹುದು."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 7,
+    en: {
+      topic: "UPI & Payment Fraud",
+      question: "What should a shopkeeper do if a customer shows only a payment screenshot instead of waiting for confirmation?",
+      options: [
+        "Trust the screenshot immediately",
+        "Verify the payment in their own bank SMS, UPI app, or soundbox before handing over goods",
+        "Ask for the customer's email password",
+        "Turn off the soundbox"
+      ],
+      explanation: "Payment screenshots can be easily edited or faked with scam apps. Always verify inside your own bank account or soundbox."
+    },
+    kn: {
+      topic: "UPI ಮತ್ತು ಪಾವತಿ ವಂಚನೆ",
+      question: "ಗ್ರಾಹಕರು ಹಣ ಪಾವತಿಸಿದ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಮಾತ್ರ ತೋರಿಸಿದರೆ ಅಂಗಡಿಯವರು ಏನು ಮಾಡಬೇಕು?",
+      options: [
+        "ತಕ್ಷಣ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ನಂಬಿ ವಸ್ತು ನೀಡಬೇಕು",
+        "ವಸ್ತು ನೀಡುವ ಮೊದಲು ತಮ್ಮ ಬ್ಯಾಂಕ್ SMS, UPI ಆ್ಯಪ್ ಅಥವಾ ಸೌಂಡ್‌ಬಾಕ್ಸ್‌ನಲ್ಲಿ ಹಣ ಬಂದಿರುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಬೇಕು",
+        "ಗ್ರಾಹಕರ ಇಮೇಲ್ ಪಾಸ್‌ವರ್ಡ್ ಕೇಳಬೇಕು",
+        "ಸೌಂಡ್‌ಬಾಕ್ಸ್ ಆಫ್ ಮಾಡಬೇಕು"
+      ],
+      explanation: "ನಕಲಿ ಆ್ಯಪ್‌ಗಳಿಂದ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ತಯಾರಿಸಬಹುದು. ಆದ್ದರಿಂದ ನಿಮ್ಮ ಸ್ವಂತ ಬ್ಯಾಂಕ್ ಆ್ಯಪ್/ಸೌಂಡ್‌ಬಾಕ್ಸ್‌ನಲ್ಲಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ."
+    },
+    correctIndex: 1
+  },
+
+  // --- 2. OTP & PIN Safety (8-14) ---
+  {
+    id: 8,
+    en: {
+      topic: "OTP & PIN Safety",
+      question: "Someone calls claiming to be from your bank's KYC department and asks for the 6-digit SMS OTP so your account is not blocked tonight. What is the safe action?",
+      options: [
+        "Read out the OTP because the caller sounds polite",
+        "Share only the first 3 digits of the OTP",
+        "Hang up immediately and never share any OTP",
+        "Send a screenshot of the SMS on WhatsApp"
+      ],
+      explanation: "Real banks never ask for your OTP over phone calls or WhatsApp. Sharing an OTP allows criminals to steal funds or hijack accounts."
+    },
+    kn: {
+      topic: "OTP ಮತ್ತು PIN ಸುರಕ್ಷತೆ",
+      question: "ಬ್ಯಾಂಕ್ KYC ವಿಭಾಗದಿಂದ ಎಂದು ಕರೆ ಮಾಡಿ, ಇಂದೇ ರಾತ್ರಿ ಖಾತೆ ಬಂದ್ ಆಗದಿರಲು SMS ನಲ್ಲಿ ಬಂದ 6 ಅಂಕಿಗಳ OTP ಕೇಳುತ್ತಾರೆ. ಸುರಕ್ಷಿತ ಕ್ರಮ ಯಾವುದು?",
+      options: [
+        "ಕರೆ ಮಾಡಿದವರು ವಿನಯದಿಂದ ಮಾತನಾಡುತ್ತಿರುವುದರಿಂದ OTP ಹೇಳಬೇಕು",
+        "OTP ಯ ಮೊದಲ 3 ಅಂಕಿಗಳನ್ನು ಮಾತ್ರ ಹೇಳಬೇಕು",
+        "ತಕ್ಷಣ ಕರೆ ಕಟ್ ಮಾಡಿ, ಯಾವುದೇ OTP ಹಂಚಿಕೊಳ್ಳಬಾರದು",
+        "SMS ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಅನ್ನು WhatsApp ನಲ್ಲಿ ಕಳುಹಿಸಬೇಕು"
+      ],
+      explanation: "ನಿಜವಾದ ಬ್ಯಾಂಕ್ ಸಿಬ್ಬಂದಿ ಕರೆ ಅಥವಾ WhatsApp ಮೂಲಕ OTP ಕೇಳುವುದಿಲ್ಲ. OTP ಹಂಚಿಕೊಂಡರೆ ಖಾತೆಯ ಹಣ ಕಳುವಾಗುತ್ತದೆ."
+    },
+    correctIndex: 2
+  },
+  {
+    id: 9,
+    en: {
+      topic: "OTP & PIN Safety",
+      question: "What does the 3-digit CVV number on the back of your debit or credit card do?",
+      options: [
+        "It is your bank branch code",
+        "It authorizes online card payments and must never be shared with anyone",
+        "It is used to check your phone balance",
+        "It is safe to post in social media groups"
+      ],
+      explanation: "The CVV acts as a security code for online card transactions. Keep it completely private."
+    },
+    kn: {
+      topic: "OTP ಮತ್ತು PIN ಸುರಕ್ಷತೆ",
+      question: "ನಿಮ್ಮ ಡೆಬಿಟ್ ಅಥವಾ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ ಹಿಂಭಾಗದಲ್ಲಿರುವ 3 ಅಂಕಿಗಳ CVV ಸಂಖ್ಯೆಯ ಕೆಲಸವೇನು?",
+      options: [
+        "ಇದು ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಶಾಖೆಯ ಕೋಡ್",
+        "ಇದು ಆನ್‌ಲೈನ್ ಕಾರ್ಡ್ ಪಾವತಿಯನ್ನು ದೃಢೀಕರಿಸುತ್ತದೆ ಮತ್ತು ಯಾರೊಂದಿಗೂ ಹಂಚಿಕೊಳ್ಳಬಾರದು",
+        "ಇದು ಫೋನ್ ಬ್ಯಾಲೆನ್ಸ್ ನೋಡಲು ಬಳಸಲಾಗುತ್ತದೆ",
+        "ಇದನ್ನು ಸಾಮಾಜಿಕ ಜಾಲತಾಣದಲ್ಲಿ ಹಂಚಿಕೊಳ್ಳಬಹುದು"
+      ],
+      explanation: "CVV ಆನ್‌ಲೈನ್ ಕಾರ್ಡ್ ವಹಿವಾಟಿಗೆ ಭದ್ರತಾ ಕೋಡ್ ಆಗಿದೆ. ಇದನ್ನು ಯಾರಿಗೂ ತಿಳಿಸಬೇಡಿ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 10,
+    en: {
+      topic: "OTP & PIN Safety",
+      question: "You receive an OTP SMS for a transaction you did NOT start. What should you do?",
+      options: [
+        "Ignore it and share it if someone calls asking for it",
+        "Do not share it, and immediately check your account and change your password",
+        "Forward the OTP to your friends",
+        "Post it online to ask if it is real"
+      ],
+      explanation: "An unexpected OTP means someone may be trying to access your account. Never share it, and secure your password immediately."
+    },
+    kn: {
+      topic: "OTP ಮತ್ತು PIN ಸುರಕ್ಷತೆ",
+      question: "ನೀವು ಮಾಡದ ವಹಿವಾಟಿಗೆ OTP SMS ಬಂದರೆ ನೀವು ಏನು ಮಾಡಬೇಕು?",
+      options: [
+        "ಯಾರಾದರೂ ಕರೆ ಮಾಡಿ ಕೇಳಿದರೆ ಹಂಚಿಕೊಳ್ಳಬೇಕು",
+        "ಯಾರಿಗೂ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ, ತಕ್ಷಣ ನಿಮ್ಮ ಖಾತೆ ಪರಿಶೀಲಿಸಿ ಪಾಸ್‌ವರ್ಡ್ ಬದಲಿಸಿ",
+        "ಸ್ನೇಹಿತರಿಗೆ ಫಾರ್ವರ್ಡ್ ಮಾಡಬೇಕು",
+        "ನಿಜವೋ ಎಂದು ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಕೇಳಬೇಕು"
+      ],
+      explanation: "ಅನಿರೀಕ್ಷಿತ OTP ಬಂದರೆ ಯಾರೋ ನಿಮ್ಮ ಖಾತೆ ಪ್ರವೇಶಿಸಲು ಯತ್ನಿಸುತ್ತಿದ್ದಾರೆ ಎಂದರ್ಥ. OTP ಹಂಚಿಕೊಳ್ಳದೆ ಪಾಸ್‌ವರ್ಡ್ ಬದಲಿಸಿ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 11,
+    en: {
+      topic: "OTP & PIN Safety",
+      question: "Should your UPI PIN be the same as your phone's screen lock PIN?",
+      options: [
+        "Yes, so it is easy to remember",
+        "No, keep them different so someone who sees you unlock your phone cannot make payments",
+        "Yes, banks require them to match",
+        "Use '1234' for both"
+      ],
+      explanation: "Separate PINs ensure that even if someone watches you unlock your phone, they still cannot authorize UPI transfers."
+    },
+    kn: {
+      topic: "OTP ಮತ್ತು PIN ಸುರಕ್ಷತೆ",
+      question: "ನಿಮ್ಮ UPI PIN ಮತ್ತು ಫೋನ್ ಸ್ಕ್ರೀನ್ ಲಾಕ್ PIN ಒಂದೇ ಆಗಿರಬೇಕೇ?",
+      options: [
+        "ಹೌದು, ನೆನಪಿಡಲು ಸುಲಭವಾಗುತ್ತದೆ",
+        "ಬೇಡ, ಫೋನ್ ಲಾಕ್ ನೋಡಿದವರು ಹಣ ಕಳುಹಿಸದಂತೆ ಎರಡನ್ನೂ ಬೇರೆ ಬೇರೆಯಾಗಿ ಇಡಿ",
+        "ಹೌದು, ಬ್ಯಾಂಕ್ ನಿಯಮದ ಪ್ರಕಾರ ಒಂದೇ ಇರಬೇಕು",
+        "ಎರಡಕ್ಕೂ '1234' ಬಳಸಬೇಕು"
+      ],
+      explanation: "ಬೇರೆ ಬೇರೆ PIN ಇಡುವುದರಿಂದ ಯಾರಾದರೂ ಫೋನ್ ಅನ್‌ಲಾಕ್ ನೋಡಿದರೂ UPI ಹಣ ವರ್ಗಾವಣೆ ಮಾಡಲು ಸಾಧ್ಯವಾಗುವುದಿಲ್ಲ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 12,
+    en: {
+      topic: "OTP & PIN Safety",
+      question: "When entering your ATM PIN at a cash machine, what is the safest habit?",
+      options: [
+        "Say the numbers out loud",
+        "Shield the keypad with your other hand to block hidden cameras or onlookers",
+        "Ask a stranger nearby to type it for you",
+        "Write the PIN on the back of the card"
+      ],
+      explanation: "Covering the keypad prevents shoulder-surfing and pinhole camera skimmers from recording your ATM PIN."
+    },
+    kn: {
+      topic: "OTP ಮತ್ತು PIN ಸುರಕ್ಷತೆ",
+      question: "ATM ನಲ್ಲಿ PIN ನಮೂದಿಸುವಾಗ ಅತ್ಯಂತ ಸುರಕ್ಷಿತ ಅಭ್ಯಾಸ ಯಾವುದು?",
+      options: [
+        "ಸಂಖ್ಯೆಗಳನ್ನು ಜೋರಾಗಿ ಹೇಳುವುದು",
+        "ಹಿಡನ್ ಕ್ಯಾಮೆರಾ ಅಥವಾ ಪಕ್ಕದಲ್ಲಿದ್ದವರಿಗೆ ಕಾಣದಂತೆ ಇನ್ನೊಂದು ಕೈಯಿಂದ ಕೀಪ್ಯಾಡ್ ಮರೆಮಾಚುವುದು",
+        "ಅಪರಿಚಿತರಿಗೆ ಟೈಪ್ ಮಾಡಲು ಹೇಳುವುದು",
+        "ಕಾರ್ಡ್ ಹಿಂಭಾಗದಲ್ಲಿ PIN ಬರೆದಿಡುವುದು"
+      ],
+      explanation: "ಕೀಪ್ಯಾಡ್ ಮರೆಮಾಚುವುದರಿಂದ ಬೇರೆಯವರು ಅಥವಾ ರಹಸ್ಯ ಕ್ಯಾಮೆರಾಗಳು ನಿಮ್ಮ PIN ನೋಡುವುದನ್ನು ತಡೆಯಬಹುದು."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 13,
+    en: {
+      topic: "OTP & PIN Safety",
+      question: "A caller says they are calling from the Cyber Crime Police and needs your OTP to 'cancel a fraudulent transfer.' What should you do?",
+      options: [
+        "Share the OTP immediately because they are police",
+        "Disconnect immediately — police and helpline staff never ask for OTPs or PINs",
+        "Share your ATM PIN instead",
+        "Send them your net-banking password"
+      ],
+      explanation: "Government agencies, banks, RBI, and 1930 staff NEVER ask for OTPs, PINs, or passwords."
+    },
+    kn: {
+      topic: "OTP ಮತ್ತು PIN ಸುರಕ್ಷತೆ",
+      question: "ಸೈಬರ್ ಕ್ರೈಮ್ ಪೊಲೀಸ್ ಎಂದು ಕರೆ ಮಾಡಿ, ವಂಚನೆ ತಡೆಯಲು OTP ಹೇಳಿ ಎಂದರೆ ನೀವು ಏನು ಮಾಡಬೇಕು?",
+      options: [
+        "ಪೊಲೀಸ್ ಎಂದ ತಕ್ಷಣ OTP ಹೇಳಬೇಕು",
+        "ತಕ್ಷಣ ಕರೆ ಕಟ್ ಮಾಡಿ — ಪೊಲೀಸ್ ಅಥವಾ ಸಹಾಯವಾಣಿ ಸಿಬ್ಬಂದಿ ಎಂದಿಗೂ OTP ಅಥವಾ PIN ಕೇಳುವುದಿಲ್ಲ",
+        "ಬದಲಾಗಿ ATM PIN ನೀಡಬೇಕು",
+        "ನೆಟ್-ಬ್ಯಾಂಕಿಂಗ್ ಪಾಸ್‌ವರ್ಡ್ ಕಳುಹಿಸಬೇಕು"
+      ],
+      explanation: "ಸರ್ಕಾರಿ ಸಂಸ್ಥೆಗಳು, ಬ್ಯಾಂಕ್ ಅಥವಾ 1930 ಸಿಬ್ಬಂದಿ ಎಂದಿಗೂ ನಿಮ್ಮ OTP, PIN ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್ ಕೇಳುವುದಿಲ್ಲ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 14,
+    en: {
+      topic: "OTP & PIN Safety",
+      question: "If you accidentally shared an OTP or PIN with a scammer, what is the FIRST thing you should do?",
+      options: [
+        "Wait until the next day to see what happens",
+        "Call 1930 and your bank immediately to block cards and freeze transactions",
+        "Delete your SMS inbox",
+        "Post about it on social media first"
+      ],
+      explanation: "Immediate action during the Golden Hour (first 1–2 hours) gives your bank and 1930 the best chance to prevent or freeze fraudulent transfers."
+    },
+    kn: {
+      topic: "OTP ಮತ್ತು PIN ಸುರಕ್ಷತೆ",
+      question: "ತಪ್ಪಾಗಿ ವಂಚಕರಿಗೆ OTP ಅಥವಾ PIN ಹಂಚಿಕೊಂಡರೆ ನೀವು ಮೊದಲು ಮಾಡಬೇಕಾದ ಕೆಲಸವೇನು?",
+      options: [
+        "ಏನಾಗುತ್ತದೆ ಎಂದು ಮರುದಿನದವರೆಗೆ ಕಾಯುವುದು",
+        "ಕಾರ್ಡ್ ಬ್ಲಾಕ್ ಮಾಡಲು ಮತ್ತು ವಹಿವಾಟು ತಡೆಯಲು ತಕ್ಷಣ 1930 ಗೆ ಮತ್ತು ಬ್ಯಾಂಕ್‌ಗೆ ಕರೆ ಮಾಡುವುದು",
+        "SMS ಇನ್‌ಬಾಕ್ಸ್ ಅಳಿಸುವುದು",
+        "ಸಾಮಾಜಿಕ ಜಾಲತಾಣದಲ್ಲಿ ಪೋಸ್ಟ್ ಮಾಡುವುದು"
+      ],
+      explanation: "ಮೊದಲ 1–2 ಗಂಟೆಗಳಲ್ಲಿ (ಗೋಲ್ಡನ್ ಅವರ್) ತಕ್ಷಣ 1930 ಮತ್ತು ಬ್ಯಾಂಕ್‌ಗೆ ತಿಳಿಸಿದರೆ ಹಣ ಕಳುವಾಗುವುದನ್ನು ತಡೆಯಬಹುದು."
+    },
+    correctIndex: 1
+  },
+
+  // --- 3. Phishing & Suspicious Links (15-21) ---
+  {
+    id: 15,
+    en: {
+      topic: "Phishing & Suspicious Links",
+      question: "If a website URL starts with 'https://' and shows a padlock icon, what does that guarantee?",
+      options: [
+        "The website is 100% genuine and government approved",
+        "You cannot get scammed on that webpage",
+        "Only that data between your browser and the site is encrypted — scammers can also use HTTPS",
+        "The bank owns that website"
+      ],
+      explanation: "HTTPS encrypts traffic, which is good, but fraudsters easily get HTTPS certificates for fake websites too. Always verify the exact domain name."
+    },
+    kn: {
+      topic: "ಫಿಶಿಂಗ್ ಮತ್ತು ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್‌ಗಳು",
+      question: "ಒಂದು ವೆಬ್‌ಸೈಟ್ 'https://' ನಿಂದ ಪ್ರಾರಂಭವಾಗಿ ಪ್ಯಾಡ್‌ಲಾಕ್ ಚಿಹ್ನೆ ತೋರಿಸಿದರೆ ಅದರ ಅರ್ಥವೇನು?",
+      options: [
+        "ವೆಬ್‌ಸೈಟ್ 100% ನೈಜ ಮತ್ತು ಸರ್ಕಾರದಿಂದ ಅನುಮೋದಿಸಲ್ಪಟ್ಟಿದೆ",
+        "ಆ ವೆಬ್‌ಪುಟದಲ್ಲಿ ನಿಮಗೆ ವಂಚನೆಯಾಗಲು ಸಾಧ್ಯವೇ ಇಲ್ಲ",
+        "ಬ್ರೌಸರ್ ಮತ್ತು ಸೈಟ್ ನಡುವಿನ ಡೇಟಾ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಆಗಿದೆ ಎಂದಷ್ಟೇ ಅರ್ಥ — ವಂಚಕರೂ HTTPS ಬಳಸಬಹುದು",
+        "ಆ ವೆಬ್‌ಸೈಟ್ ಬ್ಯಾಂಕ್ ಮಾಲೀಕತ್ವದಲ್ಲಿದೆ"
+      ],
+      explanation: "HTTPS ಕೇವಲ ಸಂಪರ್ಕವನ್ನು ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡುತ್ತದೆ; ವಂಚಕರು ಸಹ ನಕಲಿ ಸೈಟ್‌ಗಳಿಗೆ HTTPS ಪಡೆಯಬಹುದು. ಆದ್ದರಿಂದ ಡೊಮೇನ್ ಹೆಸರನ್ನು ತಪ್ಪದೇ ಪರಿಶೀಲಿಸಿ."
+    },
+    correctIndex: 2
+  },
+  {
+    id: 16,
+    en: {
+      topic: "Phishing & Suspicious Links",
+      question: "You receive an SMS from a personal mobile number warning that your electricity connection will be cut tonight unless you click a bit.ly link. What should you do?",
+      options: [
+        "Click the link and pay Rs. 10 immediately",
+        "Ignore/delete the message and check your bill status only on the official utility provider app or trusted UPI biller",
+        "Call the personal mobile number and share your meter and card number",
+        "Forward the link to friends"
+      ],
+      explanation: "Utility disconnection threats from personal mobile numbers with shortened links are classic phishing scams."
+    },
+    kn: {
+      topic: "ಫಿಶಿಂಗ್ ಮತ್ತು ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್‌ಗಳು",
+      question: "ಒಂದು ವೈಯಕ್ತಿಕ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯಿಂದ ಇಂದೇ ರಾತ್ರಿ ವಿದ್ಯುತ್ ಕಡಿತವಾಗುತ್ತದೆ ಎಂದು bit.ly ಲಿಂಕ್ ಇರುವ SMS ಬಂದರೆ ಏನು ಮಾಡಬೇಕು?",
+      options: [
+        "ತಕ್ಷಣ ಲಿಂಕ್ ಕ್ಲಿಕ್ ಮಾಡಿ 10 ರೂ. ಪಾವತಿಸಬೇಕು",
+        "ಆ ಸಂದೇಶವನ್ನು ನಿರ್ಲಕ್ಷಿಸಿ/ಅಳಿಸಿ, ಅಧಿಕೃತ ವಿದ್ಯುತ್ ಪೂರೈಕೆದಾರರ ಆ್ಯಪ್ ಅಥವಾ ವಿಶ್ವಾಸಾರ್ಹ UPI ಆ್ಯಪ್‌ನಲ್ಲಿ ಬಿಲ್ ಪರಿಶೀಲಿಸಬೇಕು",
+        "ಆ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಗೆ ಕರೆ ಮಾಡಿ ಮೀಟರ್ ಮತ್ತು ಕಾರ್ಡ್ ಸಂಖ್ಯೆ ನೀಡಬೇಕು",
+        "ಸ್ನೇಹಿತರಿಗೆ ಆ ಲಿಂಕ್ ಫಾರ್ವರ್ಡ್ ಮಾಡಬೇಕು"
+      ],
+      explanation: "ವೈಯಕ್ತಿಕ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯಿಂದ ಬರುವ ವಿದ್ಯುತ್ ಕಡಿತದ ಬೆದರಿಕೆ ಮತ್ತು ಶಾರ್ಟ್ ಲಿಂಕ್‌ಗಳು ಸಾಮಾನ್ಯ ಫಿಶಿಂಗ್ ವಂಚನೆಗಳಾಗಿವೆ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 17,
+    en: {
+      topic: "Phishing & Suspicious Links",
+      question: "In the URL 'https://sbi.secure-update.xyz/login', which is the real domain that owns the website?",
+      options: [
+        "sbi",
+        "secure-update.xyz",
+        "login",
+        "https"
+      ],
+      explanation: "Always check the main domain right before the first single slash (/). Here, 'sbi' is just a misleading subdomain added by the owner of 'secure-update.xyz'."
+    },
+    kn: {
+      topic: "ಫಿಶಿಂಗ್ ಮತ್ತು ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್‌ಗಳು",
+      question: "'https://sbi.secure-update.xyz/login' ಎಂಬ URL ನಲ್ಲಿ ವೆಬ್‌ಸೈಟ್‌ನ ನಿಜವಾದ ಮಾಲೀಕ ಡೊಮೇನ್ ಯಾವುದು?",
+      options: [
+        "sbi",
+        "secure-update.xyz",
+        "login",
+        "https"
+      ],
+      explanation: "ಮೊದಲ ಒಂಟಿ ಸ್ಲ್ಯಾಶ್ (/) ಗಿಂತ ಮುಂಚಿನ ಮುಖ್ಯ ಡೊಮೇನ್ ನೋಡಿ. ಇಲ್ಲಿ ನಿಜವಾದ ಮಾಲೀಕ 'secure-update.xyz', SBI ಅಲ್ಲ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 18,
+    en: {
+      topic: "Phishing & Suspicious Links",
+      question: "Why are shortened URLs (like bit.ly or tinyurl) risky when received from unknown senders?",
+      options: [
+        "They drain phone storage",
+        "They hide the real destination website until you click them",
+        "They cannot open on Android phones",
+        "They disable mobile data"
+      ],
+      explanation: "URL shorteners mask the true domain name, making it easy for scammers to disguise phishing links."
+    },
+    kn: {
+      topic: "ಫಿಶಿಂಗ್ ಮತ್ತು ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್‌ಗಳು",
+      question: "ಅಪರಿಚಿತರಿಂದ ಬರುವ ಶಾರ್ಟ್ URL ಗಳು (bit.ly ಅಥವಾ tinyurl) ಏಕೆ ಅಪಾಯಕಾರಿ?",
+      options: [
+        "ಅವು ಫೋನ್ ಸ್ಟೋರೇಜ್ ತುಂಬಿಸುತ್ತವೆ",
+        "ಅವುಗಳನ್ನು ಕ್ಲಿಕ್ ಮಾಡುವವರೆಗೆ ನಿಜವಾದ ವೆಬ್‌ಸೈಟ್ ವಿಳಾಸವನ್ನು ಮರೆಮಾಚುತ್ತವೆ",
+        "Android ಫೋನ್‌ನಲ್ಲಿ ತೆರೆಯುವುದಿಲ್ಲ",
+        "ಮೊಬೈಲ್ ಡೇಟಾ ಆಫ್ ಮಾಡುತ್ತವೆ"
+      ],
+      explanation: "ಶಾರ್ಟ್ ಲಿಂಕ್‌ಗಳು ನಿಜವಾದ ಡೊಮೇನ್ ಹೆಸರನ್ನು ಮರೆಮಾಚುವುದರಿಂದ ಫಿಶಿಂಗ್ ಅಪಾಯ ಹೆಚ್ಚಿರುತ್ತದೆ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 19,
+    en: {
+      topic: "Phishing & Suspicious Links",
+      question: "Which domain ending belongs to official Indian government websites?",
+      options: [
+        ".xyz",
+        ".gov.in or .nic.in",
+        ".blogspot.com",
+        ".info"
+      ],
+      explanation: "Official Indian government portals always end in '.gov.in' or '.nic.in'. Be suspicious of government-sounding sites ending in '.xyz' or '.info'."
+    },
+    kn: {
+      topic: "ಫಿಶಿಂಗ್ ಮತ್ತು ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್‌ಗಳು",
+      question: "ಭಾರತ ಸರ್ಕಾರದ ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ಗಳು ಯಾವ ಡೊಮೇನ್‌ನಿಂದ ಕೊನೆಗೊಳ್ಳುತ್ತವೆ?",
+      options: [
+        ".xyz",
+        ".gov.in ಅಥವಾ .nic.in",
+        ".blogspot.com",
+        ".info"
+      ],
+      explanation: "ಅಧಿಕೃತ ಸರ್ಕಾರಿ ಪೋರ್ಟಲ್‌ಗಳು ಯಾವಾಗಲೂ '.gov.in' ಅಥವಾ '.nic.in' ನಿಂದ ಕೊನೆಗೊಳ್ಳುತ್ತವೆ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 20,
+    en: {
+      topic: "Phishing & Suspicious Links",
+      question: "What is a common psychological trick used in phishing emails and SMS messages?",
+      options: [
+        "Creating panic or urgency (e.g., 'Account blocked in 2 hours!')",
+        "Asking you to visit your bank branch calmly next week",
+        "Providing complete office contact details",
+        "Using your correct official bank email domain"
+      ],
+      explanation: "Scammers create false urgency so victims panic and click malicious links without checking carefully."
+    },
+    kn: {
+      topic: "ಫಿಶಿಂಗ್ ಮತ್ತು ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್‌ಗಳು",
+      question: "ಫಿಶಿಂಗ್ ಇಮೇಲ್ ಮತ್ತು SMS ಗಳಲ್ಲಿ ವಂಚಕರು ಸಾಮಾನ್ಯವಾಗಿ ಬಳಸುವ ತಂತ್ರ ಯಾವುದು?",
+      options: [
+        "ಭಯ ಅಥವಾ ಆತುರ ಹುಟ್ಟಿಸುವುದು (ಉದಾ: '2 ಗಂಟೆಯಲ್ಲಿ ಖಾತೆ ಬಂದ್ ಆಗುತ್ತದೆ!')",
+        "ಮುಂದಿನ ವಾರ ಬ್ಯಾಂಕ್ ಶಾಖೆಗೆ ಬರುವಂತೆ ಹೇಳುವುದು",
+        "ಸಂಪೂರ್ಣ ಕಚೇರಿ ವಿಳಾಸ ನೀಡುವುದು",
+        "ಅಧಿಕೃತ ಬ್ಯಾಂಕ್ ಇಮೇಲ್ ಡೊಮೇನ್ ಬಳಸುವುದು"
+      ],
+      explanation: "ಜನರು ಯೋಚಿಸದೆ ಲಿಂಕ್ ಕ್ಲಿಕ್ ಮಾಡಲಿ ಎಂಬ ಕಾರಣಕ್ಕೆ ವಂಚಕರು ಭಯ ಮತ್ತು ಆತುರವನ್ನು ಸೃಷ್ಟಿಸುತ್ತಾರೆ."
+    },
+    correctIndex: 0
+  },
+  {
+    id: 21,
+    en: {
+      topic: "Phishing & Suspicious Links",
+      question: "Why should you never pick bank or courier customer care numbers from random Google search ads?",
+      options: [
+        "Ads are too slow to load",
+        "Scammers buy search ads to display fake helpline numbers and steal money",
+        "Official banks do not have phone numbers",
+        "Google deletes official numbers"
+      ],
+      explanation: "Fake customer care numbers in sponsored search results are a major source of refund and remote-access scams."
+    },
+    kn: {
+      topic: "ಫಿಶಿಂಗ್ ಮತ್ತು ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್‌ಗಳು",
+      question: "ಗೂಗಲ್ ಹುಡುಕಾಟದ ಜಾಹೀರಾತುಗಳಿಂದ (Ads) ಬ್ಯಾಂಕ್ ಅಥವಾ ಕೊರಿಯರ್ ಕಸ್ಟಮರ್ ಕೇರ್ ಸಂಖ್ಯೆ ಏಕೆ ತೆಗೆದುಕೊಳ್ಳಬಾರದು?",
+      options: [
+        "ಜಾಹೀರಾತುಗಳು ನಿಧಾನವಾಗಿ ತೆರೆಯುತ್ತವೆ",
+        "ವಂಚಕರು ಜಾಹೀರಾತುಗಳಲ್ಲಿ ನಕಲಿ ಸಹಾಯವಾಣಿ ಸಂಖ್ಯೆಗಳನ್ನು ಹಾಕಿ ಹಣ ದೋಚುತ್ತಾರೆ",
+        "ಬ್ಯಾಂಕ್‌ಗಳಿಗೆ ಫೋನ್ ಸಂಖ್ಯೆ ಇರುವುದಿಲ್ಲ",
+        "ಗೂಗಲ್ ಅಧಿಕೃತ ಸಂಖ್ಯೆಗಳನ್ನು ಅಳಿಸುತ್ತದೆ"
+      ],
+      explanation: "ಗೂಗಲ್‌ನ Sponsored ಜಾಹೀರಾತುಗಳಲ್ಲಿ ವಂಚಕರ ನಕಲಿ ಕಸ್ಟಮರ್ ಕೇರ್ ಸಂಖ್ಯೆಗಳು ಇರುವ ಅಪಾಯ ಹೆಚ್ಚಿರುತ್ತದೆ."
+    },
+    correctIndex: 1
+  },
+
+  // --- 4. Fake Websites & Online Shopping Scams (22-28) ---
+  {
+    id: 22,
+    en: {
+      topic: "Fake Websites & Shopping Scams",
+      question: "A social media ad offers a Rs. 25,000 smartphone for Rs. 2,499 with prepaid UPI only and no Cash on Delivery. This is most likely:",
+      options: [
+        "A legitimate clearance sale",
+        "An online shopping scam",
+        "A government subsidy scheme",
+        "A bank cashback offer"
+      ],
+      explanation: "Unbelievably cheap prices combined with prepaid-only payment and no return policy are classic signs of fake shopping sites."
+    },
+    kn: {
+      topic: "ನಕಲಿ ವೆಬ್‌ಸೈಟ್‌ಗಳು ಮತ್ತು ಶಾಪಿಂಗ್ ವಂಚನೆ",
+      question: "ಸಾಮಾಜಿಕ ಜಾಲತಾಣ ಜಾಹೀರಾತಿನಲ್ಲಿ 25,000 ರೂ. ಫೋನ್ ಕೇವಲ 2,499 ರೂ.ಗೆ ಸಿಗುತ್ತದೆ, ಆದರೆ ಮುಂಗಡ UPI ಪಾವತಿ ಮಾತ್ರ ಎಂದರೆ ಅದು:",
+      options: [
+        "ಒಂದು ನೈಜ ರಿಯಾಯಿತಿ ಮಾರಾಟ",
+        "ಆನ್‌ಲೈನ್ ಶಾಪಿಂಗ್ ವಂಚನೆ",
+        "ಸರ್ಕಾರಿ ಸಬ್ಸಿಡಿ ಯೋಜನೆ",
+        "ಬ್ಯಾಂಕ್ ಕ್ಯಾಶ್‌ಬ್ಯಾಕ್ ಆಫರ್"
+      ],
+      explanation: "ನಂಬಲಾಗದ ಕಡಿಮೆ ಬೆಲೆ ಮತ್ತು ಕೇವಲ ಮುಂಗಡ UPI ಪಾವತಿ ಕೇಳುವುದು ನಕಲಿ ಶಾಪಿಂಗ್ ಸೈಟ್‌ಗಳ ಲಕ್ಷಣವಾಗಿದೆ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 23,
+    en: {
+      topic: "Fake Websites & Shopping Scams",
+      question: "You receive an SMS claiming your parcel is held and asking you to pay Rs. 10 're-delivery fee' via a link. What should you do?",
+      options: [
+        "Pay Rs. 10 quickly using your debit card",
+        "Ignore the link and track your order only inside the official shopping or courier app",
+        "Call the unknown sender and give your card CVV",
+        "Forward the SMS to your neighbors"
+      ],
+      explanation: "Small 're-delivery fee' links steal full credit/debit card details and OTPs on fake payment pages."
+    },
+    kn: {
+      topic: "ನಕಲಿ ವೆಬ್‌ಸೈಟ್‌ಗಳು ಮತ್ತು ಶಾಪಿಂಗ್ ವಂಚನೆ",
+      question: "ನಿಮ್ಮ ಪಾರ್ಸೆಲ್ ನಿಂತಿದೆ, ಲಿಂಕ್ ಮೂಲಕ 10 ರೂ. 'ರೀ-ಡೆಲಿವರಿ ಶುಲ್ಕ' ಕಟ್ಟಿ ಎಂಬ SMS ಬಂದರೆ ಏನು ಮಾಡಬೇಕು?",
+      options: [
+        "ಡೆಬಿಟ್ ಕಾರ್ಡ್‌ನಿಂದ ತಕ್ಷಣ 10 ರೂ. ಪಾವತಿಸಬೇಕು",
+        "ಆ ಲಿಂಕ್ ನಿರ್ಲಕ್ಷಿಸಿ ಅಧಿಕೃತ ಶಾಪಿಂಗ್ ಅಥವಾ ಕೊರಿಯರ್ ಆ್ಯಪ್‌ನಲ್ಲಿ ಮಾತ್ರ ಆರ್ಡರ್ ಪರಿಶೀಲಿಸಬೇಕು",
+        "ಅಪರಿಚಿತ ಸಂಖ್ಯೆಗೆ ಕರೆ ಮಾಡಿ ಕಾರ್ಡ್ CVV ನೀಡಬೇಕು",
+        "ನೆರೆಹೊರೆಯವರಿಗೆ ಫಾರ್ವರ್ಡ್ ಮಾಡಬೇಕು"
+      ],
+      explanation: "10 ರೂ. ಡೆಲಿವರಿ ಶುಲ್ಕದ ಹೆಸರಿನಲ್ಲಿ ನಕಲಿ ಪಾವತಿ ಪುಟ ತೆರೆದು ನಿಮ್ಮ ಕಾರ್ಡ್ ವಿವರಗಳನ್ನು ಕದಿಯಲಾಗುತ್ತದೆ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 24,
+    en: {
+      topic: "Fake Websites & Shopping Scams",
+      question: "Which is the safest payment habit when ordering from a new or unfamiliar online seller?",
+      options: [
+        "Save your credit card CVV on their website",
+        "Prefer Cash on Delivery (COD) and verify the seller's reviews and return policy first",
+        "Pay the full amount to a personal UPI ID",
+        "Share your net-banking password"
+      ],
+      explanation: "COD reduces advance payment risk when dealing with unfamiliar sellers."
+    },
+    kn: {
+      topic: "ನಕಲಿ ವೆಬ್‌ಸೈಟ್‌ಗಳು ಮತ್ತು ಶಾಪಿಂಗ್ ವಂಚನೆ",
+      question: "ಹೊಸ ಅಥವಾ ಅಪರಿಚಿತ ಆನ್‌ಲೈನ್ ಮಾರಾಟಗಾರರಿಂದ ಖರೀದಿಸುವಾಗ ಅತ್ಯಂತ ಸುರಕ್ಷಿತ ವಿಧಾನ ಯಾವುದು?",
+      options: [
+        "ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ CVV ಉಳಿಸುವುದು",
+        "Cash on Delivery (COD) ಆಯ್ಕೆಮಾಡಿ, ಮಾರಾಟಗಾರರ ರಿವ್ಯೂ ಮತ್ತು ರಿಟರ್ನ್ ಪಾಲಿಸಿ ಪರಿಶೀಲಿಸುವುದು",
+        "ವೈಯಕ್ತಿಕ UPI ID ಗೆ ಪೂರ್ತಿ ಹಣ ಕಳುಹಿಸುವುದು",
+        "ನೆಟ್-ಬ್ಯಾಂಕಿಂಗ್ ಪಾಸ್‌ವರ್ಡ್ ಹಂಚಿಕೊಳ್ಳುವುದು"
+      ],
+      explanation: "ಅಪರಿಚಿತ ಮಾರಾಟಗಾರರ ಬಳಿ ಖರೀದಿಸುವಾಗ COD ಆಯ್ಕೆಮಾಡುವುದರಿಂದ ಮುಂಗಡ ಹಣ ನಷ್ಟವಾಗುವ ಅಪಾಯ ಕಡಿಮೆಯಾಗುತ್ತದೆ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 25,
+    en: {
+      topic: "Fake Websites & Shopping Scams",
+      question: "What is a warning sign that an online shopping website might be fake?",
+      options: [
+        "It has no physical address, poor spelling, disabled social media comments, and broken 'Contact Us' links",
+        "It is a well-known official app from the Play Store",
+        "It offers multiple verified payment options",
+        "It has clear return and refund policies"
+      ],
+      explanation: "Fake storefronts are built hastily and usually lack real business addresses, working support pages, or genuine customer comments."
+    },
+    kn: {
+      topic: "ನಕಲಿ ವೆಬ್‌ಸೈಟ್‌ಗಳು ಮತ್ತು ಶಾಪಿಂಗ್ ವಂಚನೆ",
+      question: "ಒಂದು ಆನ್‌ಲೈನ್ ಶಾಪಿಂಗ್ ವೆಬ್‌ಸೈಟ್ ನಕಲಿಯಾಗಿರಬಹುದು ಎಂಬ ಎಚ್ಚರಿಕೆಯ ಚಿಹ್ನೆ ಯಾವುದು?",
+      options: [
+        "ವಿಳಾಸ ಇಲ್ಲದಿರುವುದು, ಕಾಗುಣಿತ ದೋಷಗಳು, ಕಾಮೆಂಟ್ ಆಫ್ ಮಾಡಿರುವುದು ಮತ್ತು 'Contact Us' ಲಿಂಕ್ ಕೆಲಸ ಮಾಡದಿರುವುದು",
+        "Play Store ನಲ್ಲಿರುವ ಜನಪ್ರಿಯ ಅಧಿಕೃತ ಆ್ಯಪ್ ಆಗಿರುವುದು",
+        "ಹಲವು ವಿಶ್ವಾಸಾರ್ಹ ಪಾವತಿ ಆಯ್ಕೆಗಳಿರುವುದು",
+        "ಸ್ಪಷ್ಟವಾದ ರಿಟರ್ನ್ ಮತ್ತು ರೀಫಂಡ್ ನಿಯಮಗಳಿರುವುದು"
+      ],
+      explanation: "ನಕಲಿ ವೆಬ್‌ಸೈಟ್‌ಗಳಲ್ಲಿ ನಿಜವಾದ ವಿಳಾಸ, ಗ್ರಾಹಕರ ಕಾಮೆಂಟ್‌ಗಳು ಮತ್ತು ಸರಿಯಾದ ಸಂಪರ್ಕ ಪುಟ ಇರುವುದಿಲ್ಲ."
+    },
+    correctIndex: 0
+  },
+  {
+    id: 26,
+    en: {
+      topic: "Fake Websites & Shopping Scams",
+      question: "What should you do when booking temple accommodation, train tickets, or government services online?",
+      options: [
+        "Click the first paid ad on search engines",
+        "Type or bookmark the official website address directly (such as .gov.in or irctc.co.in)",
+        "Pay a stranger on WhatsApp for booking",
+        "Use any lookalike '.org.in' or '.xyz' website"
+      ],
+      explanation: "Bookmarking official portals protects you from lookalike booking websites that charge money for fake receipts."
+    },
+    kn: {
+      topic: "ನಕಲಿ ವೆಬ್‌ಸೈಟ್‌ಗಳು ಮತ್ತು ಶಾಪಿಂಗ್ ವಂಚನೆ",
+      question: "ದೇವಸ್ಥಾನದ ವಸತಿ, ರೈಲು ಟಿಕೆಟ್ ಅಥವಾ ಸರ್ಕಾರಿ ಸೇವೆಗಳನ್ನು ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಬುಕ್ ಮಾಡುವಾಗ ಏನು ಮಾಡಬೇಕು?",
+      options: [
+        "ಗೂಗಲ್‌ನಲ್ಲಿ ಮೊದಲು ಕಾಣುವ ಜಾಹೀರಾತು ಲಿಂಕ್ ಕ್ಲಿಕ್ ಮಾಡಬೇಕು",
+        "ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್ ವಿಳಾಸವನ್ನು (.gov.in ಅಥವಾ irctc.co.in) ನೇರವಾಗಿ ಟೈಪ್ ಮಾಡಿ ಅಥವಾ Bookmark ಮಾಡಿ ಬಳಸಬೇಕು",
+        "WhatsApp ನಲ್ಲಿ ಅಪರಿಚಿತರಿಗೆ ಹಣ ಕಳುಹಿಸಬೇಕು",
+        "ಯಾವುದೇ '.xyz' ವೆಬ್‌ಸೈಟ್ ಬಳಸಬೇಕು"
+      ],
+      explanation: "ಅಧಿಕೃತ ಸೈಟ್‌ಗಳನ್ನು Bookmark ಮಾಡಿ ಬಳಸುವುದರಿಂದ ನಕಲಿ ಬುಕಿಂಗ್ ವೆಬ್‌ಸೈಟ್‌ಗಳ ವಂಚನೆಯಿಂದ ತಪ್ಪಿಸಿಕೊಳ್ಳಬಹುದು."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 27,
+    en: {
+      topic: "Fake Websites & Shopping Scams",
+      question: "Why should you avoid saving your debit or credit card details on unfamiliar websites?",
+      options: [
+        "It slows down your Wi-Fi",
+        "If that website is hacked or fraudulent, criminals can steal and misuse your card details",
+        "Your bank will charge you Rs. 500",
+        "It makes online shopping slower"
+      ],
+      explanation: "Storing card numbers and CVV on untrusted sites increases the risk of unauthorized charges if the site is compromised."
+    },
+    kn: {
+      topic: "ನಕಲಿ ವೆಬ್‌ಸೈಟ್‌ಗಳು ಮತ್ತು ಶಾಪಿಂಗ್ ವಂಚನೆ",
+      question: "ಅಪರಿಚಿತ ವೆಬ್‌ಸೈಟ್‌ಗಳಲ್ಲಿ ನಿಮ್ಮ ಡೆಬಿಟ್ ಅಥವಾ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ ವಿವರಗಳನ್ನು ಏಕೆ ಉಳಿಸಬಾರದು?",
+      options: [
+        "ಅದು ನಿಮ್ಮ Wi-Fi ವೇಗ ಕಡಿಮೆ ಮಾಡುತ್ತದೆ",
+        "ಆ ವೆಬ್‌ಸೈಟ್ ಹ್ಯಾಕ್ ಆದರೆ ಅಥವಾ ನಕಲಿಯಾಗಿದ್ದರೆ ವಂಚಕರು ನಿಮ್ಮ ಕಾರ್ಡ್ ವಿವರಗಳನ್ನು ದುರುಪಯೋಗಪಡಿಸಿಕೊಳ್ಳಬಹುದು",
+        "ಬ್ಯಾಂಕ್ 500 ರೂ. ದಂಡ ಹಾಕುತ್ತದೆ",
+        "ಆನ್‌ಲೈನ್ ಶಾಪಿಂಗ್ ನಿಧಾನವಾಗುತ್ತದೆ"
+      ],
+      explanation: "ಅಪರಿಚಿತ ಸೈಟ್‌ಗಳಲ್ಲಿ ಕಾರ್ಡ್ ವಿವರ ಉಳಿಸುವುದರಿಂದ ಅನಧಿಕೃತ ಹಣ ಕಡಿತದ ಅಪಾಯ ಹೆಚ್ಚುತ್ತದೆ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 28,
+    en: {
+      topic: "Fake Websites & Shopping Scams",
+      question: "If you paid money to a fake shopping website and the seller blocked you, what should you do?",
+      options: [
+        "Keep quiet and forget about it",
+        "Save screenshots of the ad, URL, and UPI UTR, call 1930, and file a complaint on cybercrime.gov.in",
+        "Pay a 'recovery agent' on Instagram to get it back",
+        "Delete your bank app"
+      ],
+      explanation: "Prompt reporting with full payment evidence helps authorities track the fraudulent account. Beware of fake recovery agents."
+    },
+    kn: {
+      topic: "ನಕಲಿ ವೆಬ್‌ಸೈಟ್‌ಗಳು ಮತ್ತು ಶಾಪಿಂಗ್ ವಂಚನೆ",
+      question: "ನಕಲಿ ಶಾಪಿಂಗ್ ಸೈಟ್‌ಗೆ ಹಣ ಪಾವತಿಸಿ ವಂಚಕರು ನಿಮ್ಮನ್ನು ಬ್ಲಾಕ್ ಮಾಡಿದರೆ ಏನು ಮಾಡಬೇಕು?",
+      options: [
+        "ಸುಮ್ಮನೆ ಮರೆತುಬಿಡಬೇಕು",
+        "ಜಾಹೀರಾತು, URL ಮತ್ತು UPI UTR ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಉಳಿಸಿ, 1930 ಗೆ ಕರೆ ಮಾಡಿ cybercrime.gov.in ನಲ್ಲಿ ದೂರು ನೀಡಬೇಕು",
+        "ಹಣ ವಾಪಸ್ ತಂದುಕೊಡುವ ನಕಲಿ 'recovery agent' ಗೆ ಹಣ ಕೊಡಬೇಕು",
+        "ಬ್ಯಾಂಕ್ ಆ್ಯಪ್ ಅಳಿಸಬೇಕು"
+      ],
+      explanation: "ಪಾವತಿ ಸಾಕ್ಷ್ಯಗಳೊಂದಿಗೆ ತಕ್ಷಣ ದೂರು ನೀಡುವುದು ಸುರಕ್ಷಿತ ಕ್ರಮವಾಗಿದೆ. ನಕಲಿ ರಿಕವರಿ ಏಜೆಂಟ್‌ಗಳ ಬಗ್ಗೆ ಎಚ್ಚರವಿರಲಿ."
+    },
+    correctIndex: 1
+  },
+
+  // --- 5. Social Media Security (29-35) ---
+  {
+    id: 29,
+    en: {
+      topic: "Social Media Security",
+      question: "Your close friend messages on Instagram at 10 PM saying they urgently need Rs. 8,000 sent to an unfamiliar UPI ID. What should you do first?",
+      options: [
+        "Send Rs. 8,000 quickly without checking",
+        "Call your friend's verified phone number directly to confirm if it is really them",
+        "Share your UPI PIN so they can take it themselves",
+        "Reply with your ATM card number"
+      ],
+      explanation: "Social media accounts get hacked often. Always verify via a voice call to a known number before transferring money."
+    },
+    kn: {
+      topic: "ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳ ಸುರಕ್ಷತೆ",
+      question: "ರಾತ್ರಿ 10 ಗಂಟೆಗೆ ನಿಮ್ಮ ಆಪ್ತ ಸ್ನೇಹಿತನ Instagram ನಿಂದ ಅಪರಿಚಿತ UPI ID ಗೆ ತುರ್ತಾಗಿ 8,000 ರೂ. ಕಳುಹಿಸಲು ಮೆಸೇಜ್ ಬಂದರೆ ಮೊದಲು ಏನು ಮಾಡಬೇಕು?",
+      options: [
+        "ಪರಿಶೀಲಿಸದೆ ತಕ್ಷಣ 8,000 ರೂ. ಕಳುಹಿಸಬೇಕು",
+        "ನಿಜವಾಗಿಯೂ ಅವರೇ ಕೇಳಿದ್ದಾರೆಯೇ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಲು ಅವರ ನೈಜ ಫೋನ್ ಸಂಖ್ಯೆಗೆ ಕರೆ ಮಾಡಬೇಕು",
+        "ಅವರೇ ತೆಗೆದುಕೊಳ್ಳಲು ನಿಮ್ಮ UPI PIN ನೀಡಬೇಕು",
+        "ನಿಮ್ಮ ATM ಕಾರ್ಡ್ ಸಂಖ್ಯೆ ಕಳುಹಿಸಬೇಕು"
+      ],
+      explanation: "ಸಾಮಾಜಿಕ ಜಾಲತಾಣ ಖಾತೆಗಳು ಸುಲಭವಾಗಿ ಹ್ಯಾಕ್ ಆಗುತ್ತವೆ. ಹಣ ಕಳುಹಿಸುವ ಮೊದಲು ಫೋನ್ ಕರೆ ಮಾಡಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 30,
+    en: {
+      topic: "Social Media Security",
+      question: "Which personal information should you AVOID posting publicly on social media?",
+      options: [
+        "Your favorite hobby",
+        "Your phone number, home address, ID card photos, and flight boarding passes",
+        "A photo of a sunset",
+        "A book recommendation"
+      ],
+      explanation: "Publicly sharing personal IDs, addresses, or phone numbers enables identity theft and targeted scams."
+    },
+    kn: {
+      topic: "ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳ ಸುರಕ್ಷತೆ",
+      question: "ಯಾವ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಯನ್ನು ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳಲ್ಲಿ ಸಾರ್ವಜನಿಕವಾಗಿ ಹಂಚಿಕೊಳ್ಳಬಾರದು?",
+      options: [
+        "ನಿಮ್ಮ ನೆಚ್ಚಿನ ಹವ್ಯಾಸ",
+        "ಫೋನ್ ಸಂಖ್ಯೆ, ಮನೆ ವಿಳಾಸ, ಗುರುತಿನ ಚೀಟಿ ಫೋಟೋ ಮತ್ತು ಬೋರ್ಡಿಂಗ್ ಪಾಸ್",
+        "ಸೂರ್ಯಾಸ್ತದ ಫೋಟೋ",
+        "ಪುಸ್ತಕದ ಶಿಫಾರಸು"
+      ],
+      explanation: "ಗುರುತಿನ ಚೀಟಿ, ವಿಳಾಸ ಅಥವಾ ಫೋನ್ ಸಂಖ್ಯೆ ಹಂಚಿಕೊಳ್ಳುವುದರಿಂದ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿ ದುರುಪಯೋಗವಾಗಬಹುದು."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 31,
+    en: {
+      topic: "Social Media Security",
+      question: "You receive a Facebook message from a friend saying 'Is this you in this video?' with a strange link. What is it likely to be?",
+      options: [
+        "A real video from a news channel",
+        "A phishing link designed to hack your social media account",
+        "A safe app update",
+        "A verified bank alert"
+      ],
+      explanation: "This is a common account-hijacking lure. Clicking it asks for your login password and spreads the scam to your friends."
+    },
+    kn: {
+      topic: "ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳ ಸುರಕ್ಷತೆ",
+      question: "'ಈ ವಿಡಿಯೋದಲ್ಲಿರುವುದು ನೀವೇನಾ?' ಎಂದು ಸ್ನೇಹಿತರ ಖಾತೆಯಿಂದ ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್ ಬಂದರೆ ಅದು ಏನಾಗಿರಬಹುದು?",
+      options: [
+        "ಸುದ್ದಿ ವಾಹಿನಿಯ ನಿಜವಾದ ವಿಡಿಯೋ",
+        "ನಿಮ್ಮ ಖಾತೆಯನ್ನು ಹ್ಯಾಕ್ ಮಾಡಲು ಕಳುಹಿಸಿದ ಫಿಶಿಂಗ್ ಲಿಂಕ್",
+        "ಸುರಕ್ಷಿತ ಆ್ಯಪ್ ಅಪ್‌ಡೇಟ್",
+        "ಅಧಿಕೃತ ಬ್ಯಾಂಕ್ ಅಲರ್ಟ್"
+      ],
+      explanation: "ಇದು ಸಾಮಾಜಿಕ ಜಾಲತಾಣ ಖಾತೆಗಳನ್ನು ಹ್ಯಾಕ್ ಮಾಡುವ ಸಾಮಾನ್ಯ ತಂತ್ರವಾಗಿದೆ. ಲಿಂಕ್ ಕ್ಲಿಕ್ ಮಾಡಬೇಡಿ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 32,
+    en: {
+      topic: "Social Media Security",
+      question: "What privacy setting makes your WhatsApp profile photo and 'About' info visible only to people you know?",
+      options: [
+        "Set visibility to 'Everyone'",
+        "Set visibility to 'My Contacts'",
+        "Share your number in public groups",
+        "Turn off screen lock"
+      ],
+      explanation: "Restricting WhatsApp visibility to 'My Contacts' prevents strangers from copying your photo to create fake impersonation accounts."
+    },
+    kn: {
+      topic: "ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳ ಸುರಕ್ಷತೆ",
+      question: "ನಿಮ್ಮ WhatsApp ಪ್ರೊಫೈಲ್ ಫೋಟೋ ಕೇವಲ ಪರಿಚಿತರಿಗೆ ಮಾತ್ರ ಕಾಣುವಂತೆ ಮಾಡಲು ಯಾವ ಸೆಟ್ಟಿಂಗ್ ಬಳಸಬೇಕು?",
+      options: [
+        "'Everyone' ಆಯ್ಕೆಮಾಡಬೇಕು",
+        "'My Contacts' ಆಯ್ಕೆಮಾಡಬೇಕು",
+        "ಸಾರ್ವಜನಿಕ ಗುಂಪುಗಳಲ್ಲಿ ನಂಬರ್ ಹಂಚಿಕೊಳ್ಳಬೇಕು",
+        "ಸ್ಕ್ರೀನ್ ಲಾಕ್ ಆಫ್ ಮಾಡಬೇಕು"
+      ],
+      explanation: "'My Contacts' ಆಯ್ಕೆಮಾಡುವುದರಿಂದ ಅಪರಿಚಿತರು ನಿಮ್ಮ ಫೋಟೋ ಬಳಸಿ ನಕಲಿ ಖಾತೆ ತೆರೆಯುವುದನ್ನು ತಡೆಯಬಹುದು."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 33,
+    en: {
+      topic: "Social Media Security",
+      question: "A stranger on a video call asks you to stay on the line and later tries to blackmail you with an edited video. What should you do?",
+      options: [
+        "Pay them money quietly so they stop",
+        "Do NOT pay; take screenshots, block them, deactivate/lock your profile, and report on cybercrime.gov.in",
+        "Send them more photos",
+        "Share your bank password"
+      ],
+      explanation: "Paying blackmailers only leads to more demands. Block, preserve evidence, and report immediately to Cyber Crime Police."
+    },
+    kn: {
+      topic: "ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳ ಸುರಕ್ಷತೆ",
+      question: "ಅಪರಿಚಿತರು ವಿಡಿಯೋ ಕರೆ ಮಾಡಿ ಎಡಿಟ್ ಮಾಡಿದ ವಿಡಿಯೋ ತೋರಿಸಿ ಬ್ಲ್ಯಾಕ್‌ಮೇಲ್ ಮಾಡಿದರೆ ಏನು ಮಾಡಬೇಕು?",
+      options: [
+        "ಸುಮ್ಮನೆ ಹಣ ಕಳುಹಿಸಬೇಕು",
+        "ಹಣ ಕಳುಹಿಸಬೇಡಿ; ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಉಳಿಸಿ, ಬ್ಲಾಕ್ ಮಾಡಿ ಮತ್ತು cybercrime.gov.in ನಲ್ಲಿ ದೂರು ನೀಡಿ",
+        "ಇನ್ನಷ್ಟು ಫೋಟೋ ಕಳುಹಿಸಬೇಕು",
+        "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ವರ್ಡ್ ನೀಡಬೇಕು"
+      ],
+      explanation: "ಬ್ಲ್ಯಾಕ್‌ಮೇಲ್ ಮಾಡುವವರಿಗೆ ಹಣ ನೀಡಿದರೆ ಅವರು ಮತ್ತಷ್ಟು ಕೇಳುತ್ತಾರೆ. ತಕ್ಷಣ ಬ್ಲಾಕ್ ಮಾಡಿ ದೂರು ನೀಡಿ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 34,
+    en: {
+      topic: "Social Media Security",
+      question: "What does WhatsApp 'Two-Step Verification' protect you from?",
+      options: [
+        "Battery drain",
+        "Scammers registering your phone number on another device even if they get the SMS code",
+        "Full storage",
+        "Slow internet"
+      ],
+      explanation: "A 6-digit Two-Step Verification PIN prevents hijacking of your WhatsApp account."
+    },
+    kn: {
+      topic: "ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳ ಸುರಕ್ಷತೆ",
+      question: "WhatsApp ನ 'Two-Step Verification' ನಿಮ್ಮನ್ನು ಯಾವುದರಿಂದ ರಕ್ಷಿಸುತ್ತದೆ?",
+      options: [
+        "ಬ್ಯಾಟರಿ ಖಾಲಿಯಾಗುವುದರಿಂದ",
+        "SMS ಕೋಡ್ ಸಿಕ್ಕರೂ ಬೇರೆಯವರು ನಿಮ್ಮ ನಂಬರ್‌ನಲ್ಲಿ WhatsApp ಖಾತೆ ತೆರೆಯುವುದರಿಂದ",
+        "ಸ್ಟೋರೇಜ್ ತುಂಬುವುದರಿಂದ",
+        "ನಿಧಾನ ಇಂಟರ್ನೆಟ್‌ನಿಂದ"
+      ],
+      explanation: "6 ಅಂಕಿಗಳ PIN ನಿಮ್ಮ WhatsApp ಖಾತೆ ಹ್ಯಾಕ್ ಆಗದಂತೆ ಹೆಚ್ಚುವರಿ ರಕ್ಷಣೆ ನೀಡುತ್ತದೆ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 35,
+    en: {
+      topic: "Social Media Security",
+      question: "What should you do if you receive friend requests from someone who already has a profile in your friends list?",
+      options: [
+        "Accept immediately",
+        "Check with your friend first — it may be a cloned fake account created by scammers",
+        "Send them money to welcome them",
+        "Share your phone OTP"
+      ],
+      explanation: "Fraudsters clone existing profiles to message friends for urgent money transfers."
+    },
+    kn: {
+      topic: "ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳ ಸುರಕ್ಷತೆ",
+      question: "ಈಗಾಗಲೇ ನಿಮ್ಮ ಸ್ನೇಹಿತರ ಪಟ್ಟಿಯಲ್ಲಿರುವವರ ಹೆಸರಿನಲ್ಲೇ ಮತ್ತೊಂದು ಫ್ರೆಂಡ್ ರಿಕ್ವೆಸ್ಟ್ ಬಂದರೆ ಏನು ಮಾಡಬೇಕು?",
+      options: [
+        "ತಕ್ಷಣ ಒಪ್ಪಿಕೊಳ್ಳಬೇಕು",
+        "ಮೊದಲು ಆ ಸ್ನೇಹಿತರಿಗೆ ಕರೆ ಮಾಡಿ ಕೇಳಬೇಕು — ಅದು ವಂಚಕರು ತೆರೆದ ನಕಲಿ ಖಾತೆಯಾಗಿರಬಹುದು",
+        "ಸ್ವಾಗತಿಸಲು ಹಣ ಕಳುಹಿಸಬೇಕು",
+        "ಫೋನ್ OTP ಹಂಚಿಕೊಳ್ಳಬೇಕು"
+      ],
+      explanation: "ವಂಚಕರು ಸ್ನೇಹಿತರ ನಕಲಿ ಖಾತೆ ತೆರೆದು ತುರ್ತು ಹಣ ಕೇಳುವ ತಂತ್ರ ಬಳಸುತ್ತಾರೆ."
+    },
+    correctIndex: 1
+  },
+
+  // --- 6. Passwords & Two-Factor Authentication (36-42) ---
+  {
+    id: 36,
+    en: {
+      topic: "Passwords & 2FA",
+      question: "Which of the following is the strongest and safest password practice?",
+      options: [
+        "Using your date of birth across all websites so you never forget",
+        "Using 'Password@123' for net banking and email",
+        "Using a unique 12+ character mix of letters, numbers, and symbols for each important account",
+        "Writing your ATM PIN on your phone back cover"
+      ],
+      explanation: "Long, unique passwords prevent a breach on one website from compromising your email or banking accounts."
+    },
+    kn: {
+      topic: "ಪಾಸ್‌ವರ್ಡ್ ಮತ್ತು 2FA",
+      question: "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಅತ್ಯಂತ ಬಲವಾದ ಮತ್ತು ಸುರಕ್ಷಿತ ಪಾಸ್‌ವರ್ಡ್ ಅಭ್ಯಾಸ ಯಾವುದು?",
+      options: [
+        "ಮರೆಯದಿರಲು ಎಲ್ಲಾ ವೆಬ್‌ಸೈಟ್‌ಗಳಿಗೆ ನಿಮ್ಮ ಹುಟ್ಟಿದ ದಿನಾಂಕವನ್ನೇ ಬಳಸುವುದು",
+        "ನೆಟ್ ಬ್ಯಾಂಕಿಂಗ್ ಮತ್ತು ಇಮೇಲ್‌ಗೆ 'Password@123' ಬಳಸುವುದು",
+        "ಪ್ರತಿ ಪ್ರಮುಖ ಖಾತೆಗೆ ಅಕ್ಷರ, ಸಂಖ್ಯೆ ಮತ್ತು ಚಿಹ್ನೆಗಳಿರುವ 12+ ಅಕ್ಷರಗಳ ಪ್ರತ್ಯೇಕ ಪಾಸ್‌ವರ್ಡ್ ಬಳಸುವುದು",
+        "ಫೋನ್ ಕವರ್ ಹಿಂದೆ ATM PIN ಬರೆದಿಡುವುದು"
+      ],
+      explanation: "ಉದ್ದವಾದ ಮತ್ತು ಪ್ರತ್ಯೇಕ ಪಾಸ್‌ವರ್ಡ್ ಬಳಸುವುದರಿಂದ ಒಂದು ಸೈಟ್ ಹ್ಯಾಕ್ ಆದರೂ ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಅಥವಾ ಇಮೇಲ್ ಸುರಕ್ಷಿತವಾಗಿರುತ್ತದೆ."
+    },
+    correctIndex: 2
+  },
+  {
+    id: 37,
+    en: {
+      topic: "Passwords & 2FA",
+      question: "Why should you enable Two-Factor Authentication (2FA) on email and banking apps?",
+      options: [
+        "It makes internet browsing free of cost",
+        "Even if someone steals your password, they still need the second verification step to enter",
+        "It automatically blocks all spam calls",
+        "It doubles your phone storage"
+      ],
+      explanation: "2FA adds a second lock (like a PIN or verification code) beyond your password, blocking most unauthorized account takeovers."
+    },
+    kn: {
+      topic: "ಪಾಸ್‌ವರ್ಡ್ ಮತ್ತು 2FA",
+      question: "ಇಮೇಲ್ ಮತ್ತು ಬ್ಯಾಂಕಿಂಗ್ ಆ್ಯಪ್‌ಗಳಲ್ಲಿ Two-Factor Authentication (2FA) ಅನ್ನು ಏಕೆ ಆನ್ ಮಾಡಬೇಕು?",
+      options: [
+        "ಇದು ಉಚಿತ ಇಂಟರ್ನೆಟ್ ನೀಡುತ್ತದೆ",
+        "ಯಾರಾದರೂ ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಕದ್ದರೂ, ಎರಡನೇ ಹಂತದ ದೃಢೀಕರಣವಿಲ್ಲದೆ ಖಾತೆಗೆ ಪ್ರವೇಶಿಸಲು ಸಾಧ್ಯವಾಗುವುದಿಲ್ಲ",
+        "ಎಲ್ಲಾ ಸ್ಪ್ಯಾಮ್ ಕರೆಗಳನ್ನು ತಾನಾಗಿಯೇ ಬ್ಲಾಕ್ ಮಾಡುತ್ತದೆ",
+        "ಫೋನ್ ಸ್ಟೋರೇಜ್ ಅನ್ನು ದ್ವಿಗುಣಗೊಳಿಸುತ್ತದೆ"
+      ],
+      explanation: "ಪಾಸ್‌ವರ್ಡ್ ಜೊತೆಗೆ 2FA ಎರಡನೇ ರಕ್ಷಣಾ ಕವಚವನ್ನು ನೀಡುತ್ತದೆ, ಇದರಿಂದ ಖಾತೆ ಹ್ಯಾಕ್ ಆಗುವುದನ್ನು ತಡೆಯಬಹುದು."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 38,
+    en: {
+      topic: "Passwords & 2FA",
+      question: "What is the danger of using the exact same password for your email, bank, and shopping sites?",
+      options: [
+        "Websites will run slower",
+        "If one small site is hacked, criminals can unlock your email and bank accounts too",
+        "Your phone screen will dim",
+        "There is no danger at all"
+      ],
+      explanation: "Password reuse allows hackers to run automated attacks ('credential stuffing') across all your important accounts."
+    },
+    kn: {
+      topic: "ಪಾಸ್‌ವರ್ಡ್ ಮತ್ತು 2FA",
+      question: "ನಿಮ್ಮ ಇಮೇಲ್, ಬ್ಯಾಂಕ್ ಮತ್ತು ಶಾಪಿಂಗ್ ಸೈಟ್‌ಗಳಿಗೆ ಒಂದೇ ಪಾಸ್‌ವರ್ಡ್ ಬಳಸುವುದರಿಂದ ಏನು ಅಪಾಯ?",
+      options: [
+        "ವೆಬ್‌ಸೈಟ್‌ಗಳು ನಿಧಾನವಾಗುತ್ತವೆ",
+        "ಯಾವುದಾದರೂ ಒಂದು ಸಣ್ಣ ಸೈಟ್ ಹ್ಯಾಕ್ ಆದರೆ ವಂಚಕರು ನಿಮ್ಮ ಇಮೇಲ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ಖಾತೆಯನ್ನೂ ತೆರೆಯಬಹುದು",
+        "ಫೋನ್ ಸ್ಕ್ರೀನ್ ಮಂದವಾಗುತ್ತದೆ",
+        "ಯಾವುದೇ ಅಪಾಯವಿಲ್ಲ"
+      ],
+      explanation: "ಒಂದೇ ಪಾಸ್‌ವರ್ಡ್ ಬಳಸುವುದರಿಂದ ಒಂದು ಕಡೆ ಡೇಟಾ ಸೋರಿಕೆಯಾದರೆ ಎಲ್ಲಾ ಖಾತೆಗಳೂ ಅಪಾಯಕ್ಕೆ ಸಿಲುಕುತ್ತವೆ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 39,
+    en: {
+      topic: "Passwords & 2FA",
+      question: "What should you do if you get a 2FA login approval prompt on your phone when you are NOT trying to log in?",
+      options: [
+        "Tap 'Yes / Approve' to make it go away",
+        "Deny/Reject the request immediately and change your password",
+        "Turn off your phone for a week",
+        "Send the code to your friend"
+      ],
+      explanation: "An unrequested 2FA prompt means someone has your password and is trying to sign in. Reject it and reset your password."
+    },
+    kn: {
+      topic: "ಪಾಸ್‌ವರ್ಡ್ ಮತ್ತು 2FA",
+      question: "ನೀವು ಲಾಗಿನ್ ಮಾಡದ ಸಮಯದಲ್ಲಿ ಫೋನ್‌ನಲ್ಲಿ 2FA ಅನುಮತಿ ವಿನಂತಿ ಬಂದರೆ ಏನು ಮಾಡಬೇಕು?",
+      options: [
+        "ಮಾಯವಾಗಲು 'Yes / Approve' ಒತ್ತಬೇಕು",
+        "ತಕ್ಷಣ Deny/Reject ಮಾಡಿ ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಬದಲಾಯಿಸಬೇಕು",
+        "ಒಂದು ವಾರ ಫೋನ್ ಆಫ್ ಮಾಡಬೇಕು",
+        "ಸ್ನೇಹಿತರಿಗೆ ಕೋಡ್ ಕಳುಹಿಸಬೇಕು"
+      ],
+      explanation: "ಅನಿರೀಕ್ಷಿತ 2FA ವಿನಂತಿ ಎಂದರೆ ಯಾರೋ ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ತಿಳಿದಿದ್ದಾರೆ ಎಂದರ್ಥ. ತಕ್ಷಣ ತಿರಸ್ಕರಿಸಿ ಪಾಸ್‌ವರ್ಡ್ ಬದಲಿಸಿ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 40,
+    en: {
+      topic: "Passwords & 2FA",
+      question: "Which of these is the weakest password?",
+      options: [
+        "SafeWeb!Coffee#42",
+        "BlueRiver_982*Lamp",
+        "12345678",
+        "K!teRunner$2026"
+      ],
+      explanation: "Simple sequences like '12345678' are the very first passwords hackers try and can be cracked in less than a second."
+    },
+    kn: {
+      topic: "ಪಾಸ್‌ವರ್ಡ್ ಮತ್ತು 2FA",
+      question: "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಅತ್ಯಂತ ದುರ್ಬಲ ಪಾಸ್‌ವರ್ಡ್ ಯಾವುದು?",
+      options: [
+        "SafeWeb!Coffee#42",
+        "BlueRiver_982*Lamp",
+        "12345678",
+        "K!teRunner$2026"
+      ],
+      explanation: "'12345678' ನಂತಹ ಸರಳ ಸಂಖ್ಯೆಗಳನ್ನು ಹ್ಯಾಕರ್‌ಗಳು ಒಂದು ಸೆಕೆಂಡ್‌ಗಿಂತ ಕಡಿಮೆ ಸಮಯದಲ್ಲಿ ಭೇದಿಸಬಲ್ಲರು."
+    },
+    correctIndex: 2
+  },
+  {
+    id: 41,
+    en: {
+      topic: "Passwords & 2FA",
+      question: "What should you do after using your email or bank account on a shared computer or cyber café?",
+      options: [
+        "Just close the tab",
+        "Click 'Log Out' properly and do not save your password in the browser",
+        "Leave your account logged in for convenience",
+        "Save your password on the desktop"
+      ],
+      explanation: "Properly logging out and declining 'Save Password' prevents the next user from accessing your account."
+    },
+    kn: {
+      topic: "ಪಾಸ್‌ವರ್ಡ್ ಮತ್ತು 2FA",
+      question: "ಸಾರ್ವಜನಿಕ ಕಂಪ್ಯೂಟರ್ ಅಥವಾ ಸೈಬರ್ ಕೆಫೆಯಲ್ಲಿ ಇಮೇಲ್/ಬ್ಯಾಂಕ್ ಬಳಸಿದ ನಂತರ ಏನು ಮಾಡಬೇಕು?",
+      options: [
+        "ಕೇವಲ ಟ್ಯಾಬ್ ಮುಚ್ಚಿದರೆ ಸಾಕು",
+        "ಸರಿಯಾಗಿ 'Log Out' ಮಾಡಬೇಕು ಮತ್ತು ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಪಾಸ್‌ವರ್ಡ್ ಉಳಿಸಬಾರದು",
+        "ಮುಂದಿನ ಬಾರಿಗಾಗಿ ಲಾಗಿನ್ ಆಗಿಯೇ ಬಿಡಬೇಕು",
+        "ಡೆಸ್ಕ್‌ಟಾಪ್‌ನಲ್ಲಿ ಪಾಸ್‌ವರ್ಡ್ ಉಳಿಸಬೇಕು"
+      ],
+      explanation: "ಸರಿಯಾಗಿ Log Out ಮಾಡುವುದರಿಂದ ಮುಂದೆ ಬಳಸುವವರು ನಿಮ್ಮ ಖಾತೆ ಪ್ರವೇಶಿಸುವುದನ್ನು ತಡೆಯಬಹುದು."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 42,
+    en: {
+      topic: "Passwords & 2FA",
+      question: "What is a safer way to remember strong, unique passwords for many accounts?",
+      options: [
+        "Use the same simple password everywhere",
+        "Use a reputable password manager or a memorable passphrase",
+        "Send all passwords to yourself in a public chat",
+        "Use your mobile number as the password"
+      ],
+      explanation: "Password managers and long passphrases help you stay secure without reusing weak passwords."
+    },
+    kn: {
+      topic: "ಪಾಸ್‌ವರ್ಡ್ ಮತ್ತು 2FA",
+      question: "ಹಲವು ಖಾತೆಗಳಿಗೆ ಬಲವಾದ ಮತ್ತು ಪ್ರತ್ಯೇಕ ಪಾಸ್‌ವರ್ಡ್ ನೆನಪಿಡಲು ಸುರಕ್ಷಿತ ವಿಧಾನ ಯಾವುದು?",
+      options: [
+        "ಎಲ್ಲೆಡೆ ಒಂದೇ ಸರಳ ಪಾಸ್‌ವರ್ಡ್ ಬಳಸುವುದು",
+        "ವಿಶ್ವಾಸಾರ್ಹ ಪಾಸ್‌ವರ್ಡ್ ಮ್ಯಾನೇಜರ್ ಅಥವಾ ನೆನಪಿಡಲು ಸುಲಭವಾದ ಉದ್ದದ ವಾಕ್ಯ (Passphrase) ಬಳಸುವುದು",
+        "ಸಾರ್ವಜನಿಕ ಚಾಟ್‌ನಲ್ಲಿ ಪಾಸ್‌ವರ್ಡ್ ಬರೆದಿಡುವುದು",
+        "ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯನ್ನೇ ಪಾಸ್‌ವರ್ಡ್ ಆಗಿ ಬಳಸುವುದು"
+      ],
+      explanation: "ಪಾಸ್‌ವರ್ಡ್ ಮ್ಯಾನೇಜರ್ ಅಥವಾ ಉದ್ದದ ವಾಕ್ಯ ಬಳಸುವುದರಿಂದ ದುರ್ಬಲ ಪಾಸ್‌ವರ್ಡ್‌ಗಳ ಅಪಾಯ ತಪ್ಪಿಸಬಹುದು."
+    },
+    correctIndex: 1
+  },
+
+  // --- 7. Fake Job & Lottery Scams (43-48) ---
+  {
+    id: 43,
+    en: {
+      topic: "Fake Job & Lottery Scams",
+      question: "A Telegram group offers Rs. 3,000 daily for liking YouTube videos, and asks you to deposit Rs. 2,000 first for 'VIP prepaid tasks.' This is:",
+      options: [
+        "A genuine internship opportunity",
+        "A fake job / prepaid task scam designed to steal your deposits",
+        "A government scholarship scheme",
+        "A normal banking verification charge"
+      ],
+      explanation: "Prepaid task scams pay tiny amounts initially to build trust, then trap victims into depositing larger sums that are never returned."
+    },
+    kn: {
+      topic: "ನಕಲಿ ಉದ್ಯೋಗ ಮತ್ತು ಲಾಟರಿ ವಂಚನೆ",
+      question: "Telegram ಗುಂಪೊಂದು YouTube ವಿಡಿಯೋ ಲೈಕ್ ಮಾಡಲು ದಿನಕ್ಕೆ 3,000 ರೂ. ನೀಡುವುದಾಗಿ ಹೇಳಿ, 'VIP ಟಾಸ್ಕ್'ಗಾಗಿ ಮೊದಲು 2,000 ರೂ. ಕಟ್ಟಲು ಕೇಳಿದರೆ ಅದು:",
+      options: [
+        "ಒಂದು ನೈಜ ಇಂಟರ್ನ್‌ಶಿಪ್ ಅವಕಾಶ",
+        "ನಿಮ್ಮ ಹಣವನ್ನು ದೋಚಲು ರೂಪಿಸಿರುವ ನಕಲಿ ಉದ್ಯೋಗ / ಪ್ರೀಪೇಯ್ಡ್ ಟಾಸ್ಕ್ ವಂಚನೆ",
+        "ಸರ್ಕಾರಿ ವಿದ್ಯಾರ್ಥಿವೇತನ ಯೋಜನೆ",
+        "ಸಾಮಾನ್ಯ ಬ್ಯಾಂಕ್ ಪರಿಶೀಲನಾ ಶುಲ್ಕ"
+      ],
+      explanation: "ಪ್ರೀಪೇಯ್ಡ್ ಟಾಸ್ಕ್ ವಂಚನೆಯಲ್ಲಿ ಮೊದಲು ಸಣ್ಣ ಹಣ ನೀಡಿ ನಂಬಿಕೆ ಗಳಿಸಿ, ನಂತರ ದೊಡ್ಡ ಮೊತ್ತವನ್ನು ಕಟ್ಟಿಸಿಕೊಂಡು ವಂಚಿಸಲಾಗುತ್ತದೆ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 44,
+    en: {
+      topic: "Fake Job & Lottery Scams",
+      question: "You receive a WhatsApp message saying you won Rs. 25 lakh in a lottery you never entered, and must pay Rs. 5,000 'tax' to claim it. What should you do?",
+      options: [
+        "Pay the Rs. 5,000 tax right away",
+        "Ignore, block, and report — genuine lotteries never ask winners to pay upfront fees",
+        "Share your bank account password",
+        "Borrow money to pay faster"
+      ],
+      explanation: "Advance-fee lottery scams trick people into paying endless 'taxes' and 'processing fees' for a prize that does not exist."
+    },
+    kn: {
+      topic: "ನಕಲಿ ಉದ್ಯೋಗ ಮತ್ತು ಲಾಟರಿ ವಂಚನೆ",
+      question: "ನೀವು ಭಾಗವಹಿಸದ ಲಾಟರಿಯಲ್ಲಿ 25 ಲಕ್ಷ ರೂ. ಗೆದ್ದಿದ್ದೀರಿ, ಹಣ ಪಡೆಯಲು 5,000 ರೂ. 'ತೆರಿಗೆ' ಕಟ್ಟಿ ಎಂಬ ಸಂದೇಶ ಬಂದರೆ ಏನು ಮಾಡಬೇಕು?",
+      options: [
+        "ತಕ್ಷಣ 5,000 ರೂ. ಪಾವತಿಸಬೇಕು",
+        "ನಿರ್ಲಕ್ಷಿಸಿ, ಬ್ಲಾಕ್ ಮಾಡಿ ಮತ್ತು ವರದಿ ಮಾಡಿ — ನಿಜವಾದ ಲಾಟರಿಗಳು ಮುಂಗಡ ಹಣ ಕೇಳುವುದಿಲ್ಲ",
+        "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ವರ್ಡ್ ಹಂಚಿಕೊಳ್ಳಬೇಕು",
+        "ಸಾಲ ಮಾಡಿ ಬೇಗ ಹಣ ಕಟ್ಟಬೇಕು"
+      ],
+      explanation: "ಮುಂಗಡ ತೆರಿಗೆ ಅಥವಾ ಶುಲ್ಕ ಕೇಳುವ ಲಾಟರಿ ಸಂದೇಶಗಳು 100% ವಂಚನೆಯಾಗಿರುತ್ತವೆ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 45,
+    en: {
+      topic: "Fake Job & Lottery Scams",
+      question: "A company sends a job offer letter without any real interview and demands a Rs. 4,500 'laptop security deposit.' What is the safest response?",
+      options: [
+        "Pay immediately to confirm the job",
+        "Verify the company on its official website and refuse to pay any upfront job fee",
+        "Share your ATM PIN",
+        "Send copies of your blank signed cheques"
+      ],
+      explanation: "Genuine employers pay you a salary—they do not demand security deposits or registration fees to offer a job."
+    },
+    kn: {
+      topic: "ನಕಲಿ ಉದ್ಯೋಗ ಮತ್ತು ಲಾಟರಿ ವಂಚನೆ",
+      question: "ಯಾವುದೇ ಸಂದರ್ಶನವಿಲ್ಲದೆ ನೇಮಕಾತಿ ಪತ್ರ ಕಳುಹಿಸಿ 4,500 ರೂ. 'ಲ್ಯಾಪ್‌ಟಾಪ್ ಠೇವಣಿ' ಕೇಳಿದರೆ ಸುರಕ್ಷಿತ ಕ್ರಮ ಯಾವುದು?",
+      options: [
+        "ಕೆಲಸ ಖಚಿತಪಡಿಸಲು ತಕ್ಷಣ ಹಣ ಕಟ್ಟಬೇಕು",
+        "ಕಂಪನಿಯ ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ, ಯಾವುದೇ ಮುಂಗಡ ಶುಲ್ಕ ಕಟ್ಟಲು ನಿರಾಕರಿಸಬೇಕು",
+        "ATM PIN ನೀಡಬೇಕು",
+        "ಸಹಿ ಮಾಡಿದ ಖಾಲಿ ಚೆಕ್ ಕಳುಹಿಸಬೇಕು"
+      ],
+      explanation: "ನಿಜವಾದ ಕಂಪನಿಗಳು ಸಂಬಳ ನೀಡುತ್ತವೆ; ಕೆಲಸ ನೀಡಲು ಮುಂಗಡ ಶುಲ್ಕ ಅಥವಾ ಠೇವಣಿ ಕೇಳುವುದಿಲ್ಲ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 46,
+    en: {
+      topic: "Fake Job & Lottery Scams",
+      question: "Why do fake task scammers sometimes send you Rs. 150 or Rs. 300 on the first day?",
+      options: [
+        "They are genuinely generous",
+        "To build false trust so you feel safe depositing thousands of rupees later",
+        "It is a government bonus",
+        "It is an error by the bank"
+      ],
+      explanation: "Small initial payouts are bait designed to make the scam look real before victims invest large amounts."
+    },
+    kn: {
+      topic: "ನಕಲಿ ಉದ್ಯೋಗ ಮತ್ತು ಲಾಟರಿ ವಂಚನೆ",
+      question: "ನಕಲಿ ಟಾಸ್ಕ್ ವಂಚಕರು ಮೊದಲ ದಿನ ನಿಮಗೆ 150 ಅಥವಾ 300 ರೂ. ಏಕೆ ಕಳುಹಿಸುತ್ತಾರೆ?",
+      options: [
+        "ಅವರು ನಿಜವಾಗಿಯೂ ಉದಾರಿಗಳು",
+        "ನಂಬಿಕೆ ಹುಟ್ಟಿಸಿ ನಂತರ ನಿಮ್ಮಿಂದ ಸಾವಿರಾರು ರೂಪಾಯಿ ಹೂಡಿಕೆ ಮಾಡಿಸಲು",
+        "ಅದು ಸರ್ಕಾರಿ ಬೋನಸ್",
+        "ಅದು ಬ್ಯಾಂಕ್ ತಪ್ಪು"
+      ],
+      explanation: "ಮೊದಲು ಸಣ್ಣ ಹಣ ನೀಡುವುದು ಕೇವಲ ನಂಬಿಕೆ ಗಳಿಸಿ ದೊಡ್ಡ ಮೊತ್ತವನ್ನು ದೋಚುವ ಬಲೆಯಾಗಿದೆ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 47,
+    en: {
+      topic: "Fake Job & Lottery Scams",
+      question: "A WhatsApp investment group promises to 'double your money in 7 days' using secret stock tips. What is this?",
+      options: [
+        "A guaranteed legal bank scheme",
+        "A high-risk investment scam",
+        "A normal savings account",
+        "A safe fixed deposit"
+      ],
+      explanation: "Any scheme promising guaranteed, unrealistic returns in days is a scam."
+    },
+    kn: {
+      topic: "ನಕಲಿ ಉದ್ಯೋಗ ಮತ್ತು ಲಾಟರಿ ವಂಚನೆ",
+      question: "WhatsApp ಹೂಡಿಕೆ ಗುಂಪೊಂದು '7 ದಿನದಲ್ಲಿ ನಿಮ್ಮ ಹಣ ದ್ವಿಗುಣಗೊಳಿಸುತ್ತೇವೆ' ಎಂದು ಭರವಸೆ ನೀಡಿದರೆ ಅದು ಏನು?",
+      options: [
+        "ಖಚಿತವಾದ ಕಾನೂನುಬದ್ಧ ಬ್ಯಾಂಕ್ ಯೋಜನೆ",
+        "ಒಂದು ಅಪಾಯಕಾರಿ ಹೂಡಿಕೆ ವಂಚನೆ",
+        "ಸಾಮಾನ್ಯ ಉಳಿತಾಯ ಖಾತೆ",
+        "ಸುರಕ್ಷಿತ ಫಿಕ್ಸೆಡ್ ಡೆಪಾಸಿಟ್"
+      ],
+      explanation: "ಕೆಲವೇ ದಿನಗಳಲ್ಲಿ ಹಣ ದ್ವಿಗುಣಗೊಳಿಸುವ ಭರವಸೆ ನೀಡುವ ಯೋಜನೆಗಳು ವಂಚನೆಯಾಗಿರುತ್ತವೆ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 48,
+    en: {
+      topic: "Fake Job & Lottery Scams",
+      question: "If you already lost money in a prepaid task scam, and someone says 'Pay 20% unlock fee to withdraw your balance,' what should you do?",
+      options: [
+        "Pay the 20% fee quickly",
+        "STOP sending money immediately, call 1930, and report the scam on cybercrime.gov.in",
+        "Borrow money to pay the unlock fee",
+        "Ask friends to invest too"
+      ],
+      explanation: "Scammers never release trapped funds; paying 'tax' or 'unlock fees' only increases your loss."
+    },
+    kn: {
+      topic: "ನಕಲಿ ಉದ್ಯೋಗ ಮತ್ತು ಲಾಟರಿ ವಂಚನೆ",
+      question: "ಪ್ರೀಪೇಯ್ಡ್ ಟಾಸ್ಕ್ ವಂಚನೆಯಲ್ಲಿ ಹಣ ಕಳೆದುಕೊಂಡಾಗ 'ಹಣ ಪಡೆಯಲು 20% ಅನ್‌ಲಾಕ್ ಶುಲ್ಕ ಕಟ್ಟಿ' ಎಂದರೆ ಏನು ಮಾಡಬೇಕು?",
+      options: [
+        "ತಕ್ಷಣ 20% ಶುಲ್ಕ ಪಾವತಿಸಬೇಕು",
+        "ಮತ್ತೆ ಹಣ ಕಳುಹಿಸುವುದನ್ನು ತಕ್ಷಣ ನಿಲ್ಲಿಸಿ, 1930 ಗೆ ಕರೆ ಮಾಡಿ cybercrime.gov.in ನಲ್ಲಿ ದೂರು ನೀಡಬೇಕು",
+        "ಸಾಲ ಮಾಡಿ ಶುಲ್ಕ ಕಟ್ಟಬೇಕು",
+        "ಸ್ನೇಹಿತರಿಗೂ ಹೂಡಿಕೆ ಮಾಡಲು ಹೇಳಬೇಕು"
+      ],
+      explanation: "ವಂಚಕರು ಹಣ ಹಿಂದಿರುಗಿಸುವುದಿಲ್ಲ; ಅನ್‌ಲಾಕ್ ಶುಲ್ಕ ಕಟ್ಟಿದರೆ ನಷ್ಟ ಮತ್ತಷ್ಟು ಹೆಚ್ಚಾಗುತ್ತದೆ."
+    },
+    correctIndex: 1
+  },
+
+  // --- 8. Mobile & Wi-Fi Security (49-54) ---
+  {
+    id: 49,
+    en: {
+      topic: "Mobile & Wi-Fi Security",
+      question: "While waiting at a public café or station with free open Wi-Fi, you need to transfer money via net banking. What is safest?",
+      options: [
+        "Use the free public Wi-Fi without a password",
+        "Switch off Wi-Fi and use your phone's own mobile data (4G/5G)",
+        "Ask a stranger to share their hotspot",
+        "Save your banking password in the public browser"
+      ],
+      explanation: "Open public Wi-Fi networks can be monitored by attackers. Always switch to private cellular data for financial transactions."
+    },
+    kn: {
+      topic: "ಮೊಬೈಲ್ ಮತ್ತು Wi-Fi ಸುರಕ್ಷತೆ",
+      question: "ಉಚಿತ Wi-Fi ಇರುವ ಕೆಫೆ ಅಥವಾ ನಿಲ್ದಾಣದಲ್ಲಿ ಕಾಯುತ್ತಿರುವಾಗ ನೀವು ನೆಟ್ ಬ್ಯಾಂಕಿಂಗ್ ಮೂಲಕ ಹಣ ಕಳುಹಿಸಬೇಕಾದರೆ ಸುರಕ್ಷಿತ ವಿಧಾನ ಯಾವುದು?",
+      options: [
+        "ಪಾಸ್‌ವರ್ಡ್ ಇಲ್ಲದ ಉಚಿತ ಸಾರ್ವಜನಿಕ Wi-Fi ಬಳಸುವುದು",
+        "Wi-Fi ಆಫ್ ಮಾಡಿ ನಿಮ್ಮ ಫೋನ್‌ನ ಸ್ವಂತ ಮೊಬೈಲ್ ಡೇಟಾ (4G/5G) ಬಳಸುವುದು",
+        "ಅಪರಿಚಿತರ ಹಾಟ್‌ಸ್ಪಾಟ್ ಕೇಳುವುದು",
+        "ಪಬ್ಲಿಕ್ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ವರ್ಡ್ ಉಳಿಸುವುದು"
+      ],
+      explanation: "ತೆರೆದ ಸಾರ್ವಜನಿಕ Wi-Fi ನಲ್ಲಿ ಡೇಟಾ ಕದಿಯುವ ಅಪಾಯವಿರುತ್ತದೆ. ಹಣಕಾಸಿನ ವಹಿವಾಟಿಗಾಗಿ ಯಾವಾಗಲೂ ಸ್ವಂತ ಮೊಬೈಲ್ ಡೇಟಾ ಬಳಸಿ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 50,
+    en: {
+      topic: "Mobile & Wi-Fi Security",
+      question: "A stranger on a phone call asks you to download AnyDesk or TeamViewer so they can send a refund to your account. What is the risk?",
+      options: [
+        "It improves your phone battery speed",
+        "They can view your phone screen in real time, capture your OTPs, and steal money",
+        "It guarantees instant cashback",
+        "It deletes spam messages automatically"
+      ],
+      explanation: "Remote screen-sharing apps let scammers watch everything on your phone, including incoming banking OTPs and passwords."
+    },
+    kn: {
+      topic: "ಮೊಬೈಲ್ ಮತ್ತು Wi-Fi ಸುರಕ್ಷತೆ",
+      question: "ಫೋನ್ ಕರೆಯಲ್ಲಿ ಅಪರಿಚಿತರೊಬ್ಬರು ನಿಮಗೆ ರೀಫಂಡ್ ಕಳುಹಿಸಲು AnyDesk ಅಥವಾ TeamViewer ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಲು ಹೇಳಿದರೆ ಏನು ಅಪಾಯವಿದೆ?",
+      options: [
+        "ಇದು ನಿಮ್ಮ ಫೋನ್ ಬ್ಯಾಟರಿ ವೇಗವನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ",
+        "ಅವರು ನಿಮ್ಮ ಫೋನ್ ಸ್ಕ್ರೀನ್ ಅನ್ನು ನೇರವಾಗಿ ನೋಡಿ OTP ಗಳನ್ನು ಕದ್ದು ಹಣ ದೋಚಬಹುದು",
+        "ತಕ್ಷಣ ಕ್ಯಾಶ್‌ಬ್ಯಾಕ್ ಸಿಗುತ್ತದೆ",
+        "ಸ್ಪ್ಯಾಮ್ ಸಂದೇಶಗಳು ತಾನಾಗಿಯೇ ಅಳಿಸುತ್ತವೆ"
+      ],
+      explanation: "ರಿಮೋಟ್ ಸ್ಕ್ರೀನ್-ಶೇರಿಂಗ್ ಆ್ಯಪ್‌ಗಳ ಮೂಲಕ ವಂಚಕರು ನಿಮ್ಮ ಫೋನ್‌ಗೆ ಬರುವ OTP ಮತ್ತು ಪಾಸ್‌ವರ್ಡ್‌ಗಳನ್ನು ನೇರವಾಗಿ ನೋಡಬಲ್ಲರು."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 51,
+    en: {
+      topic: "Mobile & Wi-Fi Security",
+      question: "An unknown number sends a file named 'Wedding_Invitation.apk' or 'RTO_Challan.apk' on WhatsApp. What should you do?",
+      options: [
+        "Download and install it immediately to see the invitation",
+        "Do NOT download or install it — .apk files can install malware that steals SMS OTPs",
+        "Forward it to your family WhatsApp group",
+        "Rename it to .pdf and open it"
+      ],
+      explanation: "Legitimate invitations and challans are never Android installer (.apk) apps. Installing unknown .apk files gives scammers silent control over SMS and OTPs."
+    },
+    kn: {
+      topic: "ಮೊಬೈಲ್ ಮತ್ತು Wi-Fi ಸುರಕ್ಷತೆ",
+      question: "ಅಪರಿಚಿತ ಸಂಖ್ಯೆಯಿಂದ WhatsApp ನಲ್ಲಿ 'Wedding_Invitation.apk' ಅಥವಾ 'RTO_Challan.apk' ಎಂಬ ಫೈಲ್ ಬಂದರೆ ಏನು ಮಾಡಬೇಕು?",
+      options: [
+        "ಆಮಂತ್ರಣ ನೋಡಲು ತಕ್ಷಣ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಬೇಕು",
+        "ಡೌನ್‌ಲೋಡ್ ಅಥವಾ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಬೇಡಿ — .apk ಫೈಲ್‌ಗಳು ನಿಮ್ಮ SMS OTP ಕದಿಯುವ ಮಾಲ್‌ವೇರ್ ಆಗಿರಬಹುದು",
+        "ಕುಟುಂಬದ WhatsApp ಗುಂಪಿಗೆ ಫಾರ್ವರ್ಡ್ ಮಾಡಬೇಕು",
+        "ಅದರ ಹೆಸರನ್ನು .pdf ಎಂದು ಬದಲಾಯಿಸಿ ತೆರೆಯಬೇಕು"
+      ],
+      explanation: "ನಿಜವಾದ ಆಮಂತ್ರಣ ಪತ್ರಿಕೆ ಅಥವಾ ಚಲನ್‌ಗಳು ಎಂದಿಗೂ .apk ಆ್ಯಪ್ ಆಗಿರುವುದಿಲ್ಲ. ಅಪರಿಚಿತ .apk ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿದರೆ ವಂಚಕರು ನಿಮ್ಮ SMS ನೋಡಬಲ್ಲರು."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 52,
+    en: {
+      topic: "Mobile & Wi-Fi Security",
+      question: "A caller claiming to be from TRAI asks you to dial *401* followed by a 10-digit number to keep your SIM active. Why is this dangerous?",
+      options: [
+        "It activates free 5G data",
+        "It forwards your incoming calls and banking verification calls to the scammer's phone",
+        "It updates your address",
+        "It blocks telemarketers"
+      ],
+      explanation: "Dialing *401* codes sets up unconditional call forwarding to the fraudster's number, letting them hijack bank calls and OTPs."
+    },
+    kn: {
+      topic: "ಮೊಬೈಲ್ ಮತ್ತು Wi-Fi ಸುರಕ್ಷತೆ",
+      question: "TRAI ನಿಂದ ಎಂದು ಕರೆ ಮಾಡುವವರು ನಿಮ್ಮ SIM ಚಾಲ್ತಿಯಲ್ಲಿಡಲು *401* ನಂತರ 10 ಅಂಕಿಯ ಸಂಖ್ಯೆಯನ್ನು ಡಯಲ್ ಮಾಡಲು ಹೇಳಿದರೆ ಏಕೆ ಅಪಾಯಕಾರಿ?",
+      options: [
+        "ಇದು ಉಚಿತ 5G ಡೇಟಾ ನೀಡುತ್ತದೆ",
+        "ಇದು ನಿಮ್ಮ ಒಳಬರುವ ಕರೆಗಳು ಮತ್ತು ಬ್ಯಾಂಕ್ ದೃಢೀಕರಣ ಕರೆಗಳನ್ನು ವಂಚಕರ ಫೋನ್‌ಗೆ ಫಾರ್ವರ್ಡ್ ಮಾಡುತ್ತದೆ",
+        "ಇದು ವಿಳಾಸವನ್ನು ಅಪ್‌ಡೇಟ್ ಮಾಡುತ್ತದೆ",
+        "ಟೆಲಿಮಾರ್ಕೆಟಿಂಗ್ ಕರೆಗಳನ್ನು ತಡೆಯುತ್ತದೆ"
+      ],
+      explanation: "*401* ಕೋಡ್ ಡಯಲ್ ಮಾಡುವುದರಿಂದ ನಿಮ್ಮ ಕರೆಗಳು ವಂಚಕರ ನಂಬರ್‌ಗೆ ಫಾರ್ವರ್ಡ್ ಆಗಿ ಬ್ಯಾಂಕ್ OTP ಕದಿಯಲು ಅವಕಾಶವಾಗುತ್ತದೆ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 53,
+    en: {
+      topic: "Mobile & Wi-Fi Security",
+      question: "If a simple flashlight or calculator app asks for permission to read your SMS and Contacts, what should you do?",
+      options: [
+        "Allow all permissions",
+        "Deny the unnecessary permissions and consider uninstalling the app",
+        "Give it your bank PIN too",
+        "Restart your phone and allow it"
+      ],
+      explanation: "Apps should only request permissions they genuinely need. Unnecessary SMS access can be used to steal OTPs."
+    },
+    kn: {
+      topic: "ಮೊಬೈಲ್ ಮತ್ತು Wi-Fi ಸುರಕ್ಷತೆ",
+      question: "ಒಂದು ಸರಳ ಟಾರ್ಚ್ ಅಥವಾ ಕ್ಯಾಲ್ಕುಲೇಟರ್ ಆ್ಯಪ್ ನಿಮ್ಮ SMS ಮತ್ತು Contacts ಓದಲು ಅನುಮತಿ ಕೇಳಿದರೆ ಏನು ಮಾಡಬೇಕು?",
+      options: [
+        "ಎಲ್ಲಾ ಅನುಮತಿಗಳನ್ನೂ ನೀಡಬೇಕು",
+        "ಅನಗತ್ಯ ಅನುಮತಿಗಳನ್ನು ನಿರಾಕರಿಸಿ, ಆ ಆ್ಯಪ್ ಅಳಿಸಿಹಾಕುವುದು ಉತ್ತಮ",
+        "ಬ್ಯಾಂಕ್ PIN ಸಹ ನೀಡಬೇಕು",
+        "ಫೋನ್ ರೀಸ್ಟಾರ್ಟ್ ಮಾಡಿ ಅನುಮತಿ ನೀಡಬೇಕು"
+      ],
+      explanation: "ಆ್ಯಪ್‌ಗಳು ತಮಗೆ ಅಗತ್ಯವಿರುವ ಅನುಮತಿಗಳನ್ನು ಮಾತ್ರ ಕೇಳಬೇಕು. ಅನಗತ್ಯ SMS ಅನುಮತಿ OTP ಕದಿಯಲು ಬಳಕೆಯಾಗಬಹುದು."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 54,
+    en: {
+      topic: "Mobile & Wi-Fi Security",
+      question: "Why is it important to keep your smartphone operating system (Android/iOS) and apps updated?",
+      options: [
+        "Updates only change wallpaper colors",
+        "Updates fix security bugs and protect your phone against new malware and scams",
+        "Updates erase all your contacts",
+        "Updates make your phone unusable"
+      ],
+      explanation: "Security patches close vulnerabilities that attackers exploit to break into phones."
+    },
+    kn: {
+      topic: "ಮೊಬೈಲ್ ಮತ್ತು Wi-Fi ಸುರಕ್ಷತೆ",
+      question: "ನಿಮ್ಮ ಸ್ಮಾರ್ಟ್‌ಫೋನ್ OS (Android/iOS) ಮತ್ತು ಆ್ಯಪ್‌ಗಳನ್ನು ನಿಯಮಿತವಾಗಿ ಅಪ್‌ಡೇಟ್ ಮಾಡುವುದು ಏಕೆ ಮುಖ್ಯ?",
+      options: [
+        "ಅಪ್‌ಡೇಟ್‌ಗಳು ಕೇವಲ ವಾಲ್‌ಪೇಪರ್ ಬಣ್ಣ ಬದಲಾಯಿಸುತ್ತವೆ",
+        "ಅವು ಭದ್ರತಾ ದೋಷಗಳನ್ನು ಸರಿಪಡಿಸಿ ಹೊಸ ಮಾಲ್‌ವೇರ್ ಮತ್ತು ವಂಚನೆಗಳಿಂದ ಫೋನ್ ರಕ್ಷಿಸುತ್ತವೆ",
+        "ಅವು ನಿಮ್ಮ ಸಂಪರ್ಕಗಳನ್ನು ಅಳಿಸುತ್ತವೆ",
+        "ಅವು ಫೋನ್ ಕೆಲಸ ಮಾಡದಂತೆ ಮಾಡುತ್ತವೆ"
+      ],
+      explanation: "ಭದ್ರತಾ ಅಪ್‌ಡೇಟ್‌ಗಳು ಹ್ಯಾಕರ್‌ಗಳು ಬಳಸುವ ದೋಷಗಳನ್ನು ಮುಚ್ಚಿ ನಿಮ್ಮ ಫೋನ್ ಅನ್ನು ಸುರಕ್ಷಿತವಾಗಿಡುತ್ತವೆ."
+    },
+    correctIndex: 1
+  },
+
+  // --- 9. Cybercrime Reporting in India (55-60) ---
+  {
+    id: 55,
+    en: {
+      topic: "Cybercrime Reporting in India",
+      question: "What is the 24×7 National Cyber Crime Helpline number in India for reporting urgent financial fraud?",
+      options: [
+        "108",
+        "1930",
+        "1912",
+        "1800"
+      ],
+      explanation: "1930 is India's dedicated 24×7 toll-free Cyber Crime Helpline. Calling within the first 1–2 hours helps authorities freeze stolen funds."
+    },
+    kn: {
+      topic: "ಭಾರತದಲ್ಲಿ ಸೈಬರ್ ಅಪರಾಧ ದೂರು",
+      question: "ಭಾರತದಲ್ಲಿ ತುರ್ತು ಹಣಕಾಸಿನ ಸೈಬರ್ ವಂಚನೆಯನ್ನು ವರದಿ ಮಾಡಲು ಇರುವ 24×7 ರಾಷ್ಟ್ರೀಯ ಸೈಬರ್ ಅಪರಾಧ ಸಹಾಯವಾಣಿ ಸಂಖ್ಯೆ ಯಾವುದು?",
+      options: [
+        "108",
+        "1930",
+        "1912",
+        "1800"
+      ],
+      explanation: "1930 ಭಾರತದ 24×7 ಉಚಿತ ಸೈಬರ್ ಅಪರಾಧ ಸಹಾಯವಾಣಿಯಾಗಿದೆ. ಮೊದಲ 1–2 ಗಂಟೆಗಳಲ್ಲಿ ಕರೆ ಮಾಡಿದರೆ ಹಣವನ್ನು ತಡೆಹಿಡಿಯಲು ಸಹಾಯವಾಗುತ್ತದೆ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 56,
+    en: {
+      topic: "Cybercrime Reporting in India",
+      question: "Which is the official Government of India website to file an online cybercrime complaint?",
+      options: [
+        "https://cybercrime-refund-help.xyz/",
+        "https://cybercrime.gov.in/",
+        "https://free-cyber-help.blogspot.com/",
+        "https://1930-recovery.info/"
+      ],
+      explanation: "https://cybercrime.gov.in/ is the official National Cyber Crime Reporting Portal by the Ministry of Home Affairs, ending in .gov.in."
+    },
+    kn: {
+      topic: "ಭಾರತದಲ್ಲಿ ಸೈಬರ್ ಅಪರಾಧ ದೂರು",
+      question: "ಆನ್‌ಲೈನ್ ಸೈಬರ್ ಅಪರಾಧ ದೂರು ದಾಖಲಿಸಲು ಭಾರತ ಸರ್ಕಾರದ ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್ ಯಾವುದು?",
+      options: [
+        "https://cybercrime-refund-help.xyz/",
+        "https://cybercrime.gov.in/",
+        "https://free-cyber-help.blogspot.com/",
+        "https://1930-recovery.info/"
+      ],
+      explanation: "https://cybercrime.gov.in/ ಕೇಂದ್ರ ಗೃಹ ಸಚಿವಾಲಯದ ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಸೈಬರ್ ಅಪರಾಧ ದೂರು ಪೋರ್ಟಲ್ ಆಗಿದ್ದು, .gov.in ನಿಂದ ಕೊನೆಗೊಳ್ಳುತ್ತದೆ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 57,
+    en: {
+      topic: "Cybercrime Reporting in India",
+      question: "What is the 'Golden Hour' after an online financial fraud?",
+      options: [
+        "The first 1–2 hours after the fraud, when quick reporting to 1930 gives the best chance to freeze stolen money",
+        "One week after the fraud",
+        "Every Sunday morning",
+        "The time spent waiting at a bank"
+      ],
+      explanation: "Acting immediately within 1–2 hours allows 1930 and banks to halt funds before scammers withdraw them."
+    },
+    kn: {
+      topic: "ಭಾರತದಲ್ಲಿ ಸೈಬರ್ ಅಪರಾಧ ದೂರು",
+      question: "ಆನ್‌ಲೈನ್ ಹಣಕಾಸಿನ ವಂಚನೆ ನಡೆದ ನಂತರ 'ಗೋಲ್ಡನ್ ಅವರ್' ಎಂದರೇನು?",
+      options: [
+        "ವಂಚನೆಯಾದ ಮೊದಲ 1–2 ಗಂಟೆಗಳು — ಈ ಸಮಯದಲ್ಲಿ 1930 ಗೆ ಕರೆ ಮಾಡಿದರೆ ಹಣವನ್ನು ತಡೆಹಿಡಿಯುವ ಸಾಧ್ಯತೆ ಹೆಚ್ಚಿರುತ್ತದೆ",
+        "ವಂಚನೆಯಾದ ಒಂದು ವಾರದ ನಂತರ",
+        "ಪ್ರತಿ ಭಾನುವಾರ ಬೆಳಿಗ್ಗೆ",
+        "ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಕಾಯುವ ಸಮಯ"
+      ],
+      explanation: "ಮೊದಲ 1–2 ಗಂಟೆಗಳಲ್ಲಿ ತಕ್ಷಣ ದೂರು ನೀಡಿದರೆ ವಂಚಕರು ಹಣ ತೆಗೆಯುವ ಮೊದಲೇ ಬ್ಯಾಂಕ್ ಖಾತೆಯನ್ನು ಫ್ರೀಜ್ ಮಾಡಬಹುದು."
+    },
+    correctIndex: 0
+  },
+  {
+    id: 58,
+    en: {
+      topic: "Cybercrime Reporting in India",
+      question: "Which piece of evidence is most helpful when reporting an unauthorized UPI transaction on 1930?",
+      options: [
+        "Your phone's battery percentage",
+        "The 12-digit UPI UTR / Transaction Reference Number, date, time, and debited amount",
+        "Your favorite movie name",
+        "Your email password"
+      ],
+      explanation: "The UTR number allows banks and police to immediately trace where the stolen money went."
+    },
+    kn: {
+      topic: "ಭಾರತದಲ್ಲಿ ಸೈಬರ್ ಅಪರಾಧ ದೂರು",
+      question: "1930 ನಲ್ಲಿ ಅನಧಿಕೃತ UPI ವಹಿವಾಟಿನ ದೂರು ನೀಡುವಾಗ ಯಾವ ಸಾಕ್ಷ್ಯ ಅತ್ಯಂತ ಉಪಯುಕ್ತ?",
+      options: [
+        "ನಿಮ್ಮ ಫೋನ್ ಬ್ಯಾಟರಿ ಶೇಕಡಾವಾರು",
+        "12 ಅಂಕಿಯ UPI UTR / ವಹಿವಾಟು ಸಂಖ್ಯೆ, ದಿನಾಂಕ, ಸಮಯ ಮತ್ತು ಕಡಿತವಾದ ಮೊತ್ತ",
+        "ನಿಮ್ಮ ನೆಚ್ಚಿನ ಸಿನಿಮಾ ಹೆಸರು",
+        "ನಿಮ್ಮ ಇಮೇಲ್ ಪಾಸ್‌ವರ್ಡ್"
+      ],
+      explanation: "UTR ಸಂಖ್ಯೆಯಿಂದ ಬ್ಯಾಂಕ್ ಮತ್ತು ಪೊಲೀಸರಿಗೆ ಹಣ ಯಾವ ಖಾತೆಗೆ ಹೋಗಿದೆ ಎಂದು ತಕ್ಷಣ ಪತ್ತೆಹಚ್ಚಲು ಸಾಧ್ಯವಾಗುತ್ತದೆ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 59,
+    en: {
+      topic: "Cybercrime Reporting in India",
+      question: "After filing a complaint on cybercrime.gov.in, what should you save for tracking and bank follow-up?",
+      options: [
+        "Nothing, close the tab immediately",
+        "Your Acknowledgement Number",
+        "Your ATM PIN",
+        "Your Wi-Fi password"
+      ],
+      explanation: "The Acknowledgement Number is used to track complaint status and share proof with your bank or police station."
+    },
+    kn: {
+      topic: "ಭಾರತದಲ್ಲಿ ಸೈಬರ್ ಅಪರಾಧ ದೂರು",
+      question: "cybercrime.gov.in ನಲ್ಲಿ ದೂರು ಸಲ್ಲಿಸಿದ ನಂತರ ಬ್ಯಾಂಕ್ ಮತ್ತು ಪೊಲೀಸ್ ಪರಿಶೀಲನೆಗಾಗಿ ಏನನ್ನು ಉಳಿಸಿಟ್ಟುಕೊಳ್ಳಬೇಕು?",
+      options: [
+        "ಏನನ್ನೂ ಉಳಿಸದೆ ಟ್ಯಾಬ್ ಮುಚ್ಚಬೇಕು",
+        "ನಿಮ್ಮ Acknowledgement Number (ದೂರು ಸ್ವೀಕೃತಿ ಸಂಖ್ಯೆ)",
+        "ನಿಮ್ಮ ATM PIN",
+        "ನಿಮ್ಮ Wi-Fi ಪಾಸ್‌ವರ್ಡ್"
+      ],
+      explanation: "ದೂರಿನ ಸ್ಥಿತಿಯನ್ನು ತಿಳಿಯಲು ಮತ್ತು ಬ್ಯಾಂಕ್‌ಗೆ ಪುರಾವೆ ನೀಡಲು Acknowledgement Number ಅತ್ಯಗತ್ಯ."
+    },
+    correctIndex: 1
+  },
+  {
+    id: 60,
+    en: {
+      topic: "Cybercrime Reporting in India",
+      question: "If you accidentally dialed a call-forwarding code like *401* on a scammer's instruction, which code cancels all call forwarding on your phone?",
+      options: [
+        "##002#",
+        "*401#",
+        "1234",
+        "9999"
+      ],
+      explanation: "Dialing ##002# immediately cancels all conditional and unconditional call forwarding settings on most mobile networks."
+    },
+    kn: {
+      topic: "ಭಾರತದಲ್ಲಿ ಸೈಬರ್ ಅಪರಾಧ ದೂರು",
+      question: "ವಂಚಕರ ಮಾತಿನಂತೆ ತಪ್ಪಾಗಿ *401* ಕಾಲ್-ಫಾರ್ವರ್ಡಿಂಗ್ ಕೋಡ್ ಡಯಲ್ ಮಾಡಿದ್ದರೆ, ಅದನ್ನು ರದ್ದುಗೊಳಿಸಲು ಯಾವ ಕೋಡ್ ಡಯಲ್ ಮಾಡಬೇಕು?",
+      options: [
+        "##002#",
+        "*401#",
+        "1234",
+        "9999"
+      ],
+      explanation: "##002# ಡಯಲ್ ಮಾಡುವುದರಿಂದ ಫೋನ್‌ನಲ್ಲಿರುವ ಎಲ್ಲಾ ಕಾಲ್-ಫಾರ್ವರ್ಡಿಂಗ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ತಕ್ಷಣ ರದ್ದಾಗುತ್ತವೆ."
+    },
+    correctIndex: 0
+  }
+]
